@@ -72,7 +72,8 @@
     "https://utsabtv.com/saudi-houthi-conflict-intensifies-attacks-riyadh-jeddah-ports",
     "https://utsabtv.com/ex-mp-badi-son-two-brothers-four-sent-coxs-bazar-jail",
     "https://utsabtv.com/dialysis-service-64-districts-within-one-year-health-state-minister",
-    "https://utsabtv.com/oil-tanker-fire-hormuz-iran-downs-spy-drone"
+    "https://utsabtv.com/oil-tanker-fire-hormuz-iran-downs-spy-drone",
+    "https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister"
   ],
   "date": "2026-11-29",
   "done": {
@@ -83,10 +84,15 @@
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/oil-tanker-fire-hormuz-iran-downs-spy-drone"
+    "960": "https://utsabtv.com/oil-tanker-fire-hormuz-iran-downs-spy-drone",
+    "1200": "https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister"
   },
   "failedAt": 1793700193463
 }
