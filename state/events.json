@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-29T07:52:09.142Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151670659140193 (https://utsabtv.com/oil-tanker-fire-hormuz-iran-downs-spy-drone)"
-  },
-  {
-    "at": "2026-11-29T07:52:14.370Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2045282212843961\"}"
-  },
-  {
-    "at": "2026-11-29T07:52:19.729Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131041471459930 (https://utsabtv.com/oil-tanker-fire-hormuz-iran-downs-spy-drone)"
-  },
-  {
-    "at": "2026-11-29T07:52:24.840Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1153585867383989\"}"
-  },
-  {
     "at": "2026-11-29T08:02:12.523Z",
     "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2553:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-11-29T09:53:50.820Z",
     "text": "mirror: 872606492607357_122151680517140193 (video) -> Digital 1534114521913786"
+  },
+  {
+    "at": "2026-11-29T09:54:55.820Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151681429140193 ()"
+  },
+  {
+    "at": "2026-11-29T09:55:00.925Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1559296992673620\"}"
+  },
+  {
+    "at": "2026-11-29T09:55:03.253Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131058331459930 ()"
+  },
+  {
+    "at": "2026-11-29T09:55:08.556Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1157024416803539\"}"
   }
 ]
