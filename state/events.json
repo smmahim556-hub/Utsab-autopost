@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-11-29T14:31:35.722Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151714243140193 (https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister)"
-  },
-  {
-    "at": "2026-11-29T14:31:41.069Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1476378917950560\"}"
-  },
-  {
     "at": "2026-11-29T14:31:47.369Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131106883459930 (https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-11-29T15:27:58.496Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1170218689273107\"}"
+  },
+  {
+    "at": "2026-11-29T16:05:32.219Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122151723399140193\"}"
+  },
+  {
+    "at": "2026-11-29T16:05:41.877Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131120731459930\"}"
   }
 ]
