@@ -73,23 +73,13 @@
     "https://utsabtv.com/ex-mp-badi-son-two-brothers-four-sent-coxs-bazar-jail",
     "https://utsabtv.com/dialysis-service-64-districts-within-one-year-health-state-minister"
   ],
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "done": {
     "720": [
       "872606492607357",
       "1276101408920358"
-    ],
-    "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
     ]
   },
-  "slotUrl": {
-    "1200": "https://utsabtv.com/dialysis-service-64-districts-within-one-year-health-state-minister"
-  },
+  "slotUrl": {},
   "failedAt": 1793700193463
 }
