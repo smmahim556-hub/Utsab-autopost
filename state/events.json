@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-11-29T07:41:56.669Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2356090221811310\"}"
-  },
-  {
-    "at": "2026-11-29T07:42:00.369Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122118095511533116 ()"
-  },
-  {
-    "at": "2026-11-29T07:42:06.763Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1886705149345004\"}"
-  },
-  {
-    "at": "2026-11-29T07:43:43.372Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151669387140193 (https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister)"
-  },
-  {
-    "at": "2026-11-29T07:43:53.865Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1444038324083873\"}"
-  },
-  {
-    "at": "2026-11-29T07:44:00.339Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131038951459930 (https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister)"
-  },
-  {
     "at": "2026-11-29T07:44:07.420Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2335815803884278\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-11-29T09:38:12.722Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-11-29T09:42:50.235Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151679881140193 ()"
+  },
+  {
+    "at": "2026-11-29T09:43:07.203Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1692539272220964\"}"
+  },
+  {
+    "at": "2026-11-29T09:43:10.434Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131056447459930 ()"
+  },
+  {
+    "at": "2026-11-29T09:43:16.513Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1683424593440583\"}"
+  },
+  {
+    "at": "2026-11-29T09:43:19.870Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122118123777533116 ()"
+  },
+  {
+    "at": "2026-11-29T09:43:25.935Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1846026459939266\"}"
   }
 ]
