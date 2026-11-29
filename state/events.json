@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-29T03:32:36.918Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-11-29T03:33:46.156Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-11-29T03:35:01.927Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-11-29T03:35:50.141Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-11-29T03:36:43.093Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-11-29T06:37:01.588Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1087437087689367\"}"
+  },
+  {
+    "at": "2026-11-29T06:42:15.468Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151661587140193 (https://utsabtv.com/jubo-dal-leader-attacked-former-mp-house-four-houses-fire-netrokona)"
+  },
+  {
+    "at": "2026-11-29T06:42:22.727Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1137715172486055\"}"
+  },
+  {
+    "at": "2026-11-29T06:42:30.370Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131028919459930 (https://utsabtv.com/jubo-dal-leader-attacked-former-mp-house-four-houses-fire-netrokona)"
+  },
+  {
+    "at": "2026-11-29T06:42:37.233Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1448865046891907\"}"
   }
 ]
