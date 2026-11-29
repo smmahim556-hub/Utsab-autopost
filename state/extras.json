@@ -16,13 +16,18 @@
     "TOP5": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
     "https://utsabtv.com/jairo-president-meets-prime-minister-calls-increased-japanese-investment-bangladesh",
@@ -52,7 +57,8 @@
     "https://utsabtv.com/prime-minister-meets-sk-group-delegation-south-korea",
     "https://utsabtv.com/trump-administration-discusses-killing-iran-top-leaders-nbc-news",
     "https://utsabtv.com/ex-mp-badi-son-two-brothers-four-sent-coxs-bazar-jail",
-    "https://utsabtv.com/tejgaon-police-operation-64-arrested-dmp"
+    "https://utsabtv.com/tejgaon-police-operation-64-arrested-dmp",
+    "https://utsabtv.com/economy-bleeding-buying-oil-gas-double-triple-price-finance-minister"
   ],
   "quiz": {
     "q": "বাংলাদেশের একমাত্র সামুদ্রিক প্রবাল দ্বীপ কোনটি?",
