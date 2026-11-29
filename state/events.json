@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-29T07:29:25.560Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131034313459930 (https://utsabtv.com/iran-used-starlink-attack-us-forces-washington-post)"
-  },
-  {
-    "at": "2026-11-29T07:29:31.635Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2230757330839717\"}"
-  },
-  {
-    "at": "2026-11-29T07:34:04.384Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151667647140193 (https://utsabtv.com/no-lockdown-country-running-normally-rizvi-bnp)"
-  },
-  {
-    "at": "2026-11-29T07:34:11.117Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1197478996258613\"}"
-  },
-  {
     "at": "2026-11-29T07:34:17.156Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131035519459930 (https://utsabtv.com/no-lockdown-country-running-normally-rizvi-bnp)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-11-29T08:51:50.251Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-11-29T09:00:22.829Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151675651140193 ()"
+  },
+  {
+    "at": "2026-11-29T09:00:28.453Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1444153140719555\"}"
+  },
+  {
+    "at": "2026-11-29T09:00:35.152Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131051293459930 ()"
+  },
+  {
+    "at": "2026-11-29T09:00:41.321Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1461573795508073\"}"
   }
 ]
