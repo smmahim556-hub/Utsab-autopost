@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-11-29T01:35:20.931Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1174886894919122\"}"
-  },
-  {
     "at": "2026-11-29T01:35:28.567Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1853394635706331\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-11-29T03:40:58.901Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2703229960136136\"}"
+  },
+  {
+    "at": "2026-11-29T04:01:32.698Z",
+    "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2553:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
   }
 ]
