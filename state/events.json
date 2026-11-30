@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-11-30T10:20:49.310Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151818391140193 (https://utsabtv.com/rizvi-accuses-sheikh-hasina-arson-sabotage-to-return-power)"
-  },
-  {
     "at": "2026-11-30T10:20:55.922Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1864373517895423\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-11-30T10:47:39.611Z",
+    "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-11-30T10:48:24.062Z",
     "text": "missing FAILED: fetch failed"
   }
 ]
