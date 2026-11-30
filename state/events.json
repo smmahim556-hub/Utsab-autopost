@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-30T14:56:30.065Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1354126730079888\"}"
-  },
-  {
-    "at": "2026-11-30T15:01:44.293Z",
-    "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
-  },
-  {
-    "at": "2026-11-30T15:10:10.388Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151845337140193 (https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment)"
-  },
-  {
-    "at": "2026-11-30T15:10:16.173Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2991815101203692\"}"
-  },
-  {
     "at": "2026-11-30T15:10:22.053Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131321947459930 (https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-11-30T17:34:07.316Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2413799866138624\"}"
+  },
+  {
+    "at": "2026-11-30T18:00:12.198Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151858033140193 ()"
+  },
+  {
+    "at": "2026-11-30T18:00:19.485Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1677996590578036\"}"
+  },
+  {
+    "at": "2026-11-30T18:00:23.990Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131343205459930 ()"
+  },
+  {
+    "at": "2026-11-30T18:00:31.687Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1781229266311620\"}"
   }
 ]
