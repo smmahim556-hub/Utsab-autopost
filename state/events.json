@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-11-30T06:00:58.179Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122131234143459930 https://utsabtv.com/us-international-student-enrollment-decline-fall-2026-open-doors"
-  },
-  {
     "at": "2026-11-30T06:01:18.703Z",
     "text": "posted to Page 872606492607357: 872606492607357_122151791685140193 (https://utsabtv.com/pope-leo-xiv-angelus-first-sunday-advent-listen-gods-voice-silence)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-11-30T07:29:51.724Z",
     "text": "mirror: 872606492607357_122151801483140193 (video) -> Digital 1042813112175336"
+  },
+  {
+    "at": "2026-11-30T07:34:35.298Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
