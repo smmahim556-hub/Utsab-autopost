@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-11-30T07:34:35.298Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-11-30T07:37:27.636Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151802683140193 ()"
-  },
-  {
-    "at": "2026-11-30T07:37:33.003Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2588050095024726\"}"
-  },
-  {
     "at": "2026-11-30T07:37:36.248Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131246575459930 ()"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-11-30T09:04:54.325Z",
+    "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-11-30T09:06:14.547Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1183297244050767\"}"
+  },
+  {
+    "at": "2026-11-30T09:06:21.558Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1176679798136452\"}"
+  },
+  {
+    "at": "2026-11-30T09:06:33.996Z",
     "text": "missing FAILED: fetch failed"
   }
 ]
