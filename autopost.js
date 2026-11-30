@@ -1625,12 +1625,13 @@ const TECH_RE = /স্মার্টফোন|মোবাইল ফোন|ফ
 const GN = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=bn&gl=BD&ceid=BD:bn`;
 // Desks that share this pipeline. Each has its own feeds, label, tags, state file, on/off flag (env) and gap.
 // BIZ=1: Bangladesh business (share market, banks, dollar, prices). TECH=1: technology (phones, AI, internet).
+// Reach (owner 2026-11-30 'jeta valo'): desk cards halved (ent 60 min, biz/tech 120 min gaps); albums moved to 16/20/22h (best hours).
 const DESKS = {
-  ent: { key: 'ent', label: 'বিনোদন', flag: 'ENT', gapDef: 30, feeds: ENT_FEEDS, tags: ENT_TAGS, skip: t => MONEY_RE.test(t) || TECH_RE.test(t) },
-  biz: { key: 'biz', label: 'অর্থনীতি', flag: 'BIZ', gapDef: 60, feeds: ['https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=bn&gl=BD&ceid=BD:bn', GN('শেয়ারবাজার')],
+  ent: { key: 'ent', label: 'বিনোদন', flag: 'ENT', gapDef: 60, feeds: ENT_FEEDS, tags: ENT_TAGS, skip: t => MONEY_RE.test(t) || TECH_RE.test(t) },
+  biz: { key: 'biz', label: 'অর্থনীতি', flag: 'BIZ', gapDef: 120, feeds: ['https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=bn&gl=BD&ceid=BD:bn', GN('শেয়ারবাজার')],
     tags: [['শেয়ারবাজার', /শেয়ার|শেয়ার|পুঁজিবাজার|ডিএসই|সিএসই|সূচক/], ['ব্যাংক', /ব্যাংক|ব্যাঙ্ক|ঋণ|সুদহার|আমানত/], ['ডলার', /ডলার|রেমিট্যান্স|রিজার্ভ|টাকার মান/],
       ['বাজার', /দাম|বাজারে|মূল্য|সয়াবিন|চাল|পেঁয়াজ/], ['বাজেট', /বাজেট|রাজস্ব|ভ্যাট|এনবিআর/], ['রপ্তানি', /রপ্তানি|আমদানি|পোশাক খাত|তৈরি পোশাক/]] },
-  tech: { key: 'tech', label: 'প্রযুক্তি', flag: 'TECH', gapDef: 60, feeds: ['https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=bn&gl=BD&ceid=BD:bn',
+  tech: { key: 'tech', label: 'প্রযুক্তি', flag: 'TECH', gapDef: 120, feeds: ['https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=bn&gl=BD&ceid=BD:bn',
     'https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=bn&gl=IN&ceid=IN:bn', GN('প্রযুক্তি'), GN('স্মার্টফোন'), GN('এআই')],
     // The searches bring in politics too, so a tech story must name something techy.
     need: /ফোন|মোবাইল|এআই|কৃত্রিম বুদ্ধিমত্তা|চ্যাটজিপিটি|ইন্টারনেট|ফেসবুক|হোয়াটসঅ্যাপ|ইউটিউব|গুগল|অ্যাপ|ল্যাপটপ|গ্যাজেট|প্রযুক্তি|স্টার্টআপ|সাইবার|ডিজিটাল|নাসা|মহাকাশ|স্যাটেলাইট|রোবট|iPhone|AI/i,
@@ -2925,7 +2926,7 @@ async function albumDemo() {
 async function albumTick() {
   if (process.env.ALBUM !== '1' || process.env.DRY_RUN === '1') return;
   const now = dhakaNow(), today = now.toISOString().slice(0, 10), mins = now.getUTCHours() * 60 + now.getUTCMinutes();
-  const slot = (process.env.ALBUM_SLOTS || '720,960,1200').split(',').map(Number).find(m => mins >= m && mins < m + 120);
+  const slot = (process.env.ALBUM_SLOTS || '960,1200,1320').split(',').map(Number).find(m => mins >= m && mins < m + 120);
   if (slot === undefined) return;
   const file = path.join(__dirname, 'state', 'album.json');
   let st = {};
