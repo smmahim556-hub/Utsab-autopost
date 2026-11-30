@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-30T13:57:05.414Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T13:58:30.664Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T13:59:35.853Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T14:00:32.639Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-11-30T14:01:27.370Z",
     "text": "album on Page 872606492607357: 872606492607357_122151838731140193 https://utsabtv.com/pm-directs-commercialization-of-domestic-research-technologies"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-11-30T14:44:08.510Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1145455688343392\"}"
+  },
+  {
+    "at": "2026-11-30T14:47:22.345Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151843351140193 (https://utsabtv.com/standing-committee-on-ministry-of-defence-third-meeting-held)"
+  },
+  {
+    "at": "2026-11-30T14:47:28.172Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2389818855118705\"}"
+  },
+  {
+    "at": "2026-11-30T14:47:33.367Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131317477459930 (https://utsabtv.com/standing-committee-on-ministry-of-defence-third-meeting-held)"
+  },
+  {
+    "at": "2026-11-30T14:47:39.583Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1454473796853202\"}"
   }
 ]
