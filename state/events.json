@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-11-30T09:06:21.558Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1176679798136452\"}"
-  },
-  {
     "at": "2026-11-30T09:06:33.996Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-11-30T09:47:36.994Z",
+    "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-11-30T09:48:32.652Z",
     "text": "missing FAILED: fetch failed"
   }
 ]
