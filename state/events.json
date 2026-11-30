@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-11-29T18:15:53.420Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131137453459930 ()"
-  },
-  {
     "at": "2026-11-29T18:16:00.298Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1903839800803691\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-11-30T00:31:14.330Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1469580428707027\"}"
+  },
+  {
+    "at": "2026-11-30T01:01:14.717Z",
+    "text": "weather ঢাকা FAILED (try 1): https://api.open-meteo.com/v1/forecast?latitude=23.81&longitude=90.41&current=temperature_2m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FDhaka&forecast_days=1 -> HTTP 429"
   }
 ]
