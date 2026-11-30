@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-30T13:52:49.507Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T13:53:48.161Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T13:54:47.147Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T13:55:59.014Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-11-30T13:57:05.414Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-11-30T14:31:59.649Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1034001193074756\"}"
+  },
+  {
+    "at": "2026-11-30T14:43:54.345Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151842907140193 ()"
+  },
+  {
+    "at": "2026-11-30T14:43:59.571Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"995472599848150\"}"
+  },
+  {
+    "at": "2026-11-30T14:44:02.655Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131316697459930 ()"
+  },
+  {
+    "at": "2026-11-30T14:44:08.510Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1145455688343392\"}"
   }
 ]
