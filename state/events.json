@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-11-30T10:11:57.747Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1078204038564529\"}"
-  },
-  {
-    "at": "2026-11-30T10:12:08.239Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T10:13:16.456Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T10:13:21.683Z",
-    "text": "mirror: 872606492607357_122151817545140193 (video) -> Digital 1689951329589143"
-  },
-  {
-    "at": "2026-11-30T10:14:08.152Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T10:14:59.660Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-11-30T10:15:59.448Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-11-30T10:16:53.643Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-11-30T10:40:00.930Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1845611293309168\"}"
+  },
+  {
+    "at": "2026-11-30T10:41:12.670Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2195127395222391\"}"
+  },
+  {
+    "at": "2026-11-30T10:41:18.491Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2323314624874152\"}"
+  },
+  {
+    "at": "2026-11-30T10:41:45.496Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151820089140193 ()"
+  },
+  {
+    "at": "2026-11-30T10:41:51.912Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2000256070935201\"}"
+  },
+  {
+    "at": "2026-11-30T10:41:55.906Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131277367459930 ()"
+  },
+  {
+    "at": "2026-11-30T10:42:01.207Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2519254685252053\"}"
+  },
+  {
+    "at": "2026-11-30T10:42:11.700Z",
+    "text": "missing FAILED: fetch failed"
   }
 ]
