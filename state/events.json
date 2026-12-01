@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-01T06:07:16.892Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1586110296886148\"}"
-  },
-  {
-    "at": "2026-12-01T06:08:54.758Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151909843140193 ()"
-  },
-  {
-    "at": "2026-12-01T06:09:00.750Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1161110046335933\"}"
-  },
-  {
     "at": "2026-12-01T06:09:03.923Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131454151459930 ()"
   },
@@ -156,7 +144,19 @@
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2254107538850275\"}"
   },
   {
-    "at": "2026-12-01T08:01:45.182Z",
-    "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
+    "at": "2026-12-01T08:02:18.973Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151921129140193 ()"
+  },
+  {
+    "at": "2026-12-01T08:02:26.215Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1130812396233586\"}"
+  },
+  {
+    "at": "2026-12-01T08:02:30.352Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131478451459930 ()"
+  },
+  {
+    "at": "2026-12-01T08:02:36.613Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2202160534010621\"}"
   }
 ]
