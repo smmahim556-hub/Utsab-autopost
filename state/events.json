@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-01T14:31:29.690Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2257275338479175\"}"
-  },
-  {
-    "at": "2026-12-01T14:31:34.713Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131547247459930 (https://utsabtv.com/eisenkot-coalition-deal-government-formation-trump-phone-call-israel)"
-  },
-  {
     "at": "2026-12-01T14:31:39.815Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1876012190090624\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-01T16:03:24.388Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122131561503459930 https://utsabtv.com/akhaura-joint-operation-human-trafficker-naim-chowdhury-arrested"
+  },
+  {
+    "at": "2026-12-01T16:23:31.293Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122151969339140193\"}"
+  },
+  {
+    "at": "2026-12-01T16:23:37.590Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131564725459930\"}"
   }
 ]
