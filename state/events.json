@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-01T03:42:25.304Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1619809822779662\"}"
-  },
-  {
-    "at": "2026-12-01T04:01:14.673Z",
-    "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
-  },
-  {
-    "at": "2026-12-01T04:04:11.616Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151901101140193 ()"
-  },
-  {
-    "at": "2026-12-01T04:04:18.336Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29679461051677325\"}"
-  },
-  {
-    "at": "2026-12-01T04:04:22.629Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131432287459930 ()"
-  },
-  {
     "at": "2026-12-01T04:04:28.975Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3406684119538432\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-01T06:11:49.878Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3698248787019098\"}"
+  },
+  {
+    "at": "2026-12-01T06:19:11.694Z",
+    "text": "mirror: 872606492607357_122151911031140193 (video) -> Digital 1524877372638059"
+  },
+  {
+    "at": "2026-12-01T06:20:02.818Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151911361140193 (https://utsabtv.com/khulna-rupsha-express-train-fire-three-coaches-damaged)"
+  },
+  {
+    "at": "2026-12-01T06:20:09.220Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3000547763644853\"}"
+  },
+  {
+    "at": "2026-12-01T06:20:15.738Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131456047459930 (https://utsabtv.com/khulna-rupsha-express-train-fire-three-coaches-damaged)"
+  },
+  {
+    "at": "2026-12-01T06:20:22.644Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1691952132537896\"}"
   }
 ]
