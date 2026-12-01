@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-01T08:19:43.189Z",
-    "text": "market FAILED: page.goto: net::ERR_CONNECTION_REFUSED at https://tcb.gov.bd/pages/daily-rmps\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-01T08:37:14.105Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151923385140193 ()"
-  },
-  {
-    "at": "2026-12-01T08:37:20.446Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"981923677992594\"}"
-  },
-  {
-    "at": "2026-12-01T08:37:25.506Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131486635459930 ()"
-  },
-  {
     "at": "2026-12-01T08:37:32.642Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1089780084067110\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-01T10:14:52.864Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1699610681807938\"}"
+  },
+  {
+    "at": "2026-12-01T10:17:37.015Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151933873140193 ()"
+  },
+  {
+    "at": "2026-12-01T10:17:44.643Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1640544657206271\"}"
+  },
+  {
+    "at": "2026-12-01T10:17:49.378Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131506975459930 ()"
+  },
+  {
+    "at": "2026-12-01T10:17:56.694Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3265153227008939\"}"
   }
 ]
