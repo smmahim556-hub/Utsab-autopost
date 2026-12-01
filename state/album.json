@@ -77,32 +77,18 @@
     "https://utsabtv.com/us-international-student-enrollment-decline-fall-2026-open-doors",
     "https://utsabtv.com/dhaka-barishal-highway-blockade-madaripur-traffic-halted",
     "https://utsabtv.com/pm-directs-commercialization-of-domestic-research-technologies",
-    "https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment"
+    "https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment",
+    "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month"
   ],
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "done": {
-    "720": [
-      "872606492607357",
-      "1276101408920358"
-    ],
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "720": "https://utsabtv.com/us-international-student-enrollment-decline-fall-2026-open-doors",
-    "960": "https://utsabtv.com/dhaka-barishal-highway-blockade-madaripur-traffic-halted",
-    "1200": "https://utsabtv.com/pm-directs-commercialization-of-domestic-research-technologies",
-    "1320": "https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment"
+    "960": "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month"
   },
   "failedAt": 1793700193463
 }
