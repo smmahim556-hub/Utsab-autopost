@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-01T06:20:22.644Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1691952132537896\"}"
-  },
-  {
     "at": "2026-12-01T06:25:16.916Z",
     "text": "posted to Page 872606492607357: 872606492607357_122151911895140193 (https://utsabtv.com/iran-security-intelligence-shake-up-power-consolidation)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-01T08:12:53.248Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2200959443827477\"}"
+  },
+  {
+    "at": "2026-12-01T08:19:43.189Z",
+    "text": "market FAILED: page.goto: net::ERR_CONNECTION_REFUSED at https://tcb.gov.bd/pages/daily-rmps\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
