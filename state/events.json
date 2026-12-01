@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-01T06:46:36.097Z",
-    "text": "mirror: 872606492607357_122151914307140193 (video) -> Digital 1429807705805383"
-  },
-  {
-    "at": "2026-12-01T07:02:29.641Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122151916083140193\"}"
-  },
-  {
     "at": "2026-12-01T07:02:35.342Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131464213459930\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-01T09:12:51.477Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2688340978349462\"}"
+  },
+  {
+    "at": "2026-12-01T09:21:42.875Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-01T09:21:51.167Z",
+    "text": "mirror: 872606492607357_122151927543140193 (video) -> Digital 2157549354887320"
   }
 ]
