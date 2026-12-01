@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-01T14:01:54.443Z",
-    "text": "album on Page 872606492607357: 872606492607357_122151955935140193 https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested"
-  },
-  {
     "at": "2026-12-01T14:02:06.366Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122131540359459930 https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-01T14:54:26.932Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1911880010251704\"}"
+  },
+  {
+    "at": "2026-12-01T15:02:42.984Z",
+    "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
   }
 ]
