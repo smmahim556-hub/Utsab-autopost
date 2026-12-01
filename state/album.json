@@ -78,17 +78,23 @@
     "https://utsabtv.com/dhaka-barishal-highway-blockade-madaripur-traffic-halted",
     "https://utsabtv.com/pm-directs-commercialization-of-domestic-research-technologies",
     "https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment",
-    "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month"
+    "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month",
+    "https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested"
   ],
   "date": "2026-12-01",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month"
+    "960": "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month",
+    "1200": "https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested"
   },
   "failedAt": 1793700193463
 }
