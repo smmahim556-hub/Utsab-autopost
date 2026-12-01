@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-01T10:14:52.864Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1699610681807938\"}"
-  },
-  {
-    "at": "2026-12-01T10:17:37.015Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151933873140193 ()"
-  },
-  {
-    "at": "2026-12-01T10:17:44.643Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1640544657206271\"}"
-  },
-  {
-    "at": "2026-12-01T10:17:49.378Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131506975459930 ()"
-  },
-  {
-    "at": "2026-12-01T10:17:56.694Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3265153227008939\"}"
-  },
-  {
-    "at": "2026-12-01T10:24:17.127Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-01T10:41:42.857Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1399915825387514\"}"
-  },
-  {
     "at": "2026-12-01T10:41:51.068Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1321021650156659\"}"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-01T12:03:38.274Z",
     "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
+  },
+  {
+    "at": "2026-12-01T12:17:33.985Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151946413140193 ()"
+  },
+  {
+    "at": "2026-12-01T12:17:39.240Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3848806875267848\"}"
+  },
+  {
+    "at": "2026-12-01T12:17:43.137Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131523559459930 ()"
+  },
+  {
+    "at": "2026-12-01T12:17:49.810Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2274703953086660\"}"
+  },
+  {
+    "at": "2026-12-01T12:17:53.914Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122118840135533116 ()"
+  },
+  {
+    "at": "2026-12-01T12:17:59.806Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1593206919228691\"}"
+  },
+  {
+    "at": "2026-12-01T12:18:07.717Z",
+    "text": "mirror: 872606492607357_122151945999140193 (video) -> Digital 2170707816985796"
   }
 ]
