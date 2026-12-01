@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-01T06:25:16.916Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122151911895140193 (https://utsabtv.com/iran-security-intelligence-shake-up-power-consolidation)"
-  },
-  {
-    "at": "2026-12-01T06:25:21.818Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1907539924026079\"}"
-  },
-  {
-    "at": "2026-12-01T06:25:26.210Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131457229459930 (https://utsabtv.com/iran-security-intelligence-shake-up-power-consolidation)"
-  },
-  {
-    "at": "2026-12-01T06:25:36.283Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1446066591066064\"}"
-  },
-  {
     "at": "2026-12-01T06:31:14.451Z",
     "text": "posted to Page 872606492607357: 872606492607357_122151912399140193 (https://utsabtv.com/hasina-deep-conspiracy-against-country-from-neighbouring-state-ishrak)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-01T08:19:43.189Z",
     "text": "market FAILED: page.goto: net::ERR_CONNECTION_REFUSED at https://tcb.gov.bd/pages/daily-rmps\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-01T08:37:14.105Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122151923385140193 ()"
+  },
+  {
+    "at": "2026-12-01T08:37:20.446Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"981923677992594\"}"
+  },
+  {
+    "at": "2026-12-01T08:37:25.506Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131486635459930 ()"
+  },
+  {
+    "at": "2026-12-01T08:37:32.642Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1089780084067110\"}"
   }
 ]
