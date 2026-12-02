@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T09:56:16.852Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152056153140193 (https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state)"
-  },
-  {
-    "at": "2026-12-02T09:56:23.485Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29129950063343032\"}"
-  },
-  {
-    "at": "2026-12-02T09:56:30.863Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131700091459930 (https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state)"
-  },
-  {
-    "at": "2026-12-02T09:56:37.823Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1476347947194720\"}"
-  },
-  {
     "at": "2026-12-02T10:00:57.778Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-02T10:26:37.250Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1962580071379756\"}"
+  },
+  {
+    "at": "2026-12-02T10:29:12.369Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152062885140193 (https://utsabtv.com/ai-tool-cari-heart-predicts-heart-attack-10-years-nhs-approval)"
+  },
+  {
+    "at": "2026-12-02T10:29:14.065Z",
+    "text": "story on Page 872606492607357 FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-02T10:29:20.480Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131707375459930 (https://utsabtv.com/ai-tool-cari-heart-predicts-heart-attack-10-years-nhs-approval)"
+  },
+  {
+    "at": "2026-12-02T10:29:26.813Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1742465660723608\"}"
   }
 ]
