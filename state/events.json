@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T11:39:54.451Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-02T11:55:17.350Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152072371140193 ()"
-  },
-  {
-    "at": "2026-12-02T11:55:23.293Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2660979297694610\"}"
-  },
-  {
-    "at": "2026-12-02T11:55:27.148Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131718721459930 ()"
-  },
-  {
     "at": "2026-12-02T11:55:37.560Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1213697290982118\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-02T14:02:14.915Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122131739607459930 https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis"
+  },
+  {
+    "at": "2026-12-02T14:31:55.293Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152087671140193 (https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis)"
+  },
+  {
+    "at": "2026-12-02T14:32:01.870Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1499282898747256\"}"
+  },
+  {
+    "at": "2026-12-02T14:32:09.197Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131744545459930 (https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis)"
+  },
+  {
+    "at": "2026-12-02T14:32:16.708Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1585779306907198\"}"
   }
 ]
