@@ -64,7 +64,6 @@
     "2026-11-23-eve"
   ],
   "log": [
-    "2026-11-17T13:31:27.415Z golpo reel 4403750426604238 ep20-bell",
     "2026-11-17T13:31:39.065Z reel 1090604850670476 on 872606492607357",
     "2026-11-17T13:31:47.817Z reel 2744120895983965 on 1276101408920358",
     "2026-11-18T09:01:11.193Z rendered ep21-curie 73.4s",
@@ -123,7 +122,8 @@
     "2026-11-30T13:27:22.786Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-12-01T08:56:24.209Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-12-01T13:26:45.655Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-12-02T08:56:47.727Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont"
+    "2026-12-02T08:56:47.727Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
+    "2026-12-02T13:38:25.860Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont"
   ],
   "reels": {
     "ep01-archimedes": {
