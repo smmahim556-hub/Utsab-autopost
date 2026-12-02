@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-01T21:57:42.196Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2226792388188679\"}"
-  },
-  {
     "at": "2026-12-01T22:02:57.487Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1180152344595639\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-02T01:43:15.533Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4322605387874865\"}"
+  },
+  {
+    "at": "2026-12-02T01:49:18.126Z",
+    "text": "weather রংপুর FAILED (try 1): fetch failed"
   }
 ]
