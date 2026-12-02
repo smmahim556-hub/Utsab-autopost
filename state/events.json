@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-02T01:10:17.859Z",
-    "text": "weather চট্টগ্রাম FAILED (try 1): fetch failed"
-  },
-  {
     "at": "2026-12-02T01:14:59.571Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1397506735647791\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-02T03:31:37.795Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-02T03:32:20.767Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
