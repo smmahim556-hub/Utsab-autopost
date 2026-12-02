@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-02T07:39:44.627Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131680753459930 (https://utsabtv.com/bnp-government-fails-take-effective-steps-fascism-rising)"
-  },
-  {
-    "at": "2026-12-02T07:39:53.827Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1159923370069470\"}"
-  },
-  {
     "at": "2026-12-02T07:45:31.613Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152043331140193 (https://utsabtv.com/us-no-longer-seeking-agreement-iran-no-need-deal)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-02T09:20:18.398Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1889100775600048\"}"
+  },
+  {
+    "at": "2026-12-02T09:26:13.751Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-02T09:26:20.126Z",
+    "text": "mirror: 872606492607357_122152053453140193 (video) -> Digital 1181800114536219"
   }
 ]
