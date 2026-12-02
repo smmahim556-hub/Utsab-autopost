@@ -29,7 +29,8 @@
     "ep27-fifty-cents",
     "ep28-marshall-field",
     "ep29-blair-1",
-    "ep30-blair-2"
+    "ep30-blair-2",
+    "ep31-blair-3"
   ],
   "slots": [
     "2026-11-07-eve",
@@ -61,13 +62,10 @@
     "2026-11-22-noon",
     "2026-11-22-eve",
     "2026-11-23-noon",
-    "2026-11-23-eve"
+    "2026-11-23-eve",
+    "2026-12-02-eve"
   ],
   "log": [
-    "2026-11-17T13:31:39.065Z reel 1090604850670476 on 872606492607357",
-    "2026-11-17T13:31:47.817Z reel 2744120895983965 on 1276101408920358",
-    "2026-11-18T09:01:11.193Z rendered ep21-curie 73.4s",
-    "2026-11-18T09:01:19.315Z golpo reel 3036540700028184 ep21-curie",
     "2026-11-18T09:01:28.870Z reel 2681511032301941 on 872606492607357",
     "2026-11-18T09:02:39.248Z reel 1136890872667925 on 1276101408920358",
     "2026-11-18T13:47:56.134Z rendered ep22-marconi 73.6s",
@@ -123,7 +121,11 @@
     "2026-12-01T08:56:24.209Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-12-01T13:26:45.655Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-12-02T08:56:47.727Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-12-02T13:38:25.860Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont"
+    "2026-12-02T13:38:25.860Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
+    "2026-12-02T15:58:52.693Z rendered ep31-blair-3 55.5s",
+    "2026-12-02T15:59:02.678Z golpo reel 4652605048352706 ep31-blair-3",
+    "2026-12-02T15:59:15.271Z reel 1165208323103338 on 872606492607357",
+    "2026-12-02T15:59:26.546Z reel 1681807567065447 on 1276101408920358"
   ],
   "reels": {
     "ep01-archimedes": {
@@ -275,7 +277,12 @@
       "1417588244778601": "1815007583052500",
       "872606492607357": "1030695596727772",
       "1276101408920358": "2075395883167857"
+    },
+    "ep31-blair-3": {
+      "1417588244778601": "4652605048352706",
+      "872606492607357": "1165208323103338",
+      "1276101408920358": "1681807567065447"
     }
   },
-  "lastDate": "2026-11-23"
+  "lastDate": "2026-12-02"
 }
