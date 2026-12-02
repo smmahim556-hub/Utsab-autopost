@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-02T07:45:31.613Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152043331140193 (https://utsabtv.com/us-no-longer-seeking-agreement-iran-no-need-deal)"
-  },
-  {
-    "at": "2026-12-02T07:45:38.459Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2058768388118750\"}"
-  },
-  {
     "at": "2026-12-02T07:45:49.306Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131681785459930 (https://utsabtv.com/us-no-longer-seeking-agreement-iran-no-need-deal)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-02T09:26:20.126Z",
     "text": "mirror: 872606492607357_122152053453140193 (video) -> Digital 1181800114536219"
+  },
+  {
+    "at": "2026-12-02T09:44:02.224Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-02T09:44:11.306Z",
+    "text": "mirror: 872606492607357_122152054347140193 (video) -> Digital 986522770856517"
   }
 ]
