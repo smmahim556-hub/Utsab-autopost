@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-02T02:44:33.635Z",
-    "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131642527459930\"}"
-  },
-  {
-    "at": "2026-12-02T03:01:45.343Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152018443140193 ()"
-  },
-  {
     "at": "2026-12-02T03:01:51.649Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1804626627471667\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-02T05:07:04.583Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"941207638958686\"}"
+  },
+  {
+    "at": "2026-12-02T05:18:18.170Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1470468625217235\"}"
+  },
+  {
+    "at": "2026-12-02T05:18:23.428Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2217725142142312\"}"
   }
 ]
