@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T10:04:12.657Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882433003004892\"}"
-  },
-  {
-    "at": "2026-12-02T10:04:19.088Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131701957459930 (https://utsabtv.com/houthis-down-israeli-drone-yemen-saada-governorate)"
-  },
-  {
-    "at": "2026-12-02T10:04:25.490Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1690841326157591\"}"
-  },
-  {
-    "at": "2026-12-02T10:09:49.816Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152058589140193 ()"
-  },
-  {
     "at": "2026-12-02T10:09:56.269Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1445647663957830\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-02T10:48:15.909Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-02T11:00:09.084Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152065999140193 ()"
+  },
+  {
+    "at": "2026-12-02T11:00:14.482Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1658505461772197\"}"
+  },
+  {
+    "at": "2026-12-02T11:00:16.988Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131711353459930 ()"
+  },
+  {
+    "at": "2026-12-02T11:00:22.640Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1714379340242276\"}"
   }
 ]
