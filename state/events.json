@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-02T10:26:30.654Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131706715459930 (https://utsabtv.com/uae-withdraws-sudan-quad-joint-mediation-effort)"
-  },
-  {
     "at": "2026-12-02T10:26:37.250Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1962580071379756\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-02T11:37:42.190Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1559198759593637\"}"
+  },
+  {
+    "at": "2026-12-02T11:39:54.451Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
