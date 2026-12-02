@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-02T10:26:37.250Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1962580071379756\"}"
-  },
-  {
-    "at": "2026-12-02T10:29:12.369Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152062885140193 (https://utsabtv.com/ai-tool-cari-heart-predicts-heart-attack-10-years-nhs-approval)"
-  },
-  {
-    "at": "2026-12-02T10:29:14.065Z",
-    "text": "story on Page 872606492607357 FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-02T10:29:20.480Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131707375459930 (https://utsabtv.com/ai-tool-cari-heart-predicts-heart-attack-10-years-nhs-approval)"
-  },
-  {
-    "at": "2026-12-02T10:29:26.813Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1742465660723608\"}"
-  },
-  {
     "at": "2026-12-02T10:32:02.127Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-02T11:39:54.451Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-02T11:55:17.350Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152072371140193 ()"
+  },
+  {
+    "at": "2026-12-02T11:55:23.293Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2660979297694610\"}"
+  },
+  {
+    "at": "2026-12-02T11:55:27.148Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131718721459930 ()"
+  },
+  {
+    "at": "2026-12-02T11:55:37.560Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1213697290982118\"}"
+  },
+  {
+    "at": "2026-12-02T11:56:43.744Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
