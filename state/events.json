@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T09:20:01.597Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131694397459930 ()"
-  },
-  {
-    "at": "2026-12-02T09:20:08.162Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1126906170172306\"}"
-  },
-  {
-    "at": "2026-12-02T09:20:12.118Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119117305533116 ()"
-  },
-  {
-    "at": "2026-12-02T09:20:18.398Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1889100775600048\"}"
-  },
-  {
     "at": "2026-12-02T09:26:13.751Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-02T10:16:32.692Z",
     "text": "mirror: 872606492607357_122152058871140193 (video) -> Digital 2723047661465391"
+  },
+  {
+    "at": "2026-12-02T10:18:57.053Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152060473140193 (https://utsabtv.com/pm-tarek-rahman-arson-repeated-to-eliminate-bnp-conspirators-kushtia)"
+  },
+  {
+    "at": "2026-12-02T10:19:02.777Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1202236372368757\"}"
+  },
+  {
+    "at": "2026-12-02T10:19:08.410Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131705269459930 (https://utsabtv.com/pm-tarek-rahman-arson-repeated-to-eliminate-bnp-conspirators-kushtia)"
+  },
+  {
+    "at": "2026-12-02T10:19:15.281Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1916527699712324\"}"
   }
 ]
