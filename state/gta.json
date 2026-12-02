@@ -111,15 +111,6 @@
  ],
  "offset": 463.9178780000002,
  "log": [
-  "2026-11-27T14:52:02.841Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-27T14:52:11.235Z fact: জিটিএ সিক্সের দুর্ধর্ষ গাড়ি / এটিএম মেশিন চুরির সুযোগ (gemini-3-flash-preview)",
-  "2026-11-27T14:52:11.546Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-27T14:52:11.698Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-27T14:52:11.884Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-27T14:52:11.884Z error: ElevenLabs failed",
-  "2026-11-28T06:53:04.186Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-28T06:53:04.286Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-28T06:53:04.357Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-11-28T06:53:19.041Z news: জিটিএ সিক্সের অবিশ্বাস্য রেকর্ড / সর্বকালের সেরা বিক্রির তালিকায় (gemini-3-flash-preview)",
   "2026-11-28T06:53:19.225Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-11-28T06:53:19.321Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
@@ -170,6 +161,15 @@
   "2026-12-01T14:52:38.666Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-01T14:52:39.379Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-01T14:52:40.009Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-01T14:52:40.010Z error: ElevenLabs failed"
+  "2026-12-01T14:52:40.010Z error: ElevenLabs failed",
+  "2026-12-02T07:08:35.187Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-02T07:08:35.260Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-02T07:08:35.385Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-02T07:08:35.516Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-02T07:08:36.728Z news: জিটিএ সিক্সের নতুন আপডেট / গেমটিতে যুক্ত হলো নতুন ম্যাপ (gemini-3.1-flash-lite)",
+  "2026-12-02T07:08:36.905Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-02T07:08:37.017Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-02T07:08:37.082Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-02T07:08:37.082Z error: ElevenLabs failed"
  ]
 }
