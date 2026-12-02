@@ -1,5 +1,33 @@
 [
   {
+    "at": "2026-12-02T13:01:09.137Z",
+    "text": "mirror: 872606492607357_122152078941140193 (video) -> Digital 4305045736296462"
+  },
+  {
+    "at": "2026-12-02T13:03:05.987Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152080069140193 ()"
+  },
+  {
+    "at": "2026-12-02T13:03:12.641Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29543064875327092\"}"
+  },
+  {
+    "at": "2026-12-02T13:03:16.978Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131729659459930 ()"
+  },
+  {
+    "at": "2026-12-02T13:03:23.149Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1561700735795067\"}"
+  },
+  {
+    "at": "2026-12-02T13:05:45.275Z",
+    "text": "mirror: 872606492607357_122152079361140193 (video) -> Digital 1163535289373411"
+  },
+  {
+    "at": "2026-12-02T13:10:04.386Z",
+    "text": "mirror: 872606492607357_122152080525140193 (video) -> Digital 1703970631129363"
+  },
+  {
     "at": "2026-12-02T13:12:03.367Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152081017140193 ()"
   },
@@ -128,35 +156,7 @@
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3006447823025672\"}"
   },
   {
-    "at": "2026-12-02T15:06:04.426Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152090809140193 ()"
-  },
-  {
-    "at": "2026-12-02T15:06:09.238Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2918575385190662\"}"
-  },
-  {
-    "at": "2026-12-02T15:06:11.885Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131750995459930 ()"
-  },
-  {
-    "at": "2026-12-02T15:06:17.270Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1155573720671636\"}"
-  },
-  {
-    "at": "2026-12-02T15:15:22.618Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152091517140193 ()"
-  },
-  {
-    "at": "2026-12-02T15:15:29.353Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1803232277624835\"}"
-  },
-  {
-    "at": "2026-12-02T15:15:33.632Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131752141459930 ()"
-  },
-  {
-    "at": "2026-12-02T15:15:40.538Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1929522757828735\"}"
+    "at": "2026-12-02T15:20:06.251Z",
+    "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
   }
 ]
