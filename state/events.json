@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-02T06:11:14.633Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3819510391524415\"}"
-  },
-  {
-    "at": "2026-12-02T06:11:18.215Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119075665533116 ()"
-  },
-  {
-    "at": "2026-12-02T06:11:24.165Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1494719622594923\"}"
-  },
-  {
-    "at": "2026-12-02T06:55:57.278Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152038261140193 ()"
-  },
-  {
-    "at": "2026-12-02T06:56:03.106Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1487845413292618\"}"
-  },
-  {
-    "at": "2026-12-02T06:56:07.311Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131674723459930 ()"
-  },
-  {
     "at": "2026-12-02T06:56:13.754Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1811721709885950\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-02T08:14:56.793Z",
     "text": "voice reel FAILED: Error: ElevenLabs: eleven_v4_turbo: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont | eleven_v4: 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont\n    at speak (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2554:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async voiceReel (/home/runner"
+  },
+  {
+    "at": "2026-12-02T08:17:39.832Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152047021140193 ()"
+  },
+  {
+    "at": "2026-12-02T08:17:45.214Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4487059834878183\"}"
+  },
+  {
+    "at": "2026-12-02T08:17:48.104Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131685661459930 ()"
+  },
+  {
+    "at": "2026-12-02T08:17:53.660Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1038175449346425\"}"
+  },
+  {
+    "at": "2026-12-02T08:17:57.158Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119096431533116 ()"
+  },
+  {
+    "at": "2026-12-02T08:18:02.591Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1879848390031187\"}"
   }
 ]
