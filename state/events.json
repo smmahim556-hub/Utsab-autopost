@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-02T04:58:42.947Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1205758825320935\"}"
-  },
-  {
-    "at": "2026-12-02T04:58:46.237Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131662765459930 ()"
-  },
-  {
-    "at": "2026-12-02T04:58:52.011Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2611614059342929\"}"
-  },
-  {
-    "at": "2026-12-02T05:06:29.665Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152030359140193 ()"
-  },
-  {
-    "at": "2026-12-02T05:06:37.342Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2562616120912216\"}"
-  },
-  {
-    "at": "2026-12-02T05:06:42.797Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131663803459930 ()"
-  },
-  {
-    "at": "2026-12-02T05:06:51.296Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3801128880036382\"}"
-  },
-  {
-    "at": "2026-12-02T05:06:56.192Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119066101533116 ()"
-  },
-  {
     "at": "2026-12-02T05:07:04.583Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"941207638958686\"}"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-02T07:34:30.553Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-02T07:38:47.295Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152042413140193 (https://utsabtv.com/pakistan-military-cooperation-indias-trusted-ally)"
+  },
+  {
+    "at": "2026-12-02T07:38:53.592Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4887648518136594\"}"
+  },
+  {
+    "at": "2026-12-02T07:39:02.197Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131680459459930 (https://utsabtv.com/pakistan-military-cooperation-indias-trusted-ally)"
+  },
+  {
+    "at": "2026-12-02T07:39:08.989Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1620115569341834\"}"
+  },
+  {
+    "at": "2026-12-02T07:39:29.650Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152042665140193 (https://utsabtv.com/bnp-government-fails-take-effective-steps-fascism-rising)"
+  },
+  {
+    "at": "2026-12-02T07:39:38.451Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2335451853854427\"}"
+  },
+  {
+    "at": "2026-12-02T07:39:44.627Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131680753459930 (https://utsabtv.com/bnp-government-fails-take-effective-steps-fascism-rising)"
+  },
+  {
+    "at": "2026-12-02T07:39:53.827Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1159923370069470\"}"
   }
 ]
