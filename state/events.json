@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T08:17:48.104Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131685661459930 ()"
-  },
-  {
-    "at": "2026-12-02T08:17:53.660Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1038175449346425\"}"
-  },
-  {
-    "at": "2026-12-02T08:17:57.158Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119096431533116 ()"
-  },
-  {
-    "at": "2026-12-02T08:18:02.591Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1879848390031187\"}"
-  },
-  {
     "at": "2026-12-02T08:24:02.413Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-02T09:54:25.976Z",
     "text": "mirror: 872606492607357_122152055811140193 (video) -> Digital 1676880867223411"
+  },
+  {
+    "at": "2026-12-02T09:56:16.852Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152056153140193 (https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state)"
+  },
+  {
+    "at": "2026-12-02T09:56:23.485Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29129950063343032\"}"
+  },
+  {
+    "at": "2026-12-02T09:56:30.863Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131700091459930 (https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state)"
+  },
+  {
+    "at": "2026-12-02T09:56:37.823Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1476347947194720\"}"
   }
 ]
