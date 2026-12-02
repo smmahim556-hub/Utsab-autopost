@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-12-02T09:26:13.751Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-02T09:26:20.126Z",
-    "text": "mirror: 872606492607357_122152053453140193 (video) -> Digital 1181800114536219"
-  },
-  {
-    "at": "2026-12-02T09:44:02.224Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-02T09:44:11.306Z",
-    "text": "mirror: 872606492607357_122152054347140193 (video) -> Digital 986522770856517"
-  },
-  {
-    "at": "2026-12-02T09:52:39.135Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152055481140193 (https://utsabtv.com/sudan-israeli-soldiers-darfur-international-plot-pm-adviser)"
-  },
-  {
-    "at": "2026-12-02T09:52:47.168Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1250384144389221\"}"
-  },
-  {
-    "at": "2026-12-02T09:52:54.001Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131699023459930 (https://utsabtv.com/sudan-israeli-soldiers-darfur-international-plot-pm-adviser)"
-  },
-  {
-    "at": "2026-12-02T09:53:01.490Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1905790147245103\"}"
-  },
-  {
-    "at": "2026-12-02T09:54:21.768Z",
-    "text": "mirror: 872606492607357_122152055223140193 (video) -> Digital 2335686910613978"
-  },
-  {
-    "at": "2026-12-02T09:54:25.976Z",
-    "text": "mirror: 872606492607357_122152055811140193 (video) -> Digital 1676880867223411"
-  },
-  {
     "at": "2026-12-02T09:56:16.852Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152056153140193 (https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state)"
   },
@@ -158,5 +118,45 @@
   {
     "at": "2026-12-02T10:19:15.281Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1916527699712324\"}"
+  },
+  {
+    "at": "2026-12-02T10:24:37.910Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152061349140193 ()"
+  },
+  {
+    "at": "2026-12-02T10:24:43.825Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1432870142162437\"}"
+  },
+  {
+    "at": "2026-12-02T10:24:48.161Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131706301459930 ()"
+  },
+  {
+    "at": "2026-12-02T10:24:55.008Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3041120719584821\"}"
+  },
+  {
+    "at": "2026-12-02T10:24:58.510Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119129959533116 ()"
+  },
+  {
+    "at": "2026-12-02T10:25:04.083Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1463997312488050\"}"
+  },
+  {
+    "at": "2026-12-02T10:26:15.064Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152061871140193 (https://utsabtv.com/uae-withdraws-sudan-quad-joint-mediation-effort)"
+  },
+  {
+    "at": "2026-12-02T10:26:24.295Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1151930040756475\"}"
+  },
+  {
+    "at": "2026-12-02T10:26:30.654Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131706715459930 (https://utsabtv.com/uae-withdraws-sudan-quad-joint-mediation-effort)"
+  },
+  {
+    "at": "2026-12-02T10:26:37.250Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1962580071379756\"}"
   }
 ]
