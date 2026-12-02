@@ -82,7 +82,8 @@
     "https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested",
     "https://utsabtv.com/akhaura-joint-operation-human-trafficker-naim-chowdhury-arrested",
     "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state",
-    "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis"
+    "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis",
+    "https://utsabtv.com/bangladesh-approves-1-4-million-tonnes-crude-oil-import-saudi-uae-2027"
   ],
   "date": "2026-12-02",
   "done": {
@@ -93,11 +94,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state",
-    "1200": "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis"
+    "1200": "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis",
+    "1320": "https://utsabtv.com/bangladesh-approves-1-4-million-tonnes-crude-oil-import-saudi-uae-2027"
   },
   "failedAt": 1793700193463
 }
