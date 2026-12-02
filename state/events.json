@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-02T10:02:25.540Z",
-    "text": "album on Page 872606492607357: 872606492607357_122152057431140193 https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
-  },
-  {
-    "at": "2026-12-02T10:02:37.143Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122131701123459930 https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
-  },
-  {
     "at": "2026-12-02T10:02:42.446Z",
     "text": "mirror: 872606492607357_122152056813140193 (video) -> Digital 1504109724935564"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-02T10:32:02.127Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-02T10:41:25.129Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1681797036780877\"}"
+  },
+  {
+    "at": "2026-12-02T10:41:31.875Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1658676502606214\"}"
   }
 ]
