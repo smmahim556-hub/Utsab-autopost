@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T07:15:42.989Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119083015533116 ()"
-  },
-  {
-    "at": "2026-12-02T07:15:49.049Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1160766969987750\"}"
-  },
-  {
-    "at": "2026-12-02T07:19:23.826Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-02T07:24:20.863Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152041459140193 (https://utsabtv.com/china-tests-space-weapon-low-earth-orbit-us-concern)"
-  },
-  {
     "at": "2026-12-02T07:24:27.803Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1856161679141819\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-02T09:00:45.425Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1843000993606113\"}"
+  },
+  {
+    "at": "2026-12-02T09:06:00.195Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152051197140193 ()"
+  },
+  {
+    "at": "2026-12-02T09:06:08.259Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1471055044520650\"}"
+  },
+  {
+    "at": "2026-12-02T09:06:13.166Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131692261459930 ()"
+  },
+  {
+    "at": "2026-12-02T09:06:21.627Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1160238663528837\"}"
   }
 ]
