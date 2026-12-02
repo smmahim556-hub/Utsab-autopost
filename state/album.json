@@ -80,27 +80,18 @@
     "https://utsabtv.com/madaripur-high-resolution-drone-surveillance-bgb-apc-deployment",
     "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month",
     "https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested",
-    "https://utsabtv.com/akhaura-joint-operation-human-trafficker-naim-chowdhury-arrested"
+    "https://utsabtv.com/akhaura-joint-operation-human-trafficker-naim-chowdhury-arrested",
+    "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
   ],
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month",
-    "1200": "https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested",
-    "1320": "https://utsabtv.com/akhaura-joint-operation-human-trafficker-naim-chowdhury-arrested"
+    "960": "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
   },
   "failedAt": 1793700193463
 }

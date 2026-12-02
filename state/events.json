@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-02T08:24:02.413Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-02T08:39:50.306Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-02T08:43:37.751Z",
-    "text": "mirror: 872606492607357_122152048359140193 (video) -> Digital 2186911602211554"
-  },
-  {
-    "at": "2026-12-02T08:54:55.352Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-02T08:59:00.281Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152050003140193 ()"
-  },
-  {
-    "at": "2026-12-02T08:59:06.673Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1853543059291597\"}"
-  },
-  {
-    "at": "2026-12-02T08:59:10.241Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131690695459930 ()"
-  },
-  {
-    "at": "2026-12-02T08:59:18.439Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1483572463746099\"}"
-  },
-  {
     "at": "2026-12-02T09:00:30.341Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152050303140193 ()"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-02T09:56:37.823Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1476347947194720\"}"
+  },
+  {
+    "at": "2026-12-02T10:00:57.778Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-02T10:02:25.540Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152057431140193 https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
+  },
+  {
+    "at": "2026-12-02T10:02:37.143Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122131701123459930 https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
+  },
+  {
+    "at": "2026-12-02T10:02:42.446Z",
+    "text": "mirror: 872606492607357_122152056813140193 (video) -> Digital 1504109724935564"
+  },
+  {
+    "at": "2026-12-02T10:04:06.588Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152057827140193 (https://utsabtv.com/houthis-down-israeli-drone-yemen-saada-governorate)"
+  },
+  {
+    "at": "2026-12-02T10:04:12.657Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882433003004892\"}"
+  },
+  {
+    "at": "2026-12-02T10:04:19.088Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131701957459930 (https://utsabtv.com/houthis-down-israeli-drone-yemen-saada-governorate)"
+  },
+  {
+    "at": "2026-12-02T10:04:25.490Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1690841326157591\"}"
   }
 ]
