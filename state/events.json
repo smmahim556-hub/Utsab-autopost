@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-02T10:04:06.588Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152057827140193 (https://utsabtv.com/houthis-down-israeli-drone-yemen-saada-governorate)"
-  },
-  {
     "at": "2026-12-02T10:04:12.657Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882433003004892\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-02T10:46:03.991Z",
     "text": "mirror: 872606492607357_122152064235140193 (video) -> Digital 1793672301721846"
+  },
+  {
+    "at": "2026-12-02T10:48:15.909Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
