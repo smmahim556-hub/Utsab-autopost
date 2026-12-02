@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-02T11:37:29.867Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1174030388494599\"}"
-  },
-  {
     "at": "2026-12-02T11:37:36.265Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131717053459930 (https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-02T13:30:40.666Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2240683700188737\"}"
+  },
+  {
+    "at": "2026-12-02T13:53:32.770Z",
+    "text": "missing FAILED: fetch failed"
   }
 ]
