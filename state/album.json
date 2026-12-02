@@ -81,17 +81,23 @@
     "https://utsabtv.com/pm-tarek-rahman-joins-bnp-mega-rally-nayapaltan-victory-month",
     "https://utsabtv.com/jhenaidah-ambulance-robbery-newborn-death-three-arrested",
     "https://utsabtv.com/akhaura-joint-operation-human-trafficker-naim-chowdhury-arrested",
-    "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
+    "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state",
+    "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis"
   ],
   "date": "2026-12-02",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state"
+    "960": "https://utsabtv.com/president-fakhrul-firm-support-independent-palestine-state",
+    "1200": "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis"
   },
   "failedAt": 1793700193463
 }
