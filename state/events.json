@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T15:03:28.049Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152221747140193\"}"
-  },
-  {
-    "at": "2026-12-03T15:03:37.858Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131969131459930\"}"
-  },
-  {
     "at": "2026-12-03T15:09:52.301Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152222317140193 (https://utsabtv.com/magura-municipal-bnp-torch-procession-protest-banned-awami-league-anarchy)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T17:34:56.421Z",
     "text": "ent FAILED: Graph 1276101408920358/photos: {\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}"
+  },
+  {
+    "at": "2026-12-03T21:51:14.371Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2387505785397066\"}"
+  },
+  {
+    "at": "2026-12-03T21:51:21.434Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1145797758351123\"}"
   }
 ]
