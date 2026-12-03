@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-03T09:24:53.879Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152184427140193 (https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage)"
-  },
-  {
     "at": "2026-12-03T09:24:59.123Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1808961993733059\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-03T10:44:23.372Z",
     "text": "mirror: 872606492607357_122152192749140193 (video) -> Digital 1091697043895613"
+  },
+  {
+    "at": "2026-12-03T10:46:42.678Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
