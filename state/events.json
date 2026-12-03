@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T08:17:24.174Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131907217459930 ()"
-  },
-  {
-    "at": "2026-12-03T08:17:29.861Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1160063253476279\"}"
-  },
-  {
     "at": "2026-12-03T08:17:33.484Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122119382931533116 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T09:59:19.093Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T10:02:26.898Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152187955140193 https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage"
+  },
+  {
+    "at": "2026-12-03T10:02:39.923Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122131921995459930 https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage"
   }
 ]
