@@ -123,13 +123,6 @@
  ],
  "offset": 833.9178780000002,
  "log": [
-  "2026-11-29T06:52:07.786Z news: জিটিএ সিক্স তৈরি নিয়ে / রকস্টার নিজেই ছিল সংশয়ে (gemini-3.5-flash)",
-  "2026-11-29T06:52:08.085Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-29T06:52:08.278Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-29T06:52:08.395Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-29T06:52:08.396Z error: ElevenLabs failed",
-  "2026-11-29T14:52:24.292Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-29T14:55:24.293Z script retry gemini-3.5-flash: ",
   "2026-11-29T14:55:36.153Z fact: জিটিএ সিক্সের বিশেষ ফিচার / প্রতিটি দোকানই আলাদা ও অনন্য (gemini-3-flash-preview)",
   "2026-11-29T14:55:36.515Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-11-29T14:55:36.620Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
@@ -182,6 +175,13 @@
   "2026-12-03T06:51:40.819Z news: জিটিএ সিক্সের প্রথম আপডেট / সাতটি বড় সমস্যার সমাধান (gemini-3-flash-preview)",
   "2026-12-03T06:52:51.479Z reel 1857950535534337 on 872606492607357",
   "2026-12-03T06:52:57.842Z reel 2146944512854971 on 1276101408920358",
-  "2026-12-03T06:53:05.241Z reel 1528498812429434 on 1406430145892267"
+  "2026-12-03T06:53:05.241Z reel 1528498812429434 on 1406430145892267",
+  "2026-12-03T14:53:05.800Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-03T14:53:05.877Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-03T14:53:05.942Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-03T14:53:05.993Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-03T14:53:07.613Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "2026-12-03T14:53:08.213Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "2026-12-03T14:53:08.214Z error: no script"
  ]
 }
