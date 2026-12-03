@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-03T07:05:54.642Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131893315459930 (https://utsabtv.com/narayanganj-mobile-phone-factory-fire-under-control)"
-  },
-  {
-    "at": "2026-12-03T07:06:01.409Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1943312870380626\"}"
-  },
-  {
-    "at": "2026-12-03T07:09:19.437Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152170831140193\"}"
-  },
-  {
-    "at": "2026-12-03T07:09:25.385Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131894257459930\"}"
-  },
-  {
     "at": "2026-12-03T07:11:00.162Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152171107140193 (https://utsabtv.com/tongi-five-day-joint-ijtema-begins-over-two-lakh-devotees)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-03T08:23:18.440Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T08:30:37.266Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152178541140193 ()"
+  },
+  {
+    "at": "2026-12-03T08:30:42.819Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1642949830909782\"}"
+  },
+  {
+    "at": "2026-12-03T08:30:45.660Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131909449459930 ()"
+  },
+  {
+    "at": "2026-12-03T08:30:51.361Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1411817534361457\"}"
   }
 ]
