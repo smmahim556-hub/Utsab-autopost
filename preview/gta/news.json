@@ -1,41 +1,45 @@
 {
- "head1": "জিটিএ সিক্স গেমে বিশেষ উদ্যোগ",
- "head2": "প্রয়াত মায়ের স্মরণে মেমোরিয়াল",
- "caption": "জিটিএ সিক্সের একজন ডেভেলপার তাঁর প্রয়াত মায়ের স্মরণে গেমে একটি স্মৃতিসৌধ তৈরি করেছেন। খেলোয়াড়রা গেমের ভেতরে গিয়ে এই বিশেষ মেমোরিয়ালটি পরিদর্শন করতে পারবেন।",
+ "head1": "জিটিএ সিক্সের প্রথম আপডেট",
+ "head2": "সাতটি বড় সমস্যার সমাধান",
+ "caption": "জিটিএ সিক্স গেমারদের জন্য বড় খবর। গেমটির প্রথম অফিশিয়াল আপডেট প্রকাশ করেছে রকস্টার গেমস।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমে যুক্ত হয়েছে একটি আবেগঘন উদ্যোগ।",
-   "sub": "GTA 6-এ বিশেষ উদ্যোগ"
+   "say": "জিটিএ সিক্স মুক্তির পর গেমারদের অভিযোগের ভিত্তিতে প্রথম প্যাচ বা আপডেট নিয়ে এলো রকস্টার গেমস।",
+   "sub": "জিটিএ সিক্সের প্রথম আপডেট প্রকাশ"
   },
   {
-   "say": "গেমটির একজন ডেভেলপার তাঁর প্রয়াত মায়ের স্মরণে এই মেমোরিয়ালটি তৈরি করেছেন।",
-   "sub": "প্রয়াত মায়ের স্মরণে মেমোরিয়াল"
+   "say": "এই আপডেটে ফ্যানদের জানানো সাতটি বড় সমস্যার সমাধান করা হয়েছে বলে জানিয়েছে সংবাদমাধ্যম ম্যাশএবল।",
+   "sub": "৭টি বড় সমস্যার সমাধান"
   },
   {
-   "say": "আন্তর্জাতিক সংবাদমাধ্যম আইজিএন এই খবরের কথা জানিয়েছে।",
-   "sub": "খবরটি জানিয়েছে IGN"
+   "say": "বিশেষ করে গেমের ভেতরে টাকা উপার্জনের একটি জনপ্রিয় গ্লিচ বা ত্রুটি সরিয়ে ফেলেছে রকস্টার।",
+   "sub": "টাকা উপার্জনের গ্লিচ বন্ধ"
   },
   {
-   "say": "খেলোয়াড়েরা গেমের ভেতরে গিয়ে সরাসরি এই স্মৃতিসৌধটি পরিদর্শন করতে পারবেন।",
-   "sub": "মেমোরিয়ালটি পরিদর্শন করতে পারবেন গেমাররা"
+   "say": "পাশাপাশি গেমটির পিসি ভার্সন নিয়ে একটি পাইরেসি গ্রুপের হুমকির খবরও পাওয়া যাচ্ছে।",
+   "sub": "পিসি ভার্সনে পাইরেসির হুমকি"
   },
   {
-   "say": "গেমে এমন বিশেষ মেমোরিয়াল তৈরির বিষয়টিকে আপনি কীভাবে দেখছেন, কমেন্টে জানান।",
+   "say": "এদিকে ইউটিউবে জিটিএ সিক্সের মুক্তি নিয়ে দর্শকদের আগ্রহের সংখ্যা সবাইকে অবাক করে দিয়েছে।",
+   "sub": "ইউটিউবে ভিউয়ের নতুন রেকর্ড"
+  },
+  {
+   "say": "গেমটির এই নতুন আপডেট কি আপনার খেলার অভিজ্ঞতা উন্নত করেছে? আমাদের কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
- "model": "gemini-3.5-flash",
+ "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- 'GTA 6' on Xbox Series S: How well it actually runs - Mashable (Mon, 23 Nov 2026)",
-  "- Sorry, Vice City, but You’re the Most Boring Part of GTA 6 - Polygon.com (Sun, 22 Nov 2026)",
-  "- Which GTA 6 radio station is your favourite so far? - PC Gamer (Sun, 22 Nov 2026)",
-  "- GTA 6 Players Rescue Fursuiter Chase from Satirical Polic... - X (Mon, 23 Nov 2026)",
-  "- How Long Is Chapter 3 in GTA 6? All Missables and Mission List - VICE (Mon, 23 Nov 2026)",
-  "- The unofficial PC version of GTA 6 will require a Ryzen 5 5600X and an RTX 30 with 8GB of memory. - GameGPU (Mon, 23 Nov 2026)",
-  "- Forget the Lighthouse, GTA 6’s Best Minigame Is a Full-Blown Zombie Shooter That Will Take You Hours To Beat - IGN (Sun, 22 Nov 2026)",
-  "- All La Cascara Motel Robbery Key Valuables Locations - GTA 6 - Mobalytics (Mon, 23 Nov 2026)",
-  "- GTA 6 missions: Full list and how many chapters to expect - Radio Times (Mon, 23 Nov 2026)",
-  "- GTA 6 Makes It Nearly Impossible to Play Without Killing Anyone - Polygon.com (Sun, 22 Nov 2026)"
+  "- The first 'GTA 6' patch is live: 7 fixes address fan complaints - Mashable (Thu, 03 Dec 2026)",
+  "- Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else - Kotaku (Wed, 02 Dec 2026)",
+  "- Rockstar Explains Why You Can't Enter 'GTA 6's' Casinos - Forbes (Thu, 03 Dec 2026)",
+  "- Rockstar Games Confirms Third Protagonist Was Considered for GTA 6, And Players May Have Even Discovered Them - IGN (Thu, 03 Dec 2026)",
+  "- GTA 6 can teach you to buy flowers. Real love? That's harder - Axios (Wed, 02 Dec 2026)",
+  "- Charlotte tech repair shop overwhelmed with console issues after GTA 6 launch - Queen City News (Thu, 03 Dec 2026)",
+  "- Clothing store locations and options in GTA 6 - Polygon.com (Wed, 02 Dec 2026)",
+  "- GTA 6 Gyms Map: All 9 Gym Locations & Membership Prices - Mobalytics (Thu, 03 Dec 2026)",
+  "- Major piracy group releases GTA 6 PC port with smaller size, in new threat to Rockstar - Notebookcheck (Thu, 03 Dec 2026)",
+  "- GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious - Digiday (Thu, 03 Dec 2026)"
  ]
 }
