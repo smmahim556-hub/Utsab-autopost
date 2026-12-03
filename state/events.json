@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-03T07:11:07.110Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1677536600533767\"}"
-  },
-  {
-    "at": "2026-12-03T07:11:13.403Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131895295459930 (https://utsabtv.com/tongi-five-day-joint-ijtema-begins-over-two-lakh-devotees)"
-  },
-  {
-    "at": "2026-12-03T07:11:19.660Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1864100581605133\"}"
-  },
-  {
-    "at": "2026-12-03T07:15:12.018Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152171737140193 ()"
-  },
-  {
     "at": "2026-12-03T07:15:17.446Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2465984283931665\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-03T08:39:00.719Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-03T08:52:35.788Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152180227140193 (https://utsabtv.com/saudi-arabia-starts-hajj-registration-2027-nusuk)"
+  },
+  {
+    "at": "2026-12-03T08:52:42.073Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1201066522491032\"}"
+  },
+  {
+    "at": "2026-12-03T08:52:48.286Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131912851459930 (https://utsabtv.com/saudi-arabia-starts-hajj-registration-2027-nusuk)"
+  },
+  {
+    "at": "2026-12-03T08:52:54.584Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29676049578656788\"}"
   }
 ]
