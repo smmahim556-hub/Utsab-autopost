@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-03T05:12:29.322Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1131607789758681\"}"
-  },
-  {
-    "at": "2026-12-03T05:12:32.813Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119348155533116 ()"
-  },
-  {
-    "at": "2026-12-03T05:12:38.444Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1533411938772342\"}"
-  },
-  {
-    "at": "2026-12-03T05:15:35.929Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152159959140193 (https://utsabtv.com/jharkhand-cement-truck-overturns-auto-rickshaw-11-killed-gumla)"
-  },
-  {
-    "at": "2026-12-03T05:15:43.360Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1955084928788166\"}"
-  },
-  {
     "at": "2026-12-03T05:15:49.364Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131878165459930 (https://utsabtv.com/jharkhand-cement-truck-overturns-auto-rickshaw-11-killed-gumla)"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-03T06:58:19.694Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4753147291572072\"}"
+  },
+  {
+    "at": "2026-12-03T07:04:15.504Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T07:05:42.205Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152169343140193 (https://utsabtv.com/narayanganj-mobile-phone-factory-fire-under-control)"
+  },
+  {
+    "at": "2026-12-03T07:05:48.183Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1799801741282877\"}"
+  },
+  {
+    "at": "2026-12-03T07:05:54.642Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131893315459930 (https://utsabtv.com/narayanganj-mobile-phone-factory-fire-under-control)"
+  },
+  {
+    "at": "2026-12-03T07:06:01.409Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1943312870380626\"}"
   }
 ]
