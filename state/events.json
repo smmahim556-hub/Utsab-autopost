@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T01:30:26.016Z",
-    "text": "weather বরিশাল FAILED (try 1): fetch failed"
-  },
-  {
-    "at": "2026-12-03T01:35:02.524Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1182419551027359\"}"
-  },
-  {
     "at": "2026-12-03T01:35:09.874Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1179294404436063\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T03:32:58.687Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1926323752044812\"}"
+  },
+  {
+    "at": "2026-12-03T04:01:55.823Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152155093140193\"}"
+  },
+  {
+    "at": "2026-12-03T04:02:02.149Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131869147459930\"}"
   }
 ]
