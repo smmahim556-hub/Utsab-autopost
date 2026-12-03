@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T11:22:29.492Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"3563932833789089\"}"
-  },
-  {
-    "at": "2026-12-03T11:34:12.616Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-03T11:49:41.866Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T13:45:01.603Z",
     "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-03T14:02:04.733Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152213023140193 https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar"
+  },
+  {
+    "at": "2026-12-03T14:02:14.844Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122131958721459930 https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar"
   }
 ]
