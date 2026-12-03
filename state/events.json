@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-03T05:31:03.649Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152161711140193 (https://utsabtv.com/chapainawabganj-pickup-206kg-ganja-seized-driver-arrested-db-police)"
-  },
-  {
     "at": "2026-12-03T05:31:10.086Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1636903425120584\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-03T07:15:35.636Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2350666702396620\"}"
+  },
+  {
+    "at": "2026-12-03T07:20:08.100Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
