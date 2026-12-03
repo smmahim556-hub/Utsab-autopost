@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-03T08:30:42.819Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1642949830909782\"}"
-  },
-  {
-    "at": "2026-12-03T08:30:45.660Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131909449459930 ()"
-  },
-  {
-    "at": "2026-12-03T08:30:51.361Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1411817534361457\"}"
-  },
-  {
-    "at": "2026-12-03T08:39:00.719Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-03T08:52:35.788Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152180227140193 (https://utsabtv.com/saudi-arabia-starts-hajj-registration-2027-nusuk)"
-  },
-  {
-    "at": "2026-12-03T08:52:42.073Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1201066522491032\"}"
-  },
-  {
-    "at": "2026-12-03T08:52:48.286Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131912851459930 (https://utsabtv.com/saudi-arabia-starts-hajj-registration-2027-nusuk)"
-  },
-  {
-    "at": "2026-12-03T08:52:54.584Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29676049578656788\"}"
-  },
-  {
     "at": "2026-12-03T08:55:13.805Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-03T10:14:46.688Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T10:20:22.384Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152189995140193 ()"
+  },
+  {
+    "at": "2026-12-03T10:20:27.742Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1166339715876994\"}"
+  },
+  {
+    "at": "2026-12-03T10:20:31.021Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131924929459930 ()"
+  },
+  {
+    "at": "2026-12-03T10:20:37.315Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2239945590205737\"}"
+  },
+  {
+    "at": "2026-12-03T10:20:40.910Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119408209533116 ()"
+  },
+  {
+    "at": "2026-12-03T10:20:46.139Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1040450455751147\"}"
+  },
+  {
+    "at": "2026-12-03T10:20:52.383Z",
+    "text": "mirror: 872606492607357_122152189149140193 (video) -> Digital 1198677443108552"
+  },
+  {
+    "at": "2026-12-03T10:20:57.071Z",
+    "text": "mirror: 872606492607357_122152189737140193 (video) -> Digital 1507932381484938"
   }
 ]
