@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T10:12:31.914Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1221121160874519\"}"
-  },
-  {
-    "at": "2026-12-03T10:12:35.715Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131923603459930 ()"
-  },
-  {
     "at": "2026-12-03T10:12:41.888Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1517116913622328\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T11:22:29.492Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"3563932833789089\"}"
+  },
+  {
+    "at": "2026-12-03T11:33:03.189Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152198473140193\"}"
+  },
+  {
+    "at": "2026-12-03T11:33:10.013Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131935261459930\"}"
   }
 ]
