@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-03T09:00:21.136Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1168400849076987\"}"
-  },
-  {
-    "at": "2026-12-03T09:00:24.924Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131914069459930 ()"
-  },
-  {
-    "at": "2026-12-03T09:00:31.909Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1767209894349174\"}"
-  },
-  {
-    "at": "2026-12-03T09:06:33.256Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2169763563613601\"}"
-  },
-  {
-    "at": "2026-12-03T09:06:40.581Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"29682709614702027\"}"
-  },
-  {
-    "at": "2026-12-03T09:10:56.925Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-03T09:18:53.883Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152183515140193 ()"
-  },
-  {
-    "at": "2026-12-03T09:18:59.782Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2297322301167147\"}"
-  },
-  {
     "at": "2026-12-03T09:19:02.279Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131916877459930 ()"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-03T10:30:23.453Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T10:33:07.434Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152191417140193 ()"
+  },
+  {
+    "at": "2026-12-03T10:33:14.684Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1498880715535939\"}"
+  },
+  {
+    "at": "2026-12-03T10:33:19.023Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131927053459930 ()"
+  },
+  {
+    "at": "2026-12-03T10:33:25.456Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1009636111665889\"}"
+  },
+  {
+    "at": "2026-12-03T10:33:46.898Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152191723140193 (https://utsabtv.com/sheikh-hasina-return-december-16-31-report-irrelevant-state-minister)"
+  },
+  {
+    "at": "2026-12-03T10:33:53.661Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1143323758503274\"}"
+  },
+  {
+    "at": "2026-12-03T10:34:00.182Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131927365459930 (https://utsabtv.com/sheikh-hasina-return-december-16-31-report-irrelevant-state-minister)"
+  },
+  {
+    "at": "2026-12-03T10:34:06.732Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1163014809456744\"}"
   }
 ]
