@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-03T08:11:06.773Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152176639140193 ()"
-  },
-  {
-    "at": "2026-12-03T08:11:13.334Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1156966730536569\"}"
-  },
-  {
-    "at": "2026-12-03T08:11:16.728Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131906335459930 ()"
-  },
-  {
-    "at": "2026-12-03T08:11:22.593Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2144461292849385\"}"
-  },
-  {
     "at": "2026-12-03T08:11:33.084Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-03T09:22:00.466Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1162612156239738\"}"
+  },
+  {
+    "at": "2026-12-03T09:24:53.879Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152184427140193 (https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage)"
+  },
+  {
+    "at": "2026-12-03T09:24:59.123Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1808961993733059\"}"
+  },
+  {
+    "at": "2026-12-03T09:25:03.461Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131917855459930 (https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage)"
+  },
+  {
+    "at": "2026-12-03T09:25:09.223Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2462125430988214\"}"
   }
 ]
