@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-03T07:11:00.162Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152171107140193 (https://utsabtv.com/tongi-five-day-joint-ijtema-begins-over-two-lakh-devotees)"
-  },
-  {
     "at": "2026-12-03T07:11:07.110Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1677536600533767\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-03T08:30:51.361Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1411817534361457\"}"
+  },
+  {
+    "at": "2026-12-03T08:39:00.719Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
