@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-03T09:27:41.618Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-03T09:43:03.913Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-03T09:59:19.093Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-03T10:02:26.898Z",
-    "text": "album on Page 872606492607357: 872606492607357_122152187955140193 https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage"
-  },
-  {
-    "at": "2026-12-03T10:02:39.923Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122131921995459930 https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage"
-  },
-  {
-    "at": "2026-12-03T10:12:25.471Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152188879140193 ()"
-  },
-  {
     "at": "2026-12-03T10:12:31.914Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1221121160874519\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-03T11:17:44.651Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T11:22:04.864Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152196211140193 ()"
+  },
+  {
+    "at": "2026-12-03T11:22:11.068Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1914941426343340\"}"
+  },
+  {
+    "at": "2026-12-03T11:22:13.948Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131934097459930 ()"
+  },
+  {
+    "at": "2026-12-03T11:22:19.749Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1744298943721696\"}"
+  },
+  {
+    "at": "2026-12-03T11:22:24.200Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119418835533116 ()"
+  },
+  {
+    "at": "2026-12-03T11:22:29.492Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"3563932833789089\"}"
   }
 ]
