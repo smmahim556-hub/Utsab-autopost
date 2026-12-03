@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-03T06:43:30.875Z",
-    "text": "mirror: 872606492607357_122152165785140193 (video) -> Digital 2124928584859477"
-  },
-  {
-    "at": "2026-12-03T06:58:02.728Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152168197140193 (https://utsabtv.com/ashraf-hakimi-wins-african-footballer-of-the-year-second-consecutive-time)"
-  },
-  {
-    "at": "2026-12-03T06:58:08.343Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1486839330062211\"}"
-  },
-  {
-    "at": "2026-12-03T06:58:13.933Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131892097459930 (https://utsabtv.com/ashraf-hakimi-wins-african-footballer-of-the-year-second-consecutive-time)"
-  },
-  {
-    "at": "2026-12-03T06:58:19.694Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4753147291572072\"}"
-  },
-  {
-    "at": "2026-12-03T07:04:15.504Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-03T07:05:42.205Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152169343140193 (https://utsabtv.com/narayanganj-mobile-phone-factory-fire-under-control)"
-  },
-  {
     "at": "2026-12-03T07:05:48.183Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1799801741282877\"}"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-03T08:11:33.084Z",
     "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-03T08:17:15.347Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152177365140193 ()"
+  },
+  {
+    "at": "2026-12-03T08:17:20.991Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29111459241814047\"}"
+  },
+  {
+    "at": "2026-12-03T08:17:24.174Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131907217459930 ()"
+  },
+  {
+    "at": "2026-12-03T08:17:29.861Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1160063253476279\"}"
+  },
+  {
+    "at": "2026-12-03T08:17:33.484Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119382931533116 ()"
+  },
+  {
+    "at": "2026-12-03T08:17:39.064Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1952031686175198\"}"
+  },
+  {
+    "at": "2026-12-03T08:17:46.888Z",
+    "text": "mirror: 872606492607357_122152177083140193 (video) -> Digital 1617738040153740"
   }
 ]
