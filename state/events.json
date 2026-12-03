@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-03T10:12:35.715Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131923603459930 ()"
-  },
-  {
-    "at": "2026-12-03T10:12:41.888Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1517116913622328\"}"
-  },
-  {
-    "at": "2026-12-03T10:14:46.688Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-03T10:20:22.384Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152189995140193 ()"
-  },
-  {
-    "at": "2026-12-03T10:20:27.742Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1166339715876994\"}"
-  },
-  {
     "at": "2026-12-03T10:20:31.021Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131924929459930 ()"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-03T11:34:12.616Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T11:49:41.866Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-03T11:50:05.998Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152199367140193 (https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar)"
+  },
+  {
+    "at": "2026-12-03T11:50:12.611Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1178547361278730\"}"
+  },
+  {
+    "at": "2026-12-03T11:50:19.144Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131937481459930 (https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar)"
+  },
+  {
+    "at": "2026-12-03T11:50:25.954Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1206975085328210\"}"
   }
 ]
