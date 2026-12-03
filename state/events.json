@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T06:13:28.127Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131886061459930 ()"
-  },
-  {
-    "at": "2026-12-03T06:13:34.274Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1440267494761708\"}"
-  },
-  {
     "at": "2026-12-03T06:13:38.110Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122119359087533116 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T07:52:46.926Z",
     "text": "mirror: 872606492607357_122152174821140193 (video) -> Digital 1622788495739503"
+  },
+  {
+    "at": "2026-12-03T08:04:00.676Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152175997140193\"}"
+  },
+  {
+    "at": "2026-12-03T08:04:09.522Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131905237459930\"}"
   }
 ]
