@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-03T07:05:48.183Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1799801741282877\"}"
-  },
-  {
     "at": "2026-12-03T07:05:54.642Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122131893315459930 (https://utsabtv.com/narayanganj-mobile-phone-factory-fire-under-control)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-03T08:17:46.888Z",
     "text": "mirror: 872606492607357_122152177083140193 (video) -> Digital 1617738040153740"
+  },
+  {
+    "at": "2026-12-03T08:23:18.440Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
