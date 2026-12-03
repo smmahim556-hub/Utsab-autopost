@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-03T01:00:25.296Z",
-    "text": "weather ঢাকা FAILED (try 1): fetch failed"
-  },
-  {
-    "at": "2026-12-03T01:05:46.535Z",
-    "text": "weather ঢাকা FAILED (try 2): fetch failed"
-  },
-  {
-    "at": "2026-12-03T01:10:19.496Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2363775927714514\"}"
-  },
-  {
-    "at": "2026-12-03T01:10:25.112Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1465411009052419\"}"
-  },
-  {
-    "at": "2026-12-03T01:15:17.742Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1172150472442228\"}"
-  },
-  {
-    "at": "2026-12-03T01:15:26.565Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1135675039298235\"}"
-  },
-  {
     "at": "2026-12-03T01:15:39.232Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-03T02:08:23.244Z",
     "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131853529459930\"}"
+  },
+  {
+    "at": "2026-12-03T03:15:29.685Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152152207140193 ()"
+  },
+  {
+    "at": "2026-12-03T03:15:36.422Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"976078818653301\"}"
+  },
+  {
+    "at": "2026-12-03T03:15:39.631Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131860879459930 ()"
+  },
+  {
+    "at": "2026-12-03T03:15:45.451Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2397232334356405\"}"
+  },
+  {
+    "at": "2026-12-03T03:15:49.777Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119330143533116 ()"
+  },
+  {
+    "at": "2026-12-03T03:15:56.398Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1636873828241579\"}"
   }
 ]
