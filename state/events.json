@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-03T07:52:46.926Z",
-    "text": "mirror: 872606492607357_122152174821140193 (video) -> Digital 1622788495739503"
-  },
-  {
-    "at": "2026-12-03T08:04:00.676Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152175997140193\"}"
-  },
-  {
-    "at": "2026-12-03T08:04:09.522Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131905237459930\"}"
-  },
-  {
-    "at": "2026-12-03T08:08:04.733Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-03T08:11:06.773Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152176639140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-03T09:19:17.857Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1762506855207234\"}"
+  },
+  {
+    "at": "2026-12-03T09:21:38.752Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152183947140193 (https://utsabtv.com/gazipur-garment-factory-gas-cylinder-explosion-nine-workers-burnt)"
+  },
+  {
+    "at": "2026-12-03T09:21:45.903Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1888708959232527\"}"
+  },
+  {
+    "at": "2026-12-03T09:21:52.453Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122131917381459930 (https://utsabtv.com/gazipur-garment-factory-gas-cylinder-explosion-nine-workers-burnt)"
+  },
+  {
+    "at": "2026-12-03T09:22:00.466Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1162612156239738\"}"
   }
 ]
