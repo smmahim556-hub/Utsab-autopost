@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T00:31:34.923Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122131841379459930 ()"
-  },
-  {
-    "at": "2026-12-03T00:31:45.119Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1866149751376319\"}"
-  },
-  {
     "at": "2026-12-03T01:00:25.296Z",
     "text": "weather ঢাকা FAILED (try 1): fetch failed"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-03T02:04:46.346Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2338878136905265\"}"
+  },
+  {
+    "at": "2026-12-03T02:08:16.658Z",
+    "text": "weather reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152147023140193\"}"
+  },
+  {
+    "at": "2026-12-03T02:08:23.244Z",
+    "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122131853529459930\"}"
   }
 ]
