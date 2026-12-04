@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:58:33.292Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132100855459930 (https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing)"
-  },
-  {
-    "at": "2026-12-04T08:58:39.688Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1152214474218780\"}"
-  },
-  {
-    "at": "2026-12-04T09:01:02.167Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152305759140193 ()"
-  },
-  {
     "at": "2026-12-04T09:01:08.086Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2270880700524175\"}"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-12-04T10:27:52.594Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-04T10:42:10.353Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"898633869980191\"}"
+  },
+  {
+    "at": "2026-12-04T10:42:15.442Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1491582982923085\"}"
+  },
+  {
+    "at": "2026-12-04T10:43:23.200Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
