@@ -152,11 +152,11 @@
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
   {
-    "at": "2026-12-04T12:02:45.080Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152320885140193\"}"
+    "at": "2026-12-04T12:02:51.351Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1176497911562843\"}"
   },
   {
-    "at": "2026-12-04T12:02:52.457Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132134863459930\"}"
+    "at": "2026-12-04T12:02:57.132Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2243704156446469\"}"
   }
 ]
