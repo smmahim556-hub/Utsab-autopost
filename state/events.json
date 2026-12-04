@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-04T04:41:54.756Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:42:35.028Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:43:42.546Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:45:17.749Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:46:40.679Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-04T04:48:01.739Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-04T05:24:29.642Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-04T05:25:55.905Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-04T05:26:16.833Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152284981140193 (https://utsabtv.com/joypurhat-bus-three-wheeler-collision-two-women-killed-five-injured)"
+  },
+  {
+    "at": "2026-12-04T05:26:23.833Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1516091083723509\"}"
+  },
+  {
+    "at": "2026-12-04T05:26:30.422Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132075691459930 (https://utsabtv.com/joypurhat-bus-three-wheeler-collision-two-women-killed-five-injured)"
+  },
+  {
+    "at": "2026-12-04T05:26:36.967Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1653044539019114\"}"
   }
 ]
