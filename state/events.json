@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-04T10:20:44.629Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132116989459930 ()"
-  },
-  {
-    "at": "2026-12-04T10:20:50.329Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1704696601249502\"}"
-  },
-  {
-    "at": "2026-12-04T10:20:54.006Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119675551533116 ()"
-  },
-  {
-    "at": "2026-12-04T10:21:00.328Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1656034689605421\"}"
-  },
-  {
-    "at": "2026-12-04T10:22:18.438Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152312671140193 ()"
-  },
-  {
-    "at": "2026-12-04T10:22:24.162Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1840198160436433\"}"
-  },
-  {
-    "at": "2026-12-04T10:22:27.366Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132117571459930 ()"
-  },
-  {
-    "at": "2026-12-04T10:22:33.287Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1694495415671299\"}"
-  },
-  {
     "at": "2026-12-04T10:27:52.594Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-04T12:24:04.225Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1863919911589740\"}"
+  },
+  {
+    "at": "2026-12-04T12:25:48.466Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152323807140193 ()"
+  },
+  {
+    "at": "2026-12-04T12:25:53.967Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1886242465841853\"}"
+  },
+  {
+    "at": "2026-12-04T12:25:56.847Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132139279459930 ()"
+  },
+  {
+    "at": "2026-12-04T12:26:02.606Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1044406738699375\"}"
+  },
+  {
+    "at": "2026-12-04T12:26:25.266Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152324047140193 (https://utsabtv.com/bgb-never-back-down-protecting-sovereignty-dg-ashrafuzzaman-hathichhara)"
+  },
+  {
+    "at": "2026-12-04T12:26:30.433Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1475691308002975\"}"
+  },
+  {
+    "at": "2026-12-04T12:26:35.252Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132139573459930 (https://utsabtv.com/bgb-never-back-down-protecting-sovereignty-dg-ashrafuzzaman-hathichhara)"
+  },
+  {
+    "at": "2026-12-04T12:26:40.308Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1426817292866316\"}"
   }
 ]
