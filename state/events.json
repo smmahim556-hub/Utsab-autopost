@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-04T05:26:30.422Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132075691459930 (https://utsabtv.com/joypurhat-bus-three-wheeler-collision-two-women-killed-five-injured)"
-  },
-  {
-    "at": "2026-12-04T05:26:36.967Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1653044539019114\"}"
-  },
-  {
     "at": "2026-12-04T05:27:54.952Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-04T07:02:43.591Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-04T07:05:42.663Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152294017140193\"}"
+  },
+  {
+    "at": "2026-12-04T07:05:50.240Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132086791459930\"}"
   }
 ]
