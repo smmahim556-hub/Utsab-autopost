@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:42:48.661Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1125811736958571\"}"
-  },
-  {
-    "at": "2026-12-04T08:42:56.072Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132098857459930 (https://utsabtv.com/brahmanbaria-brac-office-petrol-bomb-attack-akhaura-night-guard)"
-  },
-  {
     "at": "2026-12-04T08:43:02.534Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1449971500452289\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-04T09:56:32.403Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-04T10:01:27.304Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152310937140193 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
+  },
+  {
+    "at": "2026-12-04T10:01:36.581Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122132113899459930 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
   }
 ]
