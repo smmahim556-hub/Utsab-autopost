@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:35:01.163Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1756894872464347\"}"
-  },
-  {
-    "at": "2026-12-04T08:38:59.054Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T08:39:26.661Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152302459140193 (https://utsabtv.com/rizvi-fugitive-dictator-cannot-return-received-flowers)"
-  },
-  {
-    "at": "2026-12-04T08:39:35.812Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1819885502560808\"}"
-  },
-  {
     "at": "2026-12-04T08:39:42.753Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132097987459930 (https://utsabtv.com/rizvi-fugitive-dictator-cannot-return-received-flowers)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T09:20:14.816Z",
     "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-04T09:23:06.452Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152307727140193 ()"
+  },
+  {
+    "at": "2026-12-04T09:23:13.050Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1473226827571302\"}"
+  },
+  {
+    "at": "2026-12-04T09:23:16.216Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132107245459930 ()"
+  },
+  {
+    "at": "2026-12-04T09:23:22.183Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1476646735529857\"}"
   }
 ]
