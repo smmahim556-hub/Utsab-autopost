@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-04T07:21:58.273Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132088711459930 ()"
-  },
-  {
-    "at": "2026-12-04T07:22:04.632Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1515497323817693\"}"
-  },
-  {
-    "at": "2026-12-04T07:35:24.971Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T07:51:15.642Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-04T08:03:38.435Z",
     "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152299171140193\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T08:54:26.699Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-04T08:58:19.437Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152305297140193 (https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing)"
+  },
+  {
+    "at": "2026-12-04T08:58:26.032Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1410912452116558\"}"
+  },
+  {
+    "at": "2026-12-04T08:58:33.292Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132100855459930 (https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing)"
+  },
+  {
+    "at": "2026-12-04T08:58:39.688Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1152214474218780\"}"
   }
 ]
