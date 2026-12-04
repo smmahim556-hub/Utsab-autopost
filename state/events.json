@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-03T22:36:08.244Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1172208115288944\"}"
-  },
-  {
-    "at": "2026-12-03T22:36:13.656Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1686674756268045\"}"
-  },
-  {
-    "at": "2026-12-03T22:44:37.513Z",
-    "text": "prayer reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152257975140193\"}"
-  },
-  {
-    "at": "2026-12-03T22:44:44.530Z",
-    "text": "prayer reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132021637459930\"}"
-  },
-  {
     "at": "2026-12-03T22:46:36.841Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T02:08:06.971Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"934043203025435\"}"
+  },
+  {
+    "at": "2026-12-04T02:11:23.064Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152272549140193 ()"
+  },
+  {
+    "at": "2026-12-04T02:11:29.389Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1028215450346619\"}"
+  },
+  {
+    "at": "2026-12-04T02:11:33.772Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132045601459930 ()"
+  },
+  {
+    "at": "2026-12-04T02:11:40.574Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1186398494045577\"}"
   }
 ]
