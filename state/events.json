@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-04T06:13:33.477Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1457099059738593\"}"
-  },
-  {
-    "at": "2026-12-04T06:13:37.018Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132080065459930 ()"
-  },
-  {
-    "at": "2026-12-04T06:13:44.418Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1131095476429121\"}"
-  },
-  {
-    "at": "2026-12-04T06:13:48.781Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119623729533116 ()"
-  },
-  {
     "at": "2026-12-04T06:13:55.017Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2215645799306281\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T08:23:08.877Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-04T08:34:39.477Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152301973140193 (https://utsabtv.com/bgb-arrests-five-illegal-immigrants-human-trafficker-kanighat-border)"
+  },
+  {
+    "at": "2026-12-04T08:34:46.131Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2414439745629353\"}"
+  },
+  {
+    "at": "2026-12-04T08:34:54.229Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132096949459930 (https://utsabtv.com/bgb-arrests-five-illegal-immigrants-human-trafficker-kanighat-border)"
+  },
+  {
+    "at": "2026-12-04T08:35:01.163Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1756894872464347\"}"
   }
 ]
