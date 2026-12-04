@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:43:02.534Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1449971500452289\"}"
-  },
-  {
     "at": "2026-12-04T08:46:40.666Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152303617140193 (https://utsabtv.com/space-arms-race-us-china-russia-orbital-weapons-2026)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-04T10:01:36.581Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122132113899459930 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
+  },
+  {
+    "at": "2026-12-04T10:12:48.038Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
