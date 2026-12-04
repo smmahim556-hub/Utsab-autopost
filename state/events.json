@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-03T17:34:16.888Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1083359921391815\"}"
-  },
-  {
-    "at": "2026-12-03T17:34:47.204Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}"
-  },
-  {
     "at": "2026-12-03T17:34:50.990Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122119494711533116 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-04T01:03:05.501Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1526851922619673\"}"
+  },
+  {
+    "at": "2026-12-04T01:08:18.190Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1492834949604912\"}"
+  },
+  {
+    "at": "2026-12-04T01:08:24.058Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4612417322419957\"}"
   }
 ]
