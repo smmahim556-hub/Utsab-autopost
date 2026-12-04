@@ -87,17 +87,23 @@
     "https://utsabtv.com/nasirnagar-grameen-bank-haripur-branch-fire-no-damage",
     "https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar",
     "https://utsabtv.com/magura-municipal-bnp-torch-procession-protest-banned-awami-league-anarchy",
-    "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
+    "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing",
+    "https://utsabtv.com/coast-guard-seizes-oil-tanker-illegal-fuel-scrap-sundarbans-18-arrested"
   ],
   "date": "2026-12-04",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
+    "960": "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing",
+    "1200": "https://utsabtv.com/coast-guard-seizes-oil-tanker-illegal-fuel-scrap-sundarbans-18-arrested"
   },
   "failedAt": 1793700193463
 }
