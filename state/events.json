@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-04T12:26:40.308Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1426817292866316\"}"
-  },
-  {
-    "at": "2026-12-04T12:29:43.530Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152324545140193 (https://utsabtv.com/bgb-three-missing-soldiers-bodies-recovered-ruma-knf-clash-dg-visit)"
-  },
-  {
     "at": "2026-12-04T12:29:50.676Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1454503493563691\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-04T14:31:04.222Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3282720925270708\"}"
+  },
+  {
+    "at": "2026-12-04T15:02:22.466Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152340043140193\"}"
+  },
+  {
+    "at": "2026-12-04T15:02:29.951Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132168295459930\"}"
   }
 ]
