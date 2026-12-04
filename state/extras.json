@@ -1,7 +1,14 @@
 {
   "date": "2026-12-04",
-  "done": {},
-  "finished": [],
+  "done": {
+    "QUIZANS": [
+      "872606492607357",
+      "1276101408920358"
+    ]
+  },
+  "finished": [
+    "QUIZANS"
+  ],
   "usedPoll": [
     "https://utsabtv.com/jairo-president-meets-prime-minister-calls-increased-japanese-investment-bangladesh",
     "https://utsabtv.com/garment-workers-blockade-mirpur-10-demanding-minimum-30000-taka-salary",
