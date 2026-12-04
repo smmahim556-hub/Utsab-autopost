@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:39:50.643Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1908263243943509\"}"
-  },
-  {
     "at": "2026-12-04T08:42:41.545Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152302951140193 (https://utsabtv.com/brahmanbaria-brac-office-petrol-bomb-attack-akhaura-night-guard)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-04T09:25:42.873Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-04T09:40:57.960Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
