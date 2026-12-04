@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের প্রথম আপডেট",
- "head2": "সাতটি বড় সমস্যার সমাধান",
- "caption": "জিটিএ সিক্স গেমারদের জন্য বড় খবর। গেমটির প্রথম অফিশিয়াল আপডেট প্রকাশ করেছে রকস্টার গেমস।",
+ "head1": "জিটিএ সিক্সের পিসি সংস্করণ",
+ "head2": "অফিশিয়াল মুক্তির ঘোষণা দিলো টেক-টু",
+ "caption": "ইন্টারনেটে থাকা হাজার হাজার অনানুষ্ঠানিক পোর্ট প্রজেক্ট সরিয়ে নেওয়ার পাশাপাশি পিসির জন্য জিটিএ সিক্সের অফিশিয়াল বাণিজ্যিক মুক্তির কথা নিশ্চিত করেছে টেক-টু। জিটিএ সিক্সের পিসি সংস্করণ নিয়ে আপনার মতামত কমেন্টে জানান।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স মুক্তির পর গেমারদের অভিযোগের ভিত্তিতে প্রথম প্যাচ বা আপডেট নিয়ে এলো রকস্টার গেমস।",
-   "sub": "জিটিএ সিক্সের প্রথম আপডেট প্রকাশ"
+   "say": "ইন্টারনেট থেকে হাজার হাজার অনানুষ্ঠানিক জিটিএ সিক্স পিসি পোর্ট প্রজেক্ট সরিয়ে নিচ্ছে টেক-টু।",
+   "sub": "অনানুষ্ঠানিক GTA 6 প্রজেক্ট সরাচ্ছে টেক-টু"
   },
   {
-   "say": "এই আপডেটে ফ্যানদের জানানো সাতটি বড় সমস্যার সমাধান করা হয়েছে বলে জানিয়েছে সংবাদমাধ্যম ম্যাশএবল।",
-   "sub": "৭টি বড় সমস্যার সমাধান"
+   "say": "অনলাইনে ছড়ি​য়ে থাকা এসব অননুমোদিত প্রজেক্টের বিরুদ্ধে সরাসরি ব্যবস্থা নিয়েছে প্রতিষ্ঠানটি।",
+   "sub": "অননুমোদিত পোর্ট প্রজেক্টের বিরুদ্ধে আইনি ব্যবস্থা"
   },
   {
-   "say": "বিশেষ করে গেমের ভেতরে টাকা উপার্জনের একটি জনপ্রিয় গ্লিচ বা ত্রুটি সরিয়ে ফেলেছে রকস্টার।",
-   "sub": "টাকা উপার্জনের গ্লিচ বন্ধ"
+   "say": "আর এই পদক্ষেপ নেওয়ার সময়ই পিসির জন্য জিটিএ সিক্সের রিলিজের তথ্য সামনে এনেছে টেক-টু।",
+   "sub": "PC-তে GTA 6-এর রিলিজ নিশ্চিত"
   },
   {
-   "say": "পাশাপাশি গেমটির পিসি ভার্সন নিয়ে একটি পাইরেসি গ্রুপের হুমকির খবরও পাওয়া যাচ্ছে।",
-   "sub": "পিসি ভার্সনে পাইরেসির হুমকি"
+   "say": "তারা নিশ্চিত করেছে পিসির জন্য জিটিএ সিক্সের অফিশিয়াল বাণিজ্যিক রিলিজ আসবে।",
+   "sub": "আসছে অফিশিয়াল PC সংস্করণ"
   },
   {
-   "say": "এদিকে ইউটিউবে জিটিএ সিক্সের মুক্তি নিয়ে দর্শকদের আগ্রহের সংখ্যা সবাইকে অবাক করে দিয়েছে।",
-   "sub": "ইউটিউবে ভিউয়ের নতুন রেকর্ড"
+   "say": "ফলে ভুয়া বা অনানুষ্ঠানিক পোর্ট বাদ দিয়ে অফিশিয়াল পিসি গেম পাবেন গেমাররা।",
+   "sub": "গেমাররা পাবেন অফিশিয়াল PC গেম"
   },
   {
-   "say": "গেমটির এই নতুন আপডেট কি আপনার খেলার অভিজ্ঞতা উন্নত করেছে? আমাদের কমেন্টে জানান।",
+   "say": "জিটিএ সিক্সের এই পিসি রিলিজের সিদ্ধান্ত নিয়ে আপনার মতামত কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
- "model": "gemini-3-flash-preview",
+ "model": "gemini-3.5-flash",
  "sources": [],
  "context": [
-  "- The first 'GTA 6' patch is live: 7 fixes address fan complaints - Mashable (Thu, 03 Dec 2026)",
-  "- Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else - Kotaku (Wed, 02 Dec 2026)",
-  "- Rockstar Explains Why You Can't Enter 'GTA 6's' Casinos - Forbes (Thu, 03 Dec 2026)",
-  "- Rockstar Games Confirms Third Protagonist Was Considered for GTA 6, And Players May Have Even Discovered Them - IGN (Thu, 03 Dec 2026)",
-  "- GTA 6 can teach you to buy flowers. Real love? That's harder - Axios (Wed, 02 Dec 2026)",
-  "- Charlotte tech repair shop overwhelmed with console issues after GTA 6 launch - Queen City News (Thu, 03 Dec 2026)",
-  "- Clothing store locations and options in GTA 6 - Polygon.com (Wed, 02 Dec 2026)",
-  "- GTA 6 Gyms Map: All 9 Gym Locations & Membership Prices - Mobalytics (Thu, 03 Dec 2026)",
-  "- Major piracy group releases GTA 6 PC port with smaller size, in new threat to Rockstar - Notebookcheck (Thu, 03 Dec 2026)",
-  "- GTA 6 is a creator-marketing juggernaut, but brand safety fears keep sponsors cautious - Digiday (Thu, 03 Dec 2026)"
+  "- GTA 6 Is Cheaper Than It Looks: News Article - Independent Institute (Thu, 03 Dec 2026)",
+  "- My Wife and I Watch GTA 6's Fake TV Even When We're Not Playing - PCMag (Fri, 04 Dec 2026)",
+  "- 'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them. - Mashable (Fri, 04 Dec 2026)",
+  "- I Suffered Through GTA 6′ s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It - Kotaku (Thu, 03 Dec 2026)",
+  "- GTA 6: The fastest vehicles in Leonida and where to find them - Red Bull (Thu, 03 Dec 2026)",
+  "- While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC - PC Gamer (Thu, 03 Dec 2026)",
+  "- Truth and Justice Caracara GTA 6 Location – Where to Find the Best Off-Road Truck - VICE (Fri, 04 Dec 2026)",
+  "- How to rob ATMs in GTA 6 - Polygon.com (Thu, 03 Dec 2026)",
+  "- The Biggest GTA 6 Merch Drops We've Found So Far in 2026 - IGN (Fri, 04 Dec 2026)",
+  "- All 5 Chapters In GTA 6, Ranked - SVG (Thu, 03 Dec 2026)"
  ]
 }
