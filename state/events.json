@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-04T04:30:13.379Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:31:39.415Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:32:42.423Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:34:06.149Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:34:57.809Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:36:04.566Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-04T04:37:25.006Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-04T04:38:37.024Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -157,6 +129,34 @@
   },
   {
     "at": "2026-12-04T05:15:24.471Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-04T05:19:21.763Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1185894783774017\"}"
+  },
+  {
+    "at": "2026-12-04T05:19:27.659Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"29016938187983334\"}"
+  },
+  {
+    "at": "2026-12-04T05:20:30.868Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152284297140193 ()"
+  },
+  {
+    "at": "2026-12-04T05:20:37.226Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3530966983739586\"}"
+  },
+  {
+    "at": "2026-12-04T05:20:40.638Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132074995459930 ()"
+  },
+  {
+    "at": "2026-12-04T05:20:46.846Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30022013094073519\"}"
+  },
+  {
+    "at": "2026-12-04T05:20:48.630Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
