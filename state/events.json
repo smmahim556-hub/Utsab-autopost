@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-04T07:14:44.614Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122119637211533116 ()"
-  },
-  {
-    "at": "2026-12-04T07:14:50.088Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1150401331044039\"}"
-  },
-  {
-    "at": "2026-12-04T07:19:17.424Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T07:21:47.362Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152295967140193 ()"
-  },
-  {
     "at": "2026-12-04T07:21:54.267Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1552087233087504\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T08:47:00.309Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1812999806655911\"}"
+  },
+  {
+    "at": "2026-12-04T08:51:37.153Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152304169140193 (https://utsabtv.com/president-fakhrul-wants-humane-just-bangladesh-national-textile-day)"
+  },
+  {
+    "at": "2026-12-04T08:51:43.486Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30060670156953407\"}"
+  },
+  {
+    "at": "2026-12-04T08:51:49.408Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132100033459930 (https://utsabtv.com/president-fakhrul-wants-humane-just-bangladesh-national-textile-day)"
+  },
+  {
+    "at": "2026-12-04T08:51:54.409Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1954473069294463\"}"
   }
 ]
