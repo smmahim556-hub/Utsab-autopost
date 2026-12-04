@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-04T10:27:52.594Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T10:42:10.353Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"898633869980191\"}"
-  },
-  {
-    "at": "2026-12-04T10:42:15.442Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1491582982923085\"}"
-  },
-  {
-    "at": "2026-12-04T10:43:23.200Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-04T10:59:04.024Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T12:26:40.308Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1426817292866316\"}"
+  },
+  {
+    "at": "2026-12-04T12:29:43.530Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152324545140193 (https://utsabtv.com/bgb-three-missing-soldiers-bodies-recovered-ruma-knf-clash-dg-visit)"
+  },
+  {
+    "at": "2026-12-04T12:29:50.676Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1454503493563691\"}"
+  },
+  {
+    "at": "2026-12-04T12:29:58.235Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132140335459930 (https://utsabtv.com/bgb-three-missing-soldiers-bodies-recovered-ruma-knf-clash-dg-visit)"
+  },
+  {
+    "at": "2026-12-04T12:30:05.093Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1454847069596345\"}"
   }
 ]
