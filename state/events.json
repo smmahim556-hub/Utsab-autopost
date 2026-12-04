@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-12-04T09:23:16.216Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132107245459930 ()"
-  },
-  {
-    "at": "2026-12-04T09:23:22.183Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1476646735529857\"}"
-  },
-  {
-    "at": "2026-12-04T09:25:42.873Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T09:40:57.960Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T09:56:32.403Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T10:01:27.304Z",
-    "text": "album on Page 872606492607357: 872606492607357_122152310937140193 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
-  },
-  {
-    "at": "2026-12-04T10:01:36.581Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122132113899459930 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing"
-  },
-  {
-    "at": "2026-12-04T10:12:48.038Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-04T10:20:35.191Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152312323140193 ()"
-  },
-  {
-    "at": "2026-12-04T10:20:40.787Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1653478975628238\"}"
-  },
-  {
     "at": "2026-12-04T10:20:44.629Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132116989459930 ()"
   },
@@ -158,5 +118,45 @@
   {
     "at": "2026-12-04T12:02:57.132Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2243704156446469\"}"
+  },
+  {
+    "at": "2026-12-04T12:22:49.126Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152323075140193 ()"
+  },
+  {
+    "at": "2026-12-04T12:22:54.875Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1140954282046383\"}"
+  },
+  {
+    "at": "2026-12-04T12:22:57.945Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132138247459930 ()"
+  },
+  {
+    "at": "2026-12-04T12:23:03.540Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"962283180299434\"}"
+  },
+  {
+    "at": "2026-12-04T12:23:07.719Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119701021533116 ()"
+  },
+  {
+    "at": "2026-12-04T12:23:13.104Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1827017785242234\"}"
+  },
+  {
+    "at": "2026-12-04T12:23:46.595Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152323429140193 (https://utsabtv.com/russia-nuclear-research-centre-fire-sarov-five-staff-killed)"
+  },
+  {
+    "at": "2026-12-04T12:23:52.511Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1550275823822266\"}"
+  },
+  {
+    "at": "2026-12-04T12:23:59.210Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132138763459930 (https://utsabtv.com/russia-nuclear-research-centre-fire-sarov-five-staff-killed)"
+  },
+  {
+    "at": "2026-12-04T12:24:04.225Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1863919911589740\"}"
   }
 ]
