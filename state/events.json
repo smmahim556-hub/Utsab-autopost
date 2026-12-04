@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-04T09:20:14.816Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-12-04T09:23:06.452Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152307727140193 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-04T11:33:23.211Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132129709459930\"}"
+  },
+  {
+    "at": "2026-12-04T11:45:46.426Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
