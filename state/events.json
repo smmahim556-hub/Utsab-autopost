@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:51:49.408Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132100033459930 (https://utsabtv.com/president-fakhrul-wants-humane-just-bangladesh-national-textile-day)"
-  },
-  {
-    "at": "2026-12-04T08:51:54.409Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1954473069294463\"}"
-  },
-  {
-    "at": "2026-12-04T08:54:26.699Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-04T08:58:19.437Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152305297140193 (https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing)"
-  },
-  {
     "at": "2026-12-04T08:58:26.032Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1410912452116558\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-04T10:21:00.328Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1656034689605421\"}"
+  },
+  {
+    "at": "2026-12-04T10:22:18.438Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152312671140193 ()"
+  },
+  {
+    "at": "2026-12-04T10:22:24.162Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1840198160436433\"}"
+  },
+  {
+    "at": "2026-12-04T10:22:27.366Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132117571459930 ()"
+  },
+  {
+    "at": "2026-12-04T10:22:33.287Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1694495415671299\"}"
   }
 ]
