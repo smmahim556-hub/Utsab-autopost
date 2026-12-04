@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-04T05:32:39.890Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132076519459930 (https://utsabtv.com/odisha-toxic-country-liquor-deaths-13-balasore-simulia)"
-  },
-  {
     "at": "2026-12-04T05:32:45.082Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1819041939377239\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-04T07:14:50.088Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1150401331044039\"}"
+  },
+  {
+    "at": "2026-12-04T07:19:17.424Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
