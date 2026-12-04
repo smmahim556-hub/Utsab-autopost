@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-04T08:34:54.229Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132096949459930 (https://utsabtv.com/bgb-arrests-five-illegal-immigrants-human-trafficker-kanighat-border)"
-  },
-  {
     "at": "2026-12-04T08:35:01.163Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1756894872464347\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-04T09:19:04.477Z",
+    "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-04T09:20:14.816Z",
     "text": "missing FAILED: fetch failed"
   }
 ]
