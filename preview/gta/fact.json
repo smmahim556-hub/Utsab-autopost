@@ -1,45 +1,41 @@
 {
- "head1": "জিটিএ সিক্সের বিশাল চমক",
- "head2": "২০টি রেডিওতে ৭০০ গান!",
- "caption": "জিটিএ সিক্স গেমে থাকছে ৭০০টিরও বেশি গান এবং ২০টি আলাদা রেডিও স্টেশন। গত ৯০ বছরের বিভিন্ন যুগের গান ড্রাইভ করার সময় উপভোগ করতে পারবেন গেমাররা।",
+ "head1": "জিটিএ সিক্সের অদ্ভুত এক চমক",
+ "head2": "গেমের ভেতরেই টিভি শো",
+ "caption": "জিটিএ সিক্সের ভার্চুয়াল দুনিয়ায় টিভি শো দেখার অভিজ্ঞতা দারুণ। গেম খেলার বাইরেও অনেকে এই শোগুলো উপভোগ করছেন।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স নিয়ে বিশ্বজুড়ে গেমারদের উন্মাদনা এখন তুঙ্গে।",
-   "sub": "GTA 6 নিয়ে গেমারদের তুঙ্গ উন্মাদনা"
+   "say": "আপনারা কি জানেন, জিটিএ সিক্সের ভেতরে থাকা ফেক টিভি শোগুলো এতটাই জনপ্রিয় যে অনেকে গেম না খেলেও শুধু সেগুলোই দেখেন?",
+   "sub": "গেমের ভেতরেই জনপ্রিয় টিভি শো"
   },
   {
-   "say": "তবে এই গেমের মিউজিক আয়োজন সবাইকে সত্যি অবাক করে দিয়েছে।",
-   "sub": "গেমের গান শোনার ফিচারে চমক"
+   "say": "রকস্টার গেমস এই ভার্চুয়াল টিভি চ্যানেলগুলোতে এমন সব কন্টেন্ট রেখেছে যা বাস্তবের টিভি শোর মতোই বিনোদনমূলক।",
+   "sub": "বাস্তবের মতোই বিনোদনমূলক কন্টেন্ট"
   },
   {
-   "say": "গেমটিতে রাখা হয়েছে মোট বিশটি আলাদা রেডিও স্টেশন।",
-   "sub": "থাকছে মোট ২০টি রেডিও স্টেশন"
+   "say": "এমনকি অনেক খেলোয়াড় গেমের মিশন বাদ দিয়ে সোফায় বসে ঘণ্টার পর ঘণ্টা এই কাল্পনিক শোগুলো উপভোগ করছেন।",
+   "sub": "মিশন বাদ দিয়ে টিভি দেখছেন গেমাররা"
   },
   {
-   "say": "যেখানে গত নব্বই বছরের ইতিহাসের সাতশটিরও বেশি গান যুক্ত করা হয়েছে।",
-   "sub": "৯০ বছরের ৭০০+ গান যুক্ত"
+   "say": "গেমের ভেতরেই এমন একটি আস্ত বিনোদন জগত তৈরি করা সত্যিই এক অনন্য অভিজ্ঞতা।",
+   "sub": "এক অনন্য ভার্চুয়াল অভিজ্ঞতা"
   },
   {
-   "say": "ভাইস সিটিতে গাড়ি চালানোর সময় খেলোয়াড়রা পছন্দমতো রেডিও টিউন করতে পারবেন।",
-   "sub": "পছন্দের গান শুনতে শুনতে ড্রাইভিং"
-  },
-  {
-   "say": "গেমে গান শোনার এই বিশাল আয়োজন আপনার কেমন লাগল, কমেন্টে জানান।",
-   "sub": "আপনার মতামত কমেন্টে জানান!"
+   "say": "আপনারা কি গেমের ভেতরে এমন টিভি শো দেখার সুযোগ পেয়েছেন? কমেন্টে আমাদের জানান।",
+   "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
- "model": "gemini-3.5-flash",
+ "model": "gemini-3.1-flash-lite",
  "sources": [],
  "context": [
-  "- GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history - BBC (Fri, 20 Nov 2026)",
-  "- I Tracked Down All 60 Birds in GTA 6: A Birder’s Guide to Vice City’s Wildlife - National Audubon Society (Fri, 20 Nov 2026)",
-  "- Grand Theft Auto VI Now Available - Rockstar Games (Fri, 20 Nov 2026)",
-  "- I've only sold five copies of GTA 6, says shop owner - BBC (Fri, 20 Nov 2026)",
-  "- MAGA rep says he believes ‘bad parents’ let their kids play GTA 6 - The Independent (Sat, 21 Nov 2026)",
-  "- ‘GTA 6’ Music Breakdown: More Than 700 Songs and 90 Years of Music Across 20 Radio Stations - Variety (Fri, 20 Nov 2026)",
-  "- Grand Theft Auto VI mania could endanger marriages as relationship coach exposes red flag - Fox News (Sat, 21 Nov 2026)",
-  "- ‘Grand Theft Auto 6’ Is Being Review Bombed On Metacritic - Forbes (Sat, 21 Nov 2026)",
-  "- 'GTA 6' on Xbox Series S: How well it actually runs - Mashable (Sun, 22 Nov 2026)",
-  "- Man Claiming To Be Fired Rockstar Engineer Says GTA 6 Is Secretly Tracking Player Behavior and Reporting It to Take-Two - Yahoo Tech (Sat, 21 Nov 2026)"
+  "- Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride - The Guardian (Thu, 03 Dec 2026)",
+  "- GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit - Yahoo (Thu, 03 Dec 2026)",
+  "- Stephen Root on ‘Widow’s Bay,’ ‘It’s Florida, Man,’ GTA 6 - TODAY.com (Fri, 04 Dec 2026)",
+  "- 10 Best Video Games of 2026: G.T.A. 6 and More - The New York Times (Fri, 04 Dec 2026)",
+  "- PSG's Luis Enrique Claims He Beat GTA 6 'A Week Ago' In Response to Question Over Players' Gaming - Bleacher Report (Thu, 03 Dec 2026)",
+  "- Interview: Rockstar’s Rob Nelson on ‘Grand Theft Auto VI’ and Satire in a Post-Satire World - Slant Magazine (Wed, 02 Dec 2026)",
+  "- ‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’ - Forbes (Wed, 02 Dec 2026)",
+  "- The GTA 6 Physical Map Is Now Available From Rockstar Games - Pure Xbox (Thu, 03 Dec 2026)",
+  "- 'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special - IGN (Fri, 04 Dec 2026)",
+  "- GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie - Polygon.com (Thu, 03 Dec 2026)"
  ]
 }

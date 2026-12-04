@@ -131,18 +131,22 @@
     "1406430145892267": "1967015184462701"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-04-fact",
+   "at": "2026-12-04T14:54:49.972Z",
+   "kind": "fact",
+   "head": "জিটিএ সিক্সের অদ্ভুত এক চমক গেমের ভেতরেই টিভি শো",
+   "ids": {
+    "872606492607357": "1452248637021305",
+    "1276101408920358": "1149178420825887",
+    "1406430145892267": "2704240120010617"
+   },
+   "sources": []
   }
  ],
- "offset": 1203.9178780000002,
+ "offset": 159.3768170000003,
  "log": [
-  "2026-11-29T14:55:36.673Z error: ElevenLabs failed",
-  "2026-11-30T06:52:06.106Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-30T06:52:06.204Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-30T06:52:06.279Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-30T06:52:06.345Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-11-30T06:52:08.122Z news: জিটিএ সিক্সের নতুন আপডেট / গেম ক্র্যাশের কারণে রিফান্ড (gemini-3.1-flash-lite)",
-  "2026-11-30T06:52:08.325Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-11-30T06:52:08.419Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-11-30T06:52:08.525Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-11-30T06:52:08.525Z error: ElevenLabs failed",
   "2026-11-30T14:51:54.786Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
@@ -194,6 +198,14 @@
   "2026-12-04T06:51:57.018Z news: জিটিএ সিক্সের পিসি সংস্করণ / অফিশিয়াল মুক্তির ঘোষণা দিলো টেক-টু (gemini-3.5-flash)",
   "2026-12-04T06:53:18.826Z reel 1136354082524957 on 872606492607357",
   "2026-12-04T06:53:25.095Z reel 2234994397450357 on 1276101408920358",
-  "2026-12-04T06:53:32.408Z reel 1967015184462701 on 1406430145892267"
+  "2026-12-04T06:53:32.408Z reel 1967015184462701 on 1406430145892267",
+  "2026-12-04T14:52:37.671Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-04T14:52:37.757Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-04T14:53:01.489Z script retry gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "2026-12-04T14:53:01.899Z script retry gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "2026-12-04T14:53:07.753Z fact: জিটিএ সিক্সের অদ্ভুত এক চমক / গেমের ভেতরেই টিভি শো (gemini-3.1-flash-lite)",
+  "2026-12-04T14:54:30.588Z reel 1452248637021305 on 872606492607357",
+  "2026-12-04T14:54:41.674Z reel 1149178420825887 on 1276101408920358",
+  "2026-12-04T14:54:49.971Z reel 2704240120010617 on 1406430145892267"
  ]
 }
