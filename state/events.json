@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-05T10:07:24.173Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152426389140193 (https://utsabtv.com/pm-tarek-rahman-government-starts-drilling-new-gas-wells)"
-  },
-  {
     "at": "2026-12-05T10:07:29.581Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2364687417715206\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-05T11:33:01.465Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132328891459930\"}"
+  },
+  {
+    "at": "2026-12-05T11:44:45.397Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
