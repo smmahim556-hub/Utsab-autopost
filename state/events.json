@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-05T11:29:28.493Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T11:32:55.733Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152433181140193\"}"
-  },
-  {
-    "at": "2026-12-05T11:33:01.465Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132328891459930\"}"
-  },
-  {
-    "at": "2026-12-05T11:44:45.397Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-05T11:59:57.349Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-05T13:26:54.124Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1388129476599778\"}"
+  },
+  {
+    "at": "2026-12-05T13:41:27.430Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152445817140193 (https://utsabtv.com/president-first-foreign-visit-after-taking-office)"
+  },
+  {
+    "at": "2026-12-05T13:41:32.663Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"913695065104905\"}"
+  },
+  {
+    "at": "2026-12-05T13:41:37.262Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132347995459930 (https://utsabtv.com/president-first-foreign-visit-after-taking-office)"
+  },
+  {
+    "at": "2026-12-05T13:41:42.692Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1851480305997232\"}"
   }
 ]
