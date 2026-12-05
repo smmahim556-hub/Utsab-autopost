@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-05T13:24:32.338Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152443237140193 (https://utsabtv.com/sheikh-hasina-only-solution-gallows-nasiruddin-patwary)"
-  },
-  {
-    "at": "2026-12-05T13:24:39.476Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1178681367941275\"}"
-  },
-  {
     "at": "2026-12-05T13:24:45.557Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132345547459930 (https://utsabtv.com/sheikh-hasina-only-solution-gallows-nasiruddin-patwary)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-05T14:49:00.218Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2048526629887480\"}"
+  },
+  {
+    "at": "2026-12-05T15:02:15.593Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152458765140193\"}"
+  },
+  {
+    "at": "2026-12-05T15:02:21.397Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132363187459930\"}"
   }
 ]
