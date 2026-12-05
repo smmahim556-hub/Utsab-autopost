@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-05T09:09:44.244Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152422273140193 ()"
-  },
-  {
-    "at": "2026-12-05T09:09:51.092Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1891165008574477\"}"
-  },
-  {
-    "at": "2026-12-05T09:09:55.091Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132309331459930 ()"
-  },
-  {
-    "at": "2026-12-05T09:10:02.462Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1859059428474184\"}"
-  },
-  {
-    "at": "2026-12-05T09:24:26.054Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T09:30:10.661Z",
-    "text": "mirror: 872606492607357_122152423701140193 (video) -> Digital 1165188643107813"
-  },
-  {
     "at": "2026-12-05T09:39:40.395Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-05T10:58:18.350Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-05T11:01:00.373Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152430961140193 ()"
+  },
+  {
+    "at": "2026-12-05T11:01:06.409Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2687449441672933\"}"
+  },
+  {
+    "at": "2026-12-05T11:01:10.079Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132325033459930 ()"
+  },
+  {
+    "at": "2026-12-05T11:01:16.097Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2610388852789686\"}"
+  },
+  {
+    "at": "2026-12-05T11:01:20.695Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119959393533116 ()"
+  },
+  {
+    "at": "2026-12-05T11:01:26.440Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"30313660694903605\"}"
   }
 ]
