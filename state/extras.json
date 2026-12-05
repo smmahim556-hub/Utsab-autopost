@@ -8,13 +8,18 @@
     "QUIZANS": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
     "https://utsabtv.com/jairo-president-meets-prime-minister-calls-increased-japanese-investment-bangladesh",
@@ -50,7 +55,8 @@
     "https://utsabtv.com/eisenkot-coalition-deal-government-formation-trump-phone-call-israel",
     "https://utsabtv.com/guyana-who-validated-elimination-mother-to-child-transmission-hiv-syphilis",
     "https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar",
-    "https://utsabtv.com/bgb-three-missing-soldiers-bodies-recovered-ruma-knf-clash-dg-visit"
+    "https://utsabtv.com/bgb-three-missing-soldiers-bodies-recovered-ruma-knf-clash-dg-visit",
+    "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen"
   ],
   "quiz": {
     "q": "বাংলাদেশের জাতীয় খেলার নাম কী?",
