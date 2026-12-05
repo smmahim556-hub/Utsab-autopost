@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-05T08:04:46.260Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T08:20:43.995Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T08:30:31.716Z",
-    "text": "mirror: 872606492607357_122152418451140193 (video) -> Digital 1698027455329433"
-  },
-  {
-    "at": "2026-12-05T08:36:27.634Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T08:44:30.983Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152419783140193 ()"
-  },
-  {
     "at": "2026-12-05T08:44:37.413Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1696534798717309\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-05T10:07:42.034Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30669988882590462\"}"
+  },
+  {
+    "at": "2026-12-05T10:11:09.619Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-05T10:11:54.213Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152427031140193 (https://utsabtv.com/bgb-strong-response-hill-violence-chittagong-hill-tracts-minister)"
+  },
+  {
+    "at": "2026-12-05T10:12:00.649Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1524295589602483\"}"
+  },
+  {
+    "at": "2026-12-05T10:12:07.455Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132317587459930 (https://utsabtv.com/bgb-strong-response-hill-violence-chittagong-hill-tracts-minister)"
+  },
+  {
+    "at": "2026-12-05T10:12:13.770Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2005484100899702\"}"
   }
 ]
