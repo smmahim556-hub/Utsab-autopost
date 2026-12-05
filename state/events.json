@@ -1,5 +1,9 @@
 [
   {
+    "at": "2026-12-05T04:52:24.292Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1774488690318118\"}"
+  },
+  {
     "at": "2026-12-05T04:52:27.228Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122119887789533116 ()"
   },
@@ -152,11 +156,7 @@
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2254097888838643\"}"
   },
   {
-    "at": "2026-12-05T08:02:33.996Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152416831140193\"}"
-  },
-  {
-    "at": "2026-12-05T08:02:39.847Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132301669459930\"}"
+    "at": "2026-12-05T08:04:46.260Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
