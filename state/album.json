@@ -90,7 +90,8 @@
     "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-china-senate-hearing",
     "https://utsabtv.com/coast-guard-seizes-oil-tanker-illegal-fuel-scrap-sundarbans-18-arrested",
     "https://utsabtv.com/bgb-never-back-down-protecting-sovereignty-dg-ashrafuzzaman-hathichhara",
-    "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen"
+    "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen",
+    "https://utsabtv.com/president-first-foreign-visit-after-taking-office"
   ],
   "date": "2026-12-05",
   "done": {
@@ -101,10 +102,15 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "1200": "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen"
+    "1200": "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen",
+    "1320": "https://utsabtv.com/president-first-foreign-visit-after-taking-office"
   },
   "failedAt": 1793700193463
 }
