@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-05T10:07:36.215Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132316975459930 (https://utsabtv.com/pm-tarek-rahman-government-starts-drilling-new-gas-wells)"
-  },
-  {
-    "at": "2026-12-05T10:07:42.034Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30669988882590462\"}"
-  },
-  {
     "at": "2026-12-05T10:11:09.619Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-05T11:59:57.349Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-05T12:02:36.016Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152435173140193\"}"
+  },
+  {
+    "at": "2026-12-05T12:02:44.164Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132332497459930\"}"
   }
 ]
