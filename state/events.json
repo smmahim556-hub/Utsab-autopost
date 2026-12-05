@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-05T11:59:57.349Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T12:02:19.797Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152435023140193 ()"
-  },
-  {
-    "at": "2026-12-05T12:02:26.326Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1187140473657517\"}"
-  },
-  {
-    "at": "2026-12-05T12:02:30.549Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132332335459930 ()"
-  },
-  {
     "at": "2026-12-05T12:02:36.884Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2239106703619169\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-05T13:41:42.692Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1851480305997232\"}"
+  },
+  {
+    "at": "2026-12-05T13:47:31.427Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152448391140193 (https://utsabtv.com/funeral-two-bgb-soldiers-killed-bandarban-home-minister-avenge)"
+  },
+  {
+    "at": "2026-12-05T13:47:37.969Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1169828128860475\"}"
+  },
+  {
+    "at": "2026-12-05T13:47:47.790Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132349099459930 (https://utsabtv.com/funeral-two-bgb-soldiers-killed-bandarban-home-minister-avenge)"
+  },
+  {
+    "at": "2026-12-05T13:47:56.312Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1134757699565036\"}"
   }
 ]
