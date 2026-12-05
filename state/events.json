@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-05T11:11:00.105Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1174737801566387\"}"
-  },
-  {
-    "at": "2026-12-05T11:11:03.647Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132326239459930 ()"
-  },
-  {
-    "at": "2026-12-05T11:11:10.647Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1879325759908202\"}"
-  },
-  {
-    "at": "2026-12-05T11:13:45.031Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-05T11:29:28.493Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-05T13:24:51.046Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1474415444797225\"}"
+  },
+  {
+    "at": "2026-12-05T13:26:37.909Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152443573140193 ()"
+  },
+  {
+    "at": "2026-12-05T13:26:44.073Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4692175907663865\"}"
+  },
+  {
+    "at": "2026-12-05T13:26:47.444Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132345889459930 ()"
+  },
+  {
+    "at": "2026-12-05T13:26:54.124Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1388129476599778\"}"
   }
 ]
