@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-05T13:47:47.790Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132349099459930 (https://utsabtv.com/funeral-two-bgb-soldiers-killed-bandarban-home-minister-avenge)"
-  },
-  {
-    "at": "2026-12-05T13:47:56.312Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1134757699565036\"}"
-  },
-  {
     "at": "2026-12-05T13:52:29.457Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152450269140193 (https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-05T16:01:07.855Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122132371185459930 https://utsabtv.com/president-first-foreign-visit-after-taking-office"
+  },
+  {
+    "at": "2026-12-05T16:04:34.205Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152463265140193\"}"
+  },
+  {
+    "at": "2026-12-05T16:04:44.290Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132372103459930\"}"
   }
 ]
