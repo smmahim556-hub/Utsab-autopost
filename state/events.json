@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-05T08:44:37.413Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1696534798717309\"}"
-  },
-  {
-    "at": "2026-12-05T08:44:41.649Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132305731459930 ()"
-  },
-  {
-    "at": "2026-12-05T08:44:48.071Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1128639876612275\"}"
-  },
-  {
-    "at": "2026-12-05T08:51:41.640Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-05T08:57:30.631Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152420977140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-05T10:12:13.770Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2005484100899702\"}"
+  },
+  {
+    "at": "2026-12-05T10:16:28.213Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152427469140193 (https://utsabtv.com/knf-terrorist-activities-will-not-be-tolerated-defence-adviser-hatichhara)"
+  },
+  {
+    "at": "2026-12-05T10:16:34.549Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1472972167726405\"}"
+  },
+  {
+    "at": "2026-12-05T10:16:41.280Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132318373459930 (https://utsabtv.com/knf-terrorist-activities-will-not-be-tolerated-defence-adviser-hatichhara)"
+  },
+  {
+    "at": "2026-12-05T10:16:47.944Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1144709284840634\"}"
   }
 ]
