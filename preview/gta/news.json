@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের পিসি সংস্করণ",
- "head2": "অফিশিয়াল মুক্তির ঘোষণা দিলো টেক-টু",
- "caption": "ইন্টারনেটে থাকা হাজার হাজার অনানুষ্ঠানিক পোর্ট প্রজেক্ট সরিয়ে নেওয়ার পাশাপাশি পিসির জন্য জিটিএ সিক্সের অফিশিয়াল বাণিজ্যিক মুক্তির কথা নিশ্চিত করেছে টেক-টু। জিটিএ সিক্সের পিসি সংস্করণ নিয়ে আপনার মতামত কমেন্টে জানান।",
+ "head1": "জিটিএ সিক্সে বিশাল সংলাপ",
+ "head2": "১৫ হাজার লাইন রেকর্ড",
+ "caption": "জিটিএ সিক্সের ব্রায়ান চরিত্রের জন্য রেকর্ড করা হয়েছে ১৫,০০০ সংলাপ। গেমের গভীরতা নিয়ে নতুন তথ্য দিলেন অভিনেতা স্টিফেন রুট।",
  "lines": [
   {
-   "say": "ইন্টারনেট থেকে হাজার হাজার অনানুষ্ঠানিক জিটিএ সিক্স পিসি পোর্ট প্রজেক্ট সরিয়ে নিচ্ছে টেক-টু।",
-   "sub": "অনানুষ্ঠানিক GTA 6 প্রজেক্ট সরাচ্ছে টেক-টু"
+   "say": "জিটিএ সিক্স গেমের বিশালতা নিয়ে নতুন এক রোমাঞ্চকর তথ্য সামনে এসেছে।",
+   "sub": "জিটিএ সিক্স নিয়ে নতুন তথ্য"
   },
   {
-   "say": "অনলাইনে ছড়ি​য়ে থাকা এসব অননুমোদিত প্রজেক্টের বিরুদ্ধে সরাসরি ব্যবস্থা নিয়েছে প্রতিষ্ঠানটি।",
-   "sub": "অননুমোদিত পোর্ট প্রজেক্টের বিরুদ্ধে আইনি ব্যবস্থা"
+   "say": "গেমটিতে ব্রায়ান চরিত্রের কণ্ঠ দিয়েছেন জনপ্রিয় অভিনেতা স্টিফেন রুট।",
+   "sub": "ব্রায়ান চরিত্রে স্টিফেন রুট"
   },
   {
-   "say": "আর এই পদক্ষেপ নেওয়ার সময়ই পিসির জন্য জিটিএ সিক্সের রিলিজের তথ্য সামনে এনেছে টেক-টু।",
-   "sub": "PC-তে GTA 6-এর রিলিজ নিশ্চিত"
+   "say": "তিনি জানিয়েছেন, এই একটি চরিত্রের জন্যই তিনি পনেরো হাজার সংলাপ রেকর্ড করেছেন।",
+   "sub": "রেকর্ড করেছেন ১৫,০০০ সংলাপ"
   },
   {
-   "say": "তারা নিশ্চিত করেছে পিসির জন্য জিটিএ সিক্সের অফিশিয়াল বাণিজ্যিক রিলিজ আসবে।",
-   "sub": "আসছে অফিশিয়াল PC সংস্করণ"
+   "say": "গেমের ইতিহাসে একটি চরিত্রের জন্য এত সংলাপ সচরাচর দেখা যায় না।",
+   "sub": "গেমের ইতিহাসে বিরল ঘটনা"
   },
   {
-   "say": "ফলে ভুয়া বা অনানুষ্ঠানিক পোর্ট বাদ দিয়ে অফিশিয়াল পিসি গেম পাবেন গেমাররা।",
-   "sub": "গেমাররা পাবেন অফিশিয়াল PC গেম"
+   "say": "এই বিশাল পরিমাণ সংলাপ গেমটির প্রতিটি মুহূর্তকে আরও বাস্তবসম্মত করে তুলবে।",
+   "sub": "মিশনগুলো হবে আরও বাস্তবসম্মত"
   },
   {
-   "say": "জিটিএ সিক্সের এই পিসি রিলিজের সিদ্ধান্ত নিয়ে আপনার মতামত কমেন্টে জানান।",
+   "say": "জিটিএ সিক্সের এই নতুন তথ্য নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
- "model": "gemini-3.5-flash",
+ "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- GTA 6 Is Cheaper Than It Looks: News Article - Independent Institute (Thu, 03 Dec 2026)",
-  "- My Wife and I Watch GTA 6's Fake TV Even When We're Not Playing - PCMag (Fri, 04 Dec 2026)",
-  "- 'GTA 6 Online' rumors say you'll need to complete the game to play. Don't believe them. - Mashable (Fri, 04 Dec 2026)",
-  "- I Suffered Through GTA 6′ s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It - Kotaku (Thu, 03 Dec 2026)",
-  "- GTA 6: The fastest vehicles in Leonida and where to find them - Red Bull (Thu, 03 Dec 2026)",
-  "- While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC - PC Gamer (Thu, 03 Dec 2026)",
-  "- Truth and Justice Caracara GTA 6 Location – Where to Find the Best Off-Road Truck - VICE (Fri, 04 Dec 2026)",
-  "- How to rob ATMs in GTA 6 - Polygon.com (Thu, 03 Dec 2026)",
-  "- The Biggest GTA 6 Merch Drops We've Found So Far in 2026 - IGN (Fri, 04 Dec 2026)",
-  "- All 5 Chapters In GTA 6, Ranked - SVG (Thu, 03 Dec 2026)"
+  "- You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It - PCMag (Sat, 05 Dec 2026)",
+  "- How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated) - Lifehacker (Fri, 04 Dec 2026)",
+  "- Epic 'GTA 6' scavenger hunt erupts after actor asks for help finding him in the game - Mashable (Fri, 04 Dec 2026)",
+  "- The Future of Driving Down Under — Will It Be Just Like GTA 6? - CleanTechnica (Sat, 05 Dec 2026)",
+  "- How To Get All Known ‘GTA 6’ Endings With The Best And Worst One - Forbes (Fri, 04 Dec 2026)",
+  "- How to Unlock Jason's Ganado Car & Garage for Free in GTA 6 - Mobalytics (Sat, 05 Dec 2026)",
+  "- All Illegal Operations Locations & Key Valuables In GTA 6 - Insider Gaming (Sat, 05 Dec 2026)",
+  "- There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets - GameSpot (Sat, 05 Dec 2026)",
+  "- Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs - ABC News - Breaking News, Latest News and Videos (Sat, 05 Dec 2026)",
+  "- Brian's GTA 6 Voice Actor, Stephen Root, Says He Recorded 15,000 of Dialogue for the Game - IGN (Sat, 05 Dec 2026)"
  ]
 }
