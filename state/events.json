@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-05T10:11:09.619Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-05T10:11:54.213Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152427031140193 (https://utsabtv.com/bgb-strong-response-hill-violence-chittagong-hill-tracts-minister)"
-  },
-  {
-    "at": "2026-12-05T10:12:00.649Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1524295589602483\"}"
-  },
-  {
-    "at": "2026-12-05T10:12:07.455Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132317587459930 (https://utsabtv.com/bgb-strong-response-hill-violence-chittagong-hill-tracts-minister)"
-  },
-  {
     "at": "2026-12-05T10:12:13.770Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2005484100899702\"}"
   },
@@ -152,11 +136,27 @@
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
   {
-    "at": "2026-12-05T12:02:36.016Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152435173140193\"}"
+    "at": "2026-12-05T12:02:19.797Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152435023140193 ()"
   },
   {
-    "at": "2026-12-05T12:02:44.164Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132332497459930\"}"
+    "at": "2026-12-05T12:02:26.326Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1187140473657517\"}"
+  },
+  {
+    "at": "2026-12-05T12:02:30.549Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132332335459930 ()"
+  },
+  {
+    "at": "2026-12-05T12:02:36.884Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2239106703619169\"}"
+  },
+  {
+    "at": "2026-12-05T12:02:40.170Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122119974579533116 ()"
+  },
+  {
+    "at": "2026-12-05T12:02:46.043Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1015521727681877\"}"
   }
 ]
