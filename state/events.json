@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T06:49:49.157Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1935795707832519\"}"
-  },
-  {
-    "at": "2026-12-06T07:01:50.766Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-06T07:02:42.636Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152528665140193 (https://utsabtv.com/11-party-alliance-29-point-recommendations-ec-up-elections)"
-  },
-  {
-    "at": "2026-12-06T07:02:48.852Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1741806957510004\"}"
-  },
-  {
     "at": "2026-12-06T07:02:55.344Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132505645459930 (https://utsabtv.com/11-party-alliance-29-point-recommendations-ec-up-elections)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T08:51:23.629Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-06T08:59:17.764Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152536831140193 (https://utsabtv.com/kolkata-bike-rally-victory-day-indian-soldiers-sacrifice)"
+  },
+  {
+    "at": "2026-12-06T08:59:23.291Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882655142752789\"}"
+  },
+  {
+    "at": "2026-12-06T08:59:28.196Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132521299459930 (https://utsabtv.com/kolkata-bike-rally-victory-day-indian-soldiers-sacrifice)"
+  },
+  {
+    "at": "2026-12-06T08:59:33.828Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1481991314105855\"}"
   }
 ]
