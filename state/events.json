@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T05:42:14.051Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132495337459930 (https://utsabtv.com/tongi-jora-ijtema-two-worshippers-die)"
-  },
-  {
-    "at": "2026-12-06T05:42:20.877Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1482721946571760\"}"
-  },
-  {
-    "at": "2026-12-06T05:52:07.660Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152521981140193 (https://utsabtv.com/tangail-gopalpur-train-truck-collision-two-injured-five-coaches-derailed)"
-  },
-  {
-    "at": "2026-12-06T05:52:13.315Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1829872824992966\"}"
-  },
-  {
     "at": "2026-12-06T05:52:19.613Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132496597459930 (https://utsabtv.com/tangail-gopalpur-train-truck-collision-two-injured-five-coaches-derailed)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T07:17:02.324Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-06T07:24:48.941Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152530537140193 ()"
+  },
+  {
+    "at": "2026-12-06T07:24:55.617Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1852166916126758\"}"
+  },
+  {
+    "at": "2026-12-06T07:24:59.800Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132508087459930 ()"
+  },
+  {
+    "at": "2026-12-06T07:25:06.496Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2040646039907379\"}"
   }
 ]
