@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T17:42:04.982Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152608711140193 (https://utsabtv.com/obaidul-quader-close-associate-arrested-chattogram)"
-  },
-  {
-    "at": "2026-12-06T17:42:10.917Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4837427589822105\"}"
-  },
-  {
     "at": "2026-12-06T17:42:16.135Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132610279459930 (https://utsabtv.com/obaidul-quader-close-associate-arrested-chattogram)"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-06T20:15:00.688Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-06T20:16:16.760Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-06T20:16:16.988Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
