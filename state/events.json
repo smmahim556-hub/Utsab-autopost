@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T14:25:57.846Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1122982110573384\"}"
-  },
-  {
-    "at": "2026-12-06T14:32:04.365Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152588737140193 (https://utsabtv.com/sundarbans-missing-tourist-body-recovered-after-18-hours-nayon-biswas)"
-  },
-  {
     "at": "2026-12-06T14:32:10.604Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1140184285679152\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-06T16:01:50.558Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1170608332335841\"}"
+  },
+  {
+    "at": "2026-12-06T16:05:41.874Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152597953140193\"}"
+  },
+  {
+    "at": "2026-12-06T16:05:48.851Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132599119459930\"}"
   }
 ]
