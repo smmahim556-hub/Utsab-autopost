@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T08:59:23.291Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882655142752789\"}"
-  },
-  {
-    "at": "2026-12-06T08:59:28.196Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132521299459930 (https://utsabtv.com/kolkata-bike-rally-victory-day-indian-soldiers-sacrifice)"
-  },
-  {
     "at": "2026-12-06T08:59:33.828Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1481991314105855\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-06T09:54:31.398Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-06T10:04:15.773Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152543839140193 https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight"
+  },
+  {
+    "at": "2026-12-06T10:04:26.490Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122132531949459930 https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight"
   }
 ]
