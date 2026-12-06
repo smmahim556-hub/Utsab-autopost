@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T09:03:53.264Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1189052823814821\"}"
-  },
-  {
-    "at": "2026-12-06T09:06:19.771Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1093599673690752\"}"
-  },
-  {
-    "at": "2026-12-06T09:06:25.114Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1879969840018954\"}"
-  },
-  {
-    "at": "2026-12-06T09:07:33.148Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-06T09:09:27.485Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152538439140193 (https://utsabtv.com/rajib-buried-next-to-grandfathers-grave-son-rayhan-last-farewell)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T10:26:19.331Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-06T10:34:23.895Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152546203140193 ()"
+  },
+  {
+    "at": "2026-12-06T10:34:30.023Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1745496833940993\"}"
+  },
+  {
+    "at": "2026-12-06T10:34:33.469Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132536569459930 ()"
+  },
+  {
+    "at": "2026-12-06T10:34:39.775Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1683639793424615\"}"
   }
 ]
