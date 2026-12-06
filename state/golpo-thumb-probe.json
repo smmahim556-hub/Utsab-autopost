@@ -185,13 +185,13 @@
   "1276101408920358": "ok"
  },
  "ep38-carnegie-challenge": {
-  "1417588244778601": "(#4) Application request limit reached",
-  "872606492607357": "(#4) Application request limit reached",
-  "1276101408920358": "(#4) Application request limit reached"
+  "1417588244778601": "ok",
+  "872606492607357": "ok",
+  "1276101408920358": "ok"
  },
  "ep39-hill-fear": {
-  "1417588244778601": "(#4) Application request limit reached",
-  "872606492607357": "(#4) Application request limit reached",
-  "1276101408920358": "(#4) Application request limit reached"
+  "1417588244778601": "ok",
+  "872606492607357": "ok",
+  "1276101408920358": "ok"
  }
 }
