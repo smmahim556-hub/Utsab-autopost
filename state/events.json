@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-06T05:04:38.973Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132491041459930 ()"
-  },
-  {
-    "at": "2026-12-06T05:04:47.388Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1033857185670323\"}"
-  },
-  {
-    "at": "2026-12-06T05:04:52.113Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122120158821533116 ()"
-  },
-  {
-    "at": "2026-12-06T05:04:58.596Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2371823176904645\"}"
-  },
-  {
-    "at": "2026-12-06T05:20:39.615Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1932738477890006\"}"
-  },
-  {
     "at": "2026-12-06T05:20:47.517Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4694443074160197\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-06T06:49:49.157Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1935795707832519\"}"
+  },
+  {
+    "at": "2026-12-06T07:01:50.766Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-06T07:02:42.636Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152528665140193 (https://utsabtv.com/11-party-alliance-29-point-recommendations-ec-up-elections)"
+  },
+  {
+    "at": "2026-12-06T07:02:48.852Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1741806957510004\"}"
+  },
+  {
+    "at": "2026-12-06T07:02:55.344Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132505645459930 (https://utsabtv.com/11-party-alliance-29-point-recommendations-ec-up-elections)"
+  },
+  {
+    "at": "2026-12-06T07:03:01.987Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1164554429405410\"}"
   }
 ]
