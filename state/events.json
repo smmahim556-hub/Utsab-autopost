@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T03:31:05.157Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-06T03:32:52.193Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-06T03:33:43.273Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-06T03:34:44.723Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-06T03:35:39.480Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152513257140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T05:42:20.877Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1482721946571760\"}"
+  },
+  {
+    "at": "2026-12-06T05:52:07.660Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152521981140193 (https://utsabtv.com/tangail-gopalpur-train-truck-collision-two-injured-five-coaches-derailed)"
+  },
+  {
+    "at": "2026-12-06T05:52:13.315Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1829872824992966\"}"
+  },
+  {
+    "at": "2026-12-06T05:52:19.613Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132496597459930 (https://utsabtv.com/tangail-gopalpur-train-truck-collision-two-injured-five-coaches-derailed)"
+  },
+  {
+    "at": "2026-12-06T05:52:25.406Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29411810221816410\"}"
   }
 ]
