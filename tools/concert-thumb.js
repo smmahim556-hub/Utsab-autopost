@@ -30,12 +30,12 @@ function html({ frame, hook, wide, crop, tag = 'লাইভ কনসার্�
 .sh{position:absolute;left:0;right:0;bottom:0;height:${wide ? 620 : 900}px;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.82) 45%,rgba(0,0,0,.95))}
 .pill{position:absolute;left:50px;top:${wide ? 50 : 80}px;background:#e63946;color:#fff;font:800 50px 'Baloo Da 2',sans-serif;padding:14px 40px 8px;border-radius:60px;box-shadow:0 6px 18px rgba(0,0,0,.4);display:flex;gap:16px;align-items:center}
 .pill i{width:22px;height:22px;border-radius:50%;background:#fff;display:inline-block;margin-top:-6px}
-.logo{position:absolute;right:46px;top:${wide ? 36 : 52}px;height:${wide ? 120 : 130}px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.logo{position:absolute;right:${wide ? 100 : 46}px;top:${wide ? 50 : 52}px;${wide ? 'width:300px' : 'height:130px'};filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
 .t{position:absolute;left:56px;right:${wide ? 300 : 56}px;bottom:${wide ? 150 : 210}px;font:900 ${Math.round(fsz * scale)}px/1.22 'Noto Serif Bengali',serif;text-shadow:0 6px 0 rgba(0,0,0,.5)}
 .t .a{color:#fff}.t .b{color:#ffd23f}
 .ft{position:absolute;left:0;right:0;bottom:0;height:${wide ? 100 : 120}px;background:linear-gradient(90deg,#c62828,#8e1b1b);border-top:10px solid #ffd23f;display:flex;align-items:center;justify-content:center;color:#fff;font:800 ${wide ? 52 : 58}px 'Baloo Da 2',sans-serif}
 </style></head><body><div class="bg"></div>${pic}<div class="sh"></div>
-<div class="pill"><i></i>${esc(tag)}</div>${wide ? '' : `<img class="logo" src="${logo}">`}
+<div class="pill"><i></i>${esc(tag)}</div><img class="logo" src="${logo}">
 <div class="t"><div class="a">${esc(a)}</div>${b ? `<div class="b">${esc(b)}</div>` : ''}</div>
 <div class="ft">www.utsabtv.com</div></body></html>`;
 }
@@ -49,7 +49,7 @@ async function makeConcertThumb(opts, out, browser) {
   await page.close(); if (own) await browser.close();
   return out;
 }
-// Our reel template (720x1280 on Facebook): the 1:1 concert picture sits at about y 316..1028. Full songs already carry
-// our animated logo in the picture, so their cover adds no second logo.
+// Our reel template (720x1280 on Facebook): the 1:1 concert picture sits at about y 316..1028. Full songs carry our
+// animated logo in the picture; the cover's logo sits right on top of it (cutSong: ~14.8% wide, 5.7% from right, 5.4% from top).
 const REEL_CROP = { x: 0, y: 318, s: 708, fw: 720 };
 module.exports = { makeConcertThumb, REEL_CROP, hookParts };
