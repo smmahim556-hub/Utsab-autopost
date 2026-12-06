@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path'), { execFileSync, execSync } = r
 try { execSync('which ffmpeg'); } catch { execSync('sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg', { stdio: 'inherit' }); }
 const G = 'https://graph.facebook.com/v26.0', PAGE = '872606492607357';
 const ROOT = path.join(__dirname, '..'), OUT = path.join(ROOT, 'state', 'concert-frames-probe.json'), PV = path.join(ROOT, 'preview', 'thumb');
-const IDS = (process.env.FRAMES || '1876037280066598,1602857138195652,1147678117676385').split(',').filter(Boolean);
+const IDS = (process.env.FRAMES || '2283322205902696,1878973653445853,1000481839800314,1139122502375629,1500532485347486,1464899568431908,2113423989294093,1857950535534337').split(',').filter(Boolean);
 (async () => {
   fs.mkdirSync(PV, { recursive: true });
   const acc = await (await fetch(`${G}/me/accounts?fields=id,access_token&limit=100&access_token=${encodeURIComponent(process.env.FB_USER_TOKEN)}`)).json();
