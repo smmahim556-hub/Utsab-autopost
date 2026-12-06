@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের অনন্য সম্মান",
- "head2": "ঠাঁই পেল জাতীয় গ্রন্থাগারে",
- "caption": "ভিডিও গেমের ইতিহাসে এক বিরল সম্মান অর্জন করলো জিটিএ সিক্স। মোজার্ট আর ভিক্টর হুগোর মতো কিংবদন্তিদের পাশে অমর হয়ে থাকবে এই গেমের ইতিহাস।",
+ "head1": "জিটিএ সিক্সে বিশেষ মোড",
+ "head2": "বাচ্চাদের জন্য 'ড্যাড মোড'",
+ "caption": "জিটিএ সিক্স গেমে যুক্ত হয়েছে দারুণ এক ফিচার। এখন বাচ্চাদের সামনেও নিশ্চিন্তে খেলা যাবে এই গেম।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমটি মুক্তির আগেই এক অনন্য বিশ্ব রেকর্ড গড়ে ফেলেছে।",
-   "sub": "জিটিএ সিক্সের অনন্য বিশ্ব রেকর্ড"
+   "say": "জিটিএ সিক্স গেম নিয়ে এলো এক অদ্ভুত কিন্তু কাজের ফিচার।",
+   "sub": "জিটিএ সিক্সের অদ্ভুত এক ফিচার"
   },
   {
-   "say": "ফ্রান্সের ন্যাশনাল লাইব্রেরি বা জাতীয় গ্রন্থাগারে ঠাঁই পেয়েছে এই গেমের যাবতীয় নথিপত্র।",
-   "sub": "ফ্রান্সের জাতীয় গ্রন্থাগারে ঠাঁই পেল গেমটি"
+   "say": "গেমটিতে যুক্ত করা হয়েছে বিশেষ ড্যাড মোড বা বাবাদের জন্য বিশেষ সেটিংস।",
+   "sub": "গেমে যুক্ত হলো 'ড্যাড মোড'"
   },
   {
-   "say": "একটি হার্ড ড্রাইভে গেমটির স্কেচ, স্ক্রিপ্ট এবং তৈরির পেছনের সব গোপন নথিপত্র জমা দিয়েছে রকস্টার।",
-   "sub": "সংরক্ষিত থাকবে গেম তৈরির সব নথিপত্র"
+   "say": "এই মোড চালু করলে গেমের সব আপত্তিকর দৃশ্য স্বয়ংক্রিয়ভাবে লুকিয়ে ফেলা যাবে।",
+   "sub": "আপত্তিকর দৃশ্য অটোমেটিক লুকিয়ে যাবে"
   },
   {
-   "say": "এখন থেকে মোজার্ট কিংবা ভিক্টর হুগোর মতো কিংবদন্তিদের কাজের পাশেই সংরক্ষিত থাকবে জিটিএ সিক্স।",
-   "sub": "মোজার্ট-ভিক্টর হুগোর পাশেই থাকবে গেমটি"
+   "say": "ফলে এখন পরিবারের ছোট সদস্যদের সামনেও গেমটি খেলা সম্ভব হবে।",
+   "sub": "ছোটদের সামনেও খেলা যাবে গেম"
   },
   {
-   "say": "গেমের ইতিহাসকে এভাবে অমর করে রাখার ঘটনা ভিডিও গেমের জগতে এটাই প্রথম।",
-   "sub": "গেমের ইতিহাসে এটি প্রথম ঘটনা"
+   "say": "রকস্টার গেমসের এমন সৃজনশীল আইডিয়া গেমারদের বেশ অবাক করেছে।",
+   "sub": "রকস্টারের সৃজনশীল আইডিয়ায় সবাই অবাক"
   },
   {
-   "say": "ভিডিও গেমকে এভাবে সাহিত্যের মর্যাদা দেওয়া নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
+   "say": "এমন ফিচার কি অন্য সব গেমসেও থাকা উচিত বলে আপনি মনে করেন?",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs - ABC News - Breaking News, Latest News and Videos (Sat, 05 Dec 2026)",
-  "- 10 Best Video Games of 2026: G.T.A. 6 and More - The New York Times (Fri, 04 Dec 2026)",
-  "- Ted Lasso Star Jason Sudeikis Has A Secret Role In GTA 6 - IMDb (Sat, 05 Dec 2026)",
-  "- These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question - Yahoo News Singapore (Sat, 05 Dec 2026)",
-  "- I Just Wanted to Play With GTA 6's Photo Mode. Instead, I Got Tased, Gassed, and Threw a Dead Bird - PCMag (Sat, 05 Dec 2026)",
-  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sat, 05 Dec 2026)",
-  "- Need a console for ‘GTA 6’? We’re tracking PS5 restocks - CNN (Fri, 04 Dec 2026)",
+  "- How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes (Sat, 05 Dec 2026)",
   "- GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports - PCMag (Fri, 04 Dec 2026)",
+  "- One Of GTA 6's Radio Hosts Is Voiced By A Fan-Favorite Star Of Netflix's Series - IMDb (Sun, 06 Dec 2026)",
+  "- Gaming in 2026: GTA 6, Pokémon Pokopia and the biggest games of the year - BBC (Sun, 06 Dec 2026)",
+  "- Meet the real-life Miami artists whose work was featured in GTA 6 - USA Today (Sun, 06 Dec 2026)",
+  "- ‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point - Yahoo Tech (Sun, 06 Dec 2026)",
   "- GTA 6 at 60fps or Even 120fps: Veyra PC Frame Generation Tested - Digital Foundry (Fri, 04 Dec 2026)",
-  "- GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit - Yahoo (Thu, 03 Dec 2026)"
+  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sun, 06 Dec 2026)",
+  "- GTA 6 came out. Then police noticed something unusual happening in their city - Cleveland.com (Fri, 04 Dec 2026)",
+  "- Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China - Tom's Hardware (Sun, 06 Dec 2026)"
  ]
 }
