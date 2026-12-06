@@ -92,17 +92,23 @@
     "https://utsabtv.com/bgb-never-back-down-protecting-sovereignty-dg-ashrafuzzaman-hathichhara",
     "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen",
     "https://utsabtv.com/president-first-foreign-visit-after-taking-office",
-    "https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight"
+    "https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight",
+    "https://utsabtv.com/gopalganj-bgb-vehicle-attack-429-accused-case"
   ],
   "date": "2026-12-06",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight"
+    "960": "https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight",
+    "1200": "https://utsabtv.com/gopalganj-bgb-vehicle-attack-429-accused-case"
   },
   "failedAt": 1793700193463
 }
