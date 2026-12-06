@@ -167,16 +167,22 @@
     "1406430145892267": "1464337679217436"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-06-news",
+   "at": "2026-12-06T06:54:09.394Z",
+   "kind": "news",
+   "head": "জিটিএ সিক্সে গেমারদের বড় বাধা ৯০ শতাংশ গেমারই আটকে আছেন",
+   "ids": {
+    "872606492607357": "1857829162337825",
+    "1276101408920358": "1861521341717729",
+    "1406430145892267": "1880212319983631"
+   },
+   "sources": []
   }
  ],
- "offset": 862.3768170000003,
+ "offset": 1195.3768170000003,
  "log": [
-  "2026-12-01T06:51:56.385Z error: ElevenLabs failed",
-  "2026-12-01T14:52:21.516Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-01T14:52:21.591Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-01T14:52:37.668Z fact: জিটিএ সিক্সের অবিশ্বাস্য রাজত্ব / প্লে-টাইমের ৪০ শতাংশই দখল (gemini-3-flash-preview)",
-  "2026-12-01T14:52:38.666Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-01T14:52:39.379Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-01T14:52:40.009Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-01T14:52:40.010Z error: ElevenLabs failed",
   "2026-12-02T07:08:35.187Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
@@ -230,6 +236,12 @@
   "2026-12-05T14:53:21.302Z fact: জিটিএ সিক্সের অনন্য সম্মান / ঠাঁই পেল জাতীয় গ্রন্থাগারে (gemini-3-flash-preview)",
   "2026-12-05T14:54:35.361Z reel 960230357021028 on 872606492607357",
   "2026-12-05T14:54:44.808Z reel 1017691087467689 on 1276101408920358",
-  "2026-12-05T14:54:53.357Z reel 1464337679217436 on 1406430145892267"
+  "2026-12-05T14:54:53.357Z reel 1464337679217436 on 1406430145892267",
+  "2026-12-06T06:52:20.414Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-06T06:52:20.535Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-06T06:52:47.375Z news: জিটিএ সিক্সে গেমারদের বড় বাধা / ৯০ শতাংশ গেমারই আটকে আছেন (gemini-3-flash-preview)",
+  "2026-12-06T06:53:54.231Z reel 1857829162337825 on 872606492607357",
+  "2026-12-06T06:54:02.821Z reel 1861521341717729 on 1276101408920358",
+  "2026-12-06T06:54:09.394Z reel 1880212319983631 on 1406430145892267"
  ]
 }

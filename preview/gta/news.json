@@ -1,45 +1,49 @@
 {
- "head1": "জিটিএ সিক্সে বিশাল সংলাপ",
- "head2": "১৫ হাজার লাইন রেকর্ড",
- "caption": "জিটিএ সিক্সের ব্রায়ান চরিত্রের জন্য রেকর্ড করা হয়েছে ১৫,০০০ সংলাপ। গেমের গভীরতা নিয়ে নতুন তথ্য দিলেন অভিনেতা স্টিফেন রুট।",
+ "head1": "জিটিএ সিক্সে গেমারদের বড় বাধা",
+ "head2": "৯০ শতাংশ গেমারই আটকে আছেন",
+ "caption": "জিটিএ সিক্স মুক্তির দুই সপ্তাহ পার হলেও গেমাররা একটি নির্দিষ্ট পয়েন্ট পার করতে পারছেন না। প্রায় ৯০ শতাংশ গেমারই এই কঠিন চ্যালেঞ্জের মুখে পড়েছেন।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমের বিশালতা নিয়ে নতুন এক রোমাঞ্চকর তথ্য সামনে এসেছে।",
-   "sub": "জিটিএ সিক্স নিয়ে নতুন তথ্য"
+   "say": "জিটিএ সিক্স মুক্তির দুই সপ্তাহ পার হলেও গেমারদের জন্য এক অবাক করা খবর এসেছে।",
+   "sub": "জিটিএ সিক্স নিয়ে অবাক করা খবর"
   },
   {
-   "say": "গেমটিতে ব্রায়ান চরিত্রের কণ্ঠ দিয়েছেন জনপ্রিয় অভিনেতা স্টিফেন রুট।",
-   "sub": "ব্রায়ান চরিত্রে স্টিফেন রুট"
+   "say": "দেখা গেছে প্রায় নব্বই শতাংশ গেমারই গেমের একটি নির্দিষ্ট পয়েন্ট পার করতে পারছেন না।",
+   "sub": "৯০% গেমার এক জায়গায় আটকে"
   },
   {
-   "say": "তিনি জানিয়েছেন, এই একটি চরিত্রের জন্যই তিনি পনেরো হাজার সংলাপ রেকর্ড করেছেন।",
-   "sub": "রেকর্ড করেছেন ১৫,০০০ সংলাপ"
+   "say": "ট্র্যাকিং ডেটা অনুযায়ী গেমাররা গেমের একটি নির্দিষ্ট অংশে এসে বড় চ্যালেঞ্জের মুখে পড়েছেন।",
+   "sub": "গেমের নির্দিষ্ট অংশে বড় চ্যালেঞ্জ"
   },
   {
-   "say": "গেমের ইতিহাসে একটি চরিত্রের জন্য এত সংলাপ সচরাচর দেখা যায় না।",
-   "sub": "গেমের ইতিহাসে বিরল ঘটনা"
+   "say": "দুই সপ্তাহ পার হওয়ার পরও এই বিশাল সংখ্যক গেমার গেমটিতে সামনে এগোতে পারছেন না।",
+   "sub": "২ সপ্তাহ পরও এগোতে পারছেন না"
   },
   {
-   "say": "এই বিশাল পরিমাণ সংলাপ গেমটির প্রতিটি মুহূর্তকে আরও বাস্তবসম্মত করে তুলবে।",
-   "sub": "মিশনগুলো হবে আরও বাস্তবসম্মত"
+   "say": "গেমের এই অংশটি পার করা গেমারদের জন্য এখন বড় বাধা হয়ে দাঁড়িয়েছে।",
+   "sub": "গেমের এই অংশটিই বড় বাধা"
   },
   {
-   "say": "জিটিএ সিক্সের এই নতুন তথ্য নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
-   "sub": "আপনার মতামত কমেন্টে জানান"
+   "say": "আপনি কি জিটিএ সিক্সের এই কঠিন বাধাটি পার করতে পেরেছেন?",
+   "sub": "আপনি কি বাধাটি পার করেছেন?"
+  },
+  {
+   "say": "কমেন্ট করে আমাদের দ্রুত জানান।",
+   "sub": "কমেন্টে আপনার মতামত জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It - PCMag (Sat, 05 Dec 2026)",
-  "- How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated) - Lifehacker (Fri, 04 Dec 2026)",
-  "- Epic 'GTA 6' scavenger hunt erupts after actor asks for help finding him in the game - Mashable (Fri, 04 Dec 2026)",
-  "- The Future of Driving Down Under — Will It Be Just Like GTA 6? - CleanTechnica (Sat, 05 Dec 2026)",
-  "- How To Get All Known ‘GTA 6’ Endings With The Best And Worst One - Forbes (Fri, 04 Dec 2026)",
-  "- How to Unlock Jason's Ganado Car & Garage for Free in GTA 6 - Mobalytics (Sat, 05 Dec 2026)",
-  "- All Illegal Operations Locations & Key Valuables In GTA 6 - Insider Gaming (Sat, 05 Dec 2026)",
-  "- There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets - GameSpot (Sat, 05 Dec 2026)",
-  "- Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs - ABC News - Breaking News, Latest News and Videos (Sat, 05 Dec 2026)",
-  "- Brian's GTA 6 Voice Actor, Stephen Root, Says He Recorded 15,000 of Dialogue for the Game - IGN (Sat, 05 Dec 2026)"
+  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sun, 06 Dec 2026)",
+  "- How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes (Sat, 05 Dec 2026)",
+  "- The Biggest Game Gets Bigger: 5 Things We Want From GTA 6’s DLC - PCMag (Sat, 05 Dec 2026)",
+  "- ‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point - Yahoo News Singapore (Sun, 06 Dec 2026)",
+  "- Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry (Sat, 05 Dec 2026)",
+  "- 5 Best GTA 6 Map Locations, Ranked - SVG (Sun, 06 Dec 2026)",
+  "- Rockstar Just Preserved GTA 6's Development In An Unprecedented Way - Polygon.com (Sat, 05 Dec 2026)",
+  "- GTA 6 PC Release Confirmed in Take-Two Complaint - shattered.io (Sun, 06 Dec 2026)",
+  "- Zelda Retakes 'Greatest Game of All Time' Throne From GTA6 - Comic Book Resources (Sun, 06 Dec 2026)",
+  "- How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated) - Lifehacker (Fri, 04 Dec 2026)"
  ]
 }
