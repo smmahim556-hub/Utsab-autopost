@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T09:03:47.041Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132522217459930 (https://utsabtv.com/gopalganj-bgb-vehicle-attack-429-accused-case)"
-  },
-  {
     "at": "2026-12-06T09:03:53.264Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1189052823814821\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T10:14:32.175Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1729389768649200\"}"
+  },
+  {
+    "at": "2026-12-06T10:26:19.331Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
