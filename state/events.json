@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T09:19:53.026Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1166155406163538\"}"
-  },
-  {
-    "at": "2026-12-06T09:19:59.464Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132524959459930 (https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight)"
-  },
-  {
-    "at": "2026-12-06T09:20:05.528Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1481759517243406\"}"
-  },
-  {
-    "at": "2026-12-06T09:22:35.264Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-06T09:27:05.637Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152540815140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T11:27:17.676Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-06T11:30:37.679Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152550481140193 ()"
+  },
+  {
+    "at": "2026-12-06T11:30:45.427Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1867606447906196\"}"
+  },
+  {
+    "at": "2026-12-06T11:30:50.346Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132552649459930 ()"
+  },
+  {
+    "at": "2026-12-06T11:30:56.796Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1626327199530348\"}"
   }
 ]
