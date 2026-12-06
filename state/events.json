@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T20:30:32.997Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-06T20:30:33.246Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-06T20:31:50.862Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-06T20:31:51.042Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-06T20:33:02.600Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T22:25:26.539Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2289124311664427\"}"
+  },
+  {
+    "at": "2026-12-06T22:30:17.985Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152628277140193 ()"
+  },
+  {
+    "at": "2026-12-06T22:30:24.653Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1187871040405533\"}"
+  },
+  {
+    "at": "2026-12-06T22:30:28.326Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132644875459930 ()"
+  },
+  {
+    "at": "2026-12-06T22:30:34.514Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4099643267010498\"}"
   }
 ]
