@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T06:30:32.294Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1193034990047722\"}"
-  },
-  {
     "at": "2026-12-06T06:42:31.221Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152527129140193 (https://utsabtv.com/five-supertankers-explosion-fire-strait-of-hormuz-irgc)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T08:10:55.980Z",
     "text": "mirror: 872606492607357_122152532679140193 (video) -> Digital 1867512890925675"
+  },
+  {
+    "at": "2026-12-06T08:19:23.538Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
