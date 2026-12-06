@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-06T07:24:59.800Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132508087459930 ()"
-  },
-  {
-    "at": "2026-12-06T07:25:06.496Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2040646039907379\"}"
-  },
-  {
-    "at": "2026-12-06T07:32:32.281Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-06T07:47:49.869Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-06T08:03:50.804Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152532301140193\"}"
-  },
-  {
-    "at": "2026-12-06T08:03:58.393Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132511837459930\"}"
-  },
-  {
     "at": "2026-12-06T08:10:18.032Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152532985140193 ()"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-06T09:09:46.371Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1513052184129283\"}"
+  },
+  {
+    "at": "2026-12-06T09:13:20.027Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152539021140193 ()"
+  },
+  {
+    "at": "2026-12-06T09:13:26.307Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1505411894802362\"}"
+  },
+  {
+    "at": "2026-12-06T09:13:30.019Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132524047459930 ()"
+  },
+  {
+    "at": "2026-12-06T09:13:36.567Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1495710672747108\"}"
+  },
+  {
+    "at": "2026-12-06T09:13:39.816Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122120199777533116 ()"
+  },
+  {
+    "at": "2026-12-06T09:13:45.571Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"974059498901005\"}"
   }
 ]
