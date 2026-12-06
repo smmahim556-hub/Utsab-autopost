@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T17:22:17.510Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132607885459930 (https://utsabtv.com/bangladesh-pakistan-trade-barriers-joint-investment-ccci)"
-  },
-  {
-    "at": "2026-12-06T17:22:23.372Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1183208354403773\"}"
-  },
-  {
     "at": "2026-12-06T17:27:09.588Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152607505140193 ()"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-06T20:11:54.551Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-06T20:12:40.062Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-06T20:12:40.294Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
