@@ -52,4 +52,6 @@ async function makeConcertThumb(opts, out, browser) {
 // Our reel template (720x1280 on Facebook): the 1:1 concert picture sits at about y 316..1028. Full songs carry our
 // animated logo in the picture; the cover's logo sits right on top of it (cutSong: ~14.8% wide, 5.7% from right, 5.4% from top).
 const REEL_CROP = { x: 0, y: 318, s: 708, fw: 720 };
-module.exports = { makeConcertThumb, REEL_CROP, hookParts };
+// গান-বাজ podcast template (clips.js renderGanbaz): square at 60,642 size 960 of 1080 -> 40,428 size 640 at 720 wide.
+const GANBAZ_CROP = { x: 40, y: 428, s: 640, fw: 720 };
+module.exports = { makeConcertThumb, REEL_CROP, GANBAZ_CROP, hookParts };
