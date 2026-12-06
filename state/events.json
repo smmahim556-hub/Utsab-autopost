@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T09:27:13.222Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132526183459930 ()"
-  },
-  {
     "at": "2026-12-06T09:27:18.489Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2363911967742824\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T11:33:50.929Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132553447459930\"}"
+  },
+  {
+    "at": "2026-12-06T11:43:25.403Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
