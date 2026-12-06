@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T11:43:25.403Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-06T11:59:13.697Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-06T12:03:04.221Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1693443222445213\"}"
-  },
-  {
-    "at": "2026-12-06T12:03:10.899Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"939954445777498\"}"
-  },
-  {
     "at": "2026-12-06T12:19:05.002Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152554237140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T14:22:15.468Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"30094308943494491\"}"
+  },
+  {
+    "at": "2026-12-06T14:25:38.423Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152588209140193 (https://utsabtv.com/sundarbans-missing-tourist-body-recovered-after-18-hours-nayon-biswas)"
+  },
+  {
+    "at": "2026-12-06T14:25:44.460Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1946726406290329\"}"
+  },
+  {
+    "at": "2026-12-06T14:25:50.764Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132580051459930 (https://utsabtv.com/sundarbans-missing-tourist-body-recovered-after-18-hours-nayon-biswas)"
+  },
+  {
+    "at": "2026-12-06T14:25:57.846Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1122982110573384\"}"
   }
 ]
