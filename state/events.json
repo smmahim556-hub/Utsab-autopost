@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T08:59:17.764Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152536831140193 (https://utsabtv.com/kolkata-bike-rally-victory-day-indian-soldiers-sacrifice)"
-  },
-  {
     "at": "2026-12-06T08:59:23.291Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882655142752789\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T09:51:06.662Z",
     "text": "mirror: 872606492607357_122152542489140193 (video) -> Digital 2112645799503849"
+  },
+  {
+    "at": "2026-12-06T09:54:31.398Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
