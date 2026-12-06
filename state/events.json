@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T20:33:02.600Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-06T20:33:03.013Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T22:30:34.514Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4099643267010498\"}"
+  },
+  {
+    "at": "2026-12-06T22:37:54.466Z",
+    "text": "prayer reel FAILED: Error: me/accounts: (#4) Application request limit reached\n    at loadPages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:172:26)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async pages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:184:55)\n    at async prayerReelRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:1222:32)"
   }
 ]
