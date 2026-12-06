@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-06T11:16:46.924Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4221466981322431\"}"
-  },
-  {
-    "at": "2026-12-06T11:16:50.883Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122120229141533116 ()"
-  },
-  {
-    "at": "2026-12-06T11:16:56.655Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2677240242696524\"}"
-  },
-  {
-    "at": "2026-12-06T11:27:17.676Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-06T11:30:37.679Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152550481140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-06T14:01:15.233Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122132576397459930 https://utsabtv.com/gopalganj-bgb-vehicle-attack-429-accused-case"
+  },
+  {
+    "at": "2026-12-06T14:18:35.628Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152587141140193 (https://utsabtv.com/india-responsible-terrorism-balochistan-khyber-pakhtunkhwa-pakistan-defence-minister)"
+  },
+  {
+    "at": "2026-12-06T14:18:43.173Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1635537428610634\"}"
+  },
+  {
+    "at": "2026-12-06T14:18:50.653Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132578467459930 (https://utsabtv.com/india-responsible-terrorism-balochistan-khyber-pakhtunkhwa-pakistan-defence-minister)"
+  },
+  {
+    "at": "2026-12-06T14:18:57.883Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4617959471795183\"}"
   }
 ]
