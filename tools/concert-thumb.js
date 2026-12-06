@@ -18,7 +18,10 @@ function html({ frame, hook, wide, crop, tag = 'লাইভ কনসার্�
   const logo = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, 'assets', 'logo.png')).toString('base64');
   const [a, b] = hookParts(hook);
   // Sharp picture: for a reel the 1:1 stage crop scaled to 1080 wide; for a song the whole frame.
-  const pic = crop
+  const pic = crop && crop.w
+    // Rectangle (owner's / other templates): full width, keeps its shape, under the pill and logo.
+    ? `<div class="pic" style="left:0;top:210px;width:1080px;height:${Math.round(1080 * crop.h / crop.w)}px;background:url(${img}) no-repeat;background-size:${1080 * crop.fw / crop.w}px auto;background-position:${-1080 * crop.x / crop.w}px ${-1080 * crop.y / crop.w}px"></div>`
+    : crop
     ? `<div class="pic" style="left:-230px;top:0;width:1540px;height:1540px;background:url(${img}) no-repeat;background-size:${1540 * crop.fw / crop.s}px auto;background-position:${-1540 * crop.x / crop.s}px ${-1540 * crop.y / crop.s}px"></div>`
     : `<div class="pic" style="inset:0;background:url(${img}) center/cover no-repeat"></div>`;
   const fsz = wide ? 104 : 112, len = (a + b).length, scale = len > 46 ? .78 : len > 34 ? .88 : 1;
