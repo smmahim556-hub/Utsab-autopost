@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T20:23:39.930Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-06T20:23:40.093Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-06T20:24:36.034Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-06T21:53:21.241Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"3143228829342206\"}"
+  },
+  {
+    "at": "2026-12-06T21:57:38.220Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1475174010775260\"}"
+  },
+  {
+    "at": "2026-12-06T21:57:44.430Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1026921573134181\"}"
   }
 ]
