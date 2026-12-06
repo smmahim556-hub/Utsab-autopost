@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T06:49:35.770Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2586084961889892\"}"
-  },
-  {
     "at": "2026-12-06T06:49:42.680Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132504289459930 (https://utsabtv.com/cec-urges-no-party-slogans-leader-photos-local-elections)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T08:32:22.360Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29561790220122319\"}"
+  },
+  {
+    "at": "2026-12-06T08:35:12.578Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
