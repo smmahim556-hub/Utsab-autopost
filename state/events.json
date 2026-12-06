@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T08:51:23.629Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-06T08:59:17.764Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152536831140193 (https://utsabtv.com/kolkata-bike-rally-victory-day-indian-soldiers-sacrifice)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T09:46:09.356Z",
     "text": "mirror: 872606492607357_122152542213140193 (video) -> Digital 1916788259484789"
+  },
+  {
+    "at": "2026-12-06T09:51:06.662Z",
+    "text": "mirror: 872606492607357_122152542489140193 (video) -> Digital 2112645799503849"
   }
 ]
