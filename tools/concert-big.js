@@ -302,6 +302,8 @@ ${ranges || '(কোনো রিল নেই)'}
       cutSong(src, s, songFile);
       const sj = `${B}/song-${i + 1}.jpg`;
       ff(['-ss', String(Math.min(20, (s.end - s.start) / 2)), '-i', songFile, '-frames:v', '1', '-q:v', '3', sj]);
+      // Designed cover (owner 2026-12-07): still + headline + tag + logo, same as tools/concert-thumb.js backfill.
+      await require('./concert-thumb').makeConcertThumb({ frame: sj, hook: s.hook, wide: true }, sj, browser).catch(e => console.log('cover', e.message));
       if (!doneAll(sk)) await post(sk, s.at, s.hook, songFile, sj, 'song');
       for (const [j, r] of s.reels.entries()) {
         const rk = `${sk}r${j + 1}`;
@@ -311,7 +313,8 @@ ${ranges || '(কোনো রিল নেই)'}
         // Reels come from the clean source, not songFile: songFile already carries the logo, which the reel crop cut in half (owner 2026-11-24).
         const o = Math.max(0, s.start - 1); // songFile second t = source second o + t
         await renderClip(browser, src, { start: r.start + 1 + o, end: r.end + 1 + o, hook: r.hook, subs: r.subs, tag: 'বিনোদন', foot: 'পুরো গানটি দেখুন উৎসব টিভির পেজে', cut: 0, focus: 'the lead singer' }, '', rf, B, rk);
-        ff(['-ss', '2', '-i', rf, '-frames:v', '1', '-q:v', '3', rj]);
+        ff(['-ss', String(Math.max(2, (r.end - r.start) * .4)), '-i', rf, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '3', rj]);
+        await require('./concert-thumb').makeConcertThumb({ frame: rj, hook: r.hook, crop: require('./concert-thumb').REEL_CROP }, rj, browser).catch(e => console.log('cover', e.message));
         await post(rk, r.at, r.hook, rf, rj, 'reel');
         fs.unlinkSync(rf);
       }

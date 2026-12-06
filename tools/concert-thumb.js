@@ -55,3 +55,29 @@ const REEL_CROP = { x: 0, y: 318, s: 708, fw: 720 };
 // গান-বাজ podcast template (clips.js renderGanbaz): square at 60,642 size 960 of 1080 -> 40,428 size 640 at 720 wide.
 const GANBAZ_CROP = { x: 40, y: 428, s: 640, fw: 720 };
 module.exports = { makeConcertThumb, REEL_CROP, GANBAZ_CROP, hookParts };
+
+// Make a cover from a local video file and set it as the preferred thumbnail on each posted copy.
+// targets: [{ vid, token }]; style: 'reel' (our clips template), 'ganbaz' (podcast template), 'wide' (full landscape song).
+async function setCover({ file, hook, tag, style = 'reel', at = .4 }, targets, log = console.log) {
+  const { execFileSync } = require('child_process');
+  if (process.env.VIDEO_THUMB === '0' || !targets.length) return;
+  try {
+    const len = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString()) || 20;
+    const jpg = `${file}.still.jpg`, cover = `${file}.cover.jpg`;
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String(len * at), '-i', file, '-frames:v', '1', ...(style === 'wide' ? [] : ['-vf', 'scale=720:-2']), '-q:v', '2', jpg]);
+    await makeConcertThumb({ frame: jpg, hook, tag, wide: style === 'wide', crop: style === 'wide' ? null : style === 'ganbaz' ? GANBAZ_CROP : REEL_CROP }, cover);
+    await new Promise(r => setTimeout(r, 30000));   // fresh uploads may still be processing
+    for (const t of targets) {
+      const send = async () => {
+        const f = new FormData();
+        f.append('source', new Blob([fs.readFileSync(cover)], { type: 'image/jpeg' }), 'thumb.jpg');
+        f.append('is_preferred', 'true'); f.append('access_token', t.token);
+        const b = await (await fetch(`https://graph.facebook.com/v26.0/${t.vid}/thumbnails`, { method: 'POST', body: f })).json();
+        if (!b.success) throw new Error(JSON.stringify(b.error || b).slice(0, 160));
+      };
+      await send().catch(async () => { await new Promise(r => setTimeout(r, 60000)); return send(); })
+        .then(() => log(`cover set ${t.vid}`)).catch(e => log(`cover ${t.vid}: ${e.message}`));
+    }
+  } catch (e) { log(`cover FAILED: ${e.message}`); }
+}
+module.exports.setCover = setCover;

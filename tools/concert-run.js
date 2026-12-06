@@ -167,6 +167,9 @@ async function download(video, token) {
         const c = new FormData(); c.append('message', `${job.kind === 'podcast' ? 'পুরো পর্ব' : job.kind === 'news' ? 'পুরো লাইভ' : 'পুরো কনসার্ট'}: ${link}`); c.append('access_token', page.token);
         await graph(`${ids[page.id]}/comments`, c).catch(e => log(`comment ${ids[page.id]}: ${e.message.slice(0, 120)}`));
       }
+      // Cover thumbnail on every copy (owner 2026-12-07). VIDEO_THUMB=0 turns it off.
+      await require('./concert-thumb').setCover({ file: out, hook: job.clip.hook, tag: job.kind === 'podcast' ? 'পডকাস্ট' : job.kind === 'news' ? 'সংসদ লাইভ' : 'লাইভ কনসার্ট', style: job.clip.style === 'ganbaz' ? 'ganbaz' : 'reel' },
+        pages.filter(p => ids[p.id]).map(p => ({ vid: ids[p.id], token: p.token })), log);
       st.done.push({ video: job.video, start: job.clip.start, hook: job.clip.hook, ids });
     } finally { await browser.close(); }
   } catch (e) { log(`FAILED: ${e.message}`); process.exitCode = 1; }
