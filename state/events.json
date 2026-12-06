@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T17:15:39.363Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152603845140193 (https://utsabtv.com/banned-juba-mahila-league-leader-nupur-arrested-dhaka)"
-  },
-  {
-    "at": "2026-12-06T17:15:45.516Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1840786213922700\"}"
-  },
-  {
     "at": "2026-12-06T17:15:51.720Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132607291459930 (https://utsabtv.com/banned-juba-mahila-league-leader-nupur-arrested-dhaka)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-06T20:08:17.578Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-06T20:09:35.830Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-06T20:09:36.015Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
