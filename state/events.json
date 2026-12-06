@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T05:24:00.557Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2758026111282135\"}"
-  },
-  {
-    "at": "2026-12-06T05:24:04.428Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132492931459930 ()"
-  },
-  {
     "at": "2026-12-06T05:24:10.364Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1145710711705879\"}"
   },
@@ -152,11 +144,19 @@
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1164554429405410\"}"
   },
   {
-    "at": "2026-12-06T07:05:42.643Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152528971140193\"}"
+    "at": "2026-12-06T07:06:40.114Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152529151140193 (https://utsabtv.com/faridpur-two-villages-clash-over-dominance-one-killed)"
   },
   {
-    "at": "2026-12-06T07:05:48.731Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132506059459930\"}"
+    "at": "2026-12-06T07:06:46.797Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1835318037741111\"}"
+  },
+  {
+    "at": "2026-12-06T07:06:54.437Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132506245459930 (https://utsabtv.com/faridpur-two-villages-clash-over-dominance-one-killed)"
+  },
+  {
+    "at": "2026-12-06T07:07:01.315Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1895938558075725\"}"
   }
 ]
