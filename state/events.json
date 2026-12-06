@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-06T05:52:19.613Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132496597459930 (https://utsabtv.com/tangail-gopalpur-train-truck-collision-two-injured-five-coaches-derailed)"
-  },
-  {
     "at": "2026-12-06T05:52:25.406Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29411810221816410\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-06T07:25:06.496Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2040646039907379\"}"
+  },
+  {
+    "at": "2026-12-06T07:32:32.281Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
