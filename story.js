@@ -131,7 +131,7 @@ function widen(svg, y = 0) {
   return svg.replace(/viewBox="0 0 1080 1920" width="1080" height="1920"/, `viewBox="${WIDE.x} ${y} ${WIDE.w} ${WIDE.h}" width="1920" height="1080"`)
     .replace(/<rect\b([^>]*?)\swidth="1080"/g, (m, a) => /\bx="(?!0")/.test(a) ? m : `<rect${a.replace(/\sx="0"/, '')} x="-950" width="2980"`);
 }
-function scenePage(pl, sheet, svg, s, secs, logo, wide = false) {
+function scenePage(pl, sheet, svg, s, secs, logo, wide = false, first = false) {
   const [PW, PH] = wide ? [1920, 1080] : [1080, 1920];
   if (wide) svg = widen(svg, s.wideY);
   return `<!doctype html><html><head><meta charset="utf-8">
@@ -159,7 +159,7 @@ ${wide ? '.tag{top:30px;font-size:30px}.cap{top:auto;bottom:46px;left:160px;righ
 <div id="stage">${svg}</div>
 <div class="tag"><i>!</i>${esc(pl.series)}</div>${logo ? `<img class="logo" src="${logo}">` : ''}
 ${s.caption ? `<div class="cap">${captionHtml(s)}</div>` : ''}
-<div id="in"></div>
+${first ? '' : '<div id="in"></div>'}
 </body></html>`;
 }
 
@@ -219,7 +219,8 @@ async function makeStory(scriptFile, outFile, opts = {}) {
   const clips = [], wclips = [];
   try {
     for (const [i, s] of pl.scenes.entries()) {
-      const html = scenePage(pl, sheet, svgs[i], s, audio[i].secs, logo);
+      // No white flash on the first scene: Facebook takes the opening frame as the grid cover (owner 2026-12-07, white tiles).
+      const html = scenePage(pl, sheet, svgs[i], s, audio[i].secs, logo, false, i === 0);
       fs.writeFileSync(path.join(OUT, `s${i}.html`), html);
       clips.push(await renderScene(browser, html, audio[i].secs, path.join(OUT, `v${i}.mp4`)));
       log('rendered scene', i);

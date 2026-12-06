@@ -3,6 +3,7 @@
 // then on Utsab TV and Utsab TV Digital with a "follow উৎসবের গল্প" caption and the Page link in the first comment (owner: same on all 3 Pages).
 const fs = require('fs'), path = require('path');
 const { makeStory } = require('../story');
+const { makeThumb } = require('./golpo-thumb');
 const ROOT = path.join(__dirname, '..');
 const GRAPH = `https://graph.facebook.com/${process.env.GRAPH_VERSION || 'v26.0'}`;
 const FILE = path.join(ROOT, 'state', 'golpo.json');
@@ -46,6 +47,12 @@ async function postReel(page, file, description) {
     log(`rendered ${next} ${r.secs.toFixed(1)}s`);
     // Same demo paths as story.yml demos: the thread check hands the full-frame 16:9 copy (and the vertical one for Shorts) to the owner for YouTube.
     try { fs.mkdirSync(path.join(ROOT, 'preview'), { recursive: true }); fs.copyFileSync(out, path.join(ROOT, 'preview', 'story-demo.mp4')); fs.copyFileSync(wide, path.join(ROOT, 'preview', 'story-youtube.mp4')); } catch {}
+    // Cover image (owner 2026-12-07: reel tiles on the Page looked blank white). GOLPO_THUMB=0 turns it off.
+    let thumb = null;
+    if (process.env.GOLPO_THUMB !== '0') {
+      try { thumb = await makeThumb(dir, `/tmp/golpo-${next}-thumb.jpg`); fs.copyFileSync(thumb, path.join(ROOT, 'preview', 'story-thumb.jpg')); }
+      catch (e) { log(`thumb FAILED: ${e.message}`); thumb = null; }
+    }
     const acc = await (await fetch(`${GRAPH}/me/accounts?fields=id,name,access_token&limit=100&access_token=${encodeURIComponent(process.env.FB_USER_TOKEN)}`)).json();
     const find = id => (acc.data || []).find(a => a.id === id);
     const sname = String(pl.series || 'আবিষ্কারের গল্প').split('·')[0].trim();
@@ -73,6 +80,15 @@ async function postReel(page, file, description) {
       } catch (e) { log(`reel on ${pid} FAILED: ${e.message}`); }
     }
     st.reels[next] = ids;
+    if (thumb) {
+      await new Promise(r => setTimeout(r, 45000));   // a fresh reel may still be processing
+      for (const [pid, vid] of Object.entries(ids)) {
+        const a = find(pid); if (!a || !vid) continue;
+        const set = () => { const f = new FormData(); f.append('source', new Blob([fs.readFileSync(thumb)], { type: 'image/jpeg' }), 'thumb.jpg'); f.append('is_preferred', 'true'); f.append('access_token', a.access_token); return graph(`${vid}/thumbnails`, f); };
+        await set().catch(async () => { await new Promise(r => setTimeout(r, 90000)); return set(); })
+          .then(() => log(`thumb set ${vid}`)).catch(e => log(`thumb ${pid}: ${e.message}`));
+      }
+    }
   } catch (e) { log(`FAILED: ${e.message}`); process.exitCode = 1; }
   save();
 })();
