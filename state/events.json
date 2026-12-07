@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-07T09:00:17.763Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132720523459930 ()"
-  },
-  {
-    "at": "2026-12-07T09:00:23.341Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2079108166132301\"}"
-  },
-  {
-    "at": "2026-12-07T09:05:49.460Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-07T09:06:53.261Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1829617371491433\"}"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-12-07T10:22:18.596Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T10:23:08.949Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T10:23:09.091Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T10:23:09.227Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
