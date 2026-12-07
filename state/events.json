@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T05:48:11.219Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1031375532640268\"}"
-  },
-  {
     "at": "2026-12-07T05:48:14.839Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122120447541533116 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-07T07:53:49.792Z",
     "text": "story on Page 1406430145892267 FAILED: Graph 1406430145892267/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AnYkzx0uBkakYYcHbLtBpSg\"}"
+  },
+  {
+    "at": "2026-12-07T07:54:55.952Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
