@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T03:50:02.113Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:50:02.294Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:51:02.724Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:51:02.880Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T03:52:21.846Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T05:21:40.307Z",
     "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AQyjEtaNOpFA3lh5xQLQ8Dk\"}"
+  },
+  {
+    "at": "2026-12-07T05:25:35.773Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152658109140193 (https://utsabtv.com/pm-tarique-rahman-navy-winter-president-parade-chattogram)"
+  },
+  {
+    "at": "2026-12-07T05:25:42.974Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1484096217194550\"}"
+  },
+  {
+    "at": "2026-12-07T05:25:51.487Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132695137459930 (https://utsabtv.com/pm-tarique-rahman-navy-winter-president-parade-chattogram)"
+  },
+  {
+    "at": "2026-12-07T05:25:57.428Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4563063777341924\"}"
   }
 ]
