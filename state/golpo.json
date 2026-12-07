@@ -39,7 +39,8 @@
     "ep37-eddie-cantor",
     "ep38-carnegie-challenge",
     "ep39-hill-fear",
-    "ep40-ford-friends"
+    "ep40-ford-friends",
+    "ep41-carnegie-mastermind"
   ],
   "slots": [
     "2026-11-07-eve",
@@ -81,16 +82,10 @@
     "2026-12-05-eve",
     "2026-12-06-noon",
     "2026-12-06-eve",
-    "2026-12-07-noon"
+    "2026-12-07-noon",
+    "2026-12-07-eve"
   ],
   "log": [
-    "2026-11-24T13:27:03.282Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-11-25T08:56:32.144Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-11-25T13:26:30.064Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-11-26T09:02:44.695Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-11-26T13:26:52.370Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-11-27T08:56:12.612Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-11-27T13:26:38.043Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-11-28T08:56:55.586Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-11-28T13:27:58.619Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
     "2026-11-29T08:56:37.917Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
@@ -143,7 +138,14 @@
     "2026-12-07T09:00:23.812Z reel 1635405978621332 on 1276101408920358",
     "2026-12-07T09:01:11.492Z thumb set 1524275699549193",
     "2026-12-07T09:01:13.509Z thumb set 1863009351409715",
-    "2026-12-07T09:01:15.664Z thumb set 1635405978621332"
+    "2026-12-07T09:01:15.664Z thumb set 1635405978621332",
+    "2026-12-07T13:29:20.274Z rendered ep41-carnegie-mastermind 53.3s",
+    "2026-12-07T13:29:32.746Z golpo reel 30076668605284201 ep41-carnegie-mastermind",
+    "2026-12-07T13:29:48.142Z reel 1649459292774883 on 872606492607357",
+    "2026-12-07T13:30:02.015Z reel 2671241460012925 on 1276101408920358",
+    "2026-12-07T13:30:48.556Z thumb set 30076668605284201",
+    "2026-12-07T13:30:49.606Z thumb set 1649459292774883",
+    "2026-12-07T13:30:50.567Z thumb set 2671241460012925"
   ],
   "reels": {
     "ep01-archimedes": {
@@ -345,6 +347,11 @@
       "1417588244778601": "1524275699549193",
       "872606492607357": "1863009351409715",
       "1276101408920358": "1635405978621332"
+    },
+    "ep41-carnegie-mastermind": {
+      "1417588244778601": "30076668605284201",
+      "872606492607357": "1649459292774883",
+      "1276101408920358": "2671241460012925"
     }
   },
   "lastDate": "2026-12-07"
