@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T03:52:21.846Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:52:22.005Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:53:15.708Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:53:16.275Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T03:54:11.524Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T05:25:57.428Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4563063777341924\"}"
+  },
+  {
+    "at": "2026-12-07T05:30:08.821Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152658703140193 (https://utsabtv.com/openai-dots-ai-agent-rolls-out-chatgpt-plus-users)"
+  },
+  {
+    "at": "2026-12-07T05:30:15.215Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1174421451743371\"}"
+  },
+  {
+    "at": "2026-12-07T05:30:22.777Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132695755459930 (https://utsabtv.com/openai-dots-ai-agent-rolls-out-chatgpt-plus-users)"
+  },
+  {
+    "at": "2026-12-07T05:30:28.984Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1191816133802539\"}"
   }
 ]
