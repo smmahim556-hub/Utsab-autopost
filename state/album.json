@@ -94,27 +94,18 @@
     "https://utsabtv.com/president-first-foreign-visit-after-taking-office",
     "https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight",
     "https://utsabtv.com/gopalganj-bgb-vehicle-attack-429-accused-case",
-    "https://utsabtv.com/chattogram-banned-awami-league-leader-jahangir-arrested-sitakunda"
+    "https://utsabtv.com/chattogram-banned-awami-league-leader-jahangir-arrested-sitakunda",
+    "https://utsabtv.com/khulna-jubo-dal-leader-tuhin-shot-dead-no-case-filed"
   ],
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/president-meets-un-secretary-general-doha-amman-flight",
-    "1200": "https://utsabtv.com/gopalganj-bgb-vehicle-attack-429-accused-case",
-    "1320": "https://utsabtv.com/chattogram-banned-awami-league-leader-jahangir-arrested-sitakunda"
+    "960": "https://utsabtv.com/khulna-jubo-dal-leader-tuhin-shot-dead-no-case-filed"
   },
   "failedAt": 1793700193463
 }
