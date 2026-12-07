@@ -45,9 +45,19 @@ jobs:
           CONCERT_KIND: ${{ inputs.concert_kind }}
           PODCAST_TAG: ${{ inputs.podcast_tag }}
           CONCERT_FOOT: ${{ inputs.concert_artist && 'উৎসব টিভি বিনোদন' || '' }}
+      # Covers for the owner's manual videos and our other auto reels (tools/cover-run.js, owner 2026-12-07).
+      - run: node tools/cover-run.js
+        if: ${{ always() && !inputs.concert_plan }}
+        continue-on-error: true
+        env:
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COVER: ${{ vars.COVER || '1' }}
       - name: Save state
         if: always()
         run: |
           git config user.name "autopost-bot"; git config user.email "autopost-bot@users.noreply.github.com"
-          git add state/clips.json state/concert.json preview/concert-check.png preview/concert preview/concert-sample.mp4 preview/podcast preview/podcast-sample.mp4 2>/dev/null || true
+          git add state/clips.json state/concert.json state/cover.json preview/concert-check.png preview/concert preview/concert-sample.mp4 preview/podcast preview/podcast-sample.mp4 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "clips state" && (git push || (git pull --rebase -X theirs origin main && git push)))

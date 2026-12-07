@@ -101,7 +101,8 @@ async function headline(kind, msg) {
           // A still at 40%; if it is (nearly) black, try other points.
           for (const at of [.4, .25, .6, .15, .75]) {
             execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String((v.length || 20) * at), '-i', v.source, '-frames:v', '1', '-vf', "scale='if(gt(iw,ih),iw,720)':-2", '-q:v', '2', jpg], { timeout: 120000 });
-            const luma = execFileSync('ffmpeg', ['-v', 'error', '-i', jpg, '-vf', 'scale=1:1', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'])[0];
+            const c = CROPS[kind], cf = c && c.w ? `crop=${c.w}:${c.h}:${c.x}:${c.y},` : c ? `crop=${c.s}:${c.s}:${c.x}:${c.y},` : '';
+            let luma = 255; try { luma = execFileSync('ffmpeg', ['-v', 'error', '-i', jpg, '-vf', `${cf}scale=1:1`, '-f', 'rawvideo', '-pix_fmt', 'gray', '-'])[0]; } catch {}
             if (luma > 40) break;
           }
           const [w, h] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', jpg]).toString().trim().split(',').map(Number);
