@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:12:36.901Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152685949140193 (https://utsabtv.com/no-one-allowed-destroy-countrys-peace-prime-minister)"
-  },
-  {
-    "at": "2026-12-07T11:12:42.822Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1842915637018935\"}"
-  },
-  {
-    "at": "2026-12-07T11:12:48.155Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132737743459930 (https://utsabtv.com/no-one-allowed-destroy-countrys-peace-prime-minister)"
-  },
-  {
     "at": "2026-12-07T11:12:54.070Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1521894186812238\"}"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-12-07T11:38:08.964Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:38:58.037Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:38:58.708Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:38:58.988Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
