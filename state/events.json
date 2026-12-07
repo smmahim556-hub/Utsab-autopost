@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-07T01:53:44.572Z",
-    "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132669709459930\"}"
-  },
-  {
-    "at": "2026-12-07T02:06:11.047Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152644183140193 ()"
-  },
-  {
     "at": "2026-12-07T02:06:17.573Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1179178587901844\"}"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-07T03:47:47.243Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T03:48:36.201Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T03:48:36.971Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
