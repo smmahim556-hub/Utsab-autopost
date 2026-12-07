@@ -14,7 +14,8 @@
     "fajr",
     "dhuhr",
     "asr",
-    "maghrib"
+    "maghrib",
+    "isha"
   ],
   "pages": {
     "sched-ঢাকা": [
@@ -62,8 +63,12 @@
       "872606492607357",
       "1276101408920358"
     ],
-    "rem-maghrib": []
+    "rem-maghrib": [],
+    "rem-isha": [
+      "872606492607357",
+      "1276101408920358"
+    ]
   },
-  "lastAt": 1796634419618,
+  "lastAt": 1796645008087,
   "allDone": true
 }

@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:38:58.708Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:38:58.988Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:40:06.064Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:40:06.260Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:40:06.479Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:41:07.549Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T11:41:07.748Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -152,11 +128,35 @@
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
   {
-    "at": "2026-12-07T12:03:08.592Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152689867140193\"}"
+    "at": "2026-12-07T12:03:21.410Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2136369077240885\"}"
   },
   {
-    "at": "2026-12-07T12:03:14.485Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132744541459930\"}"
+    "at": "2026-12-07T12:03:28.086Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2111598536187454\"}"
+  },
+  {
+    "at": "2026-12-07T12:04:59.605Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152690227140193 ()"
+  },
+  {
+    "at": "2026-12-07T12:05:06.526Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4597200707161189\"}"
+  },
+  {
+    "at": "2026-12-07T12:05:10.209Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132744961459930 ()"
+  },
+  {
+    "at": "2026-12-07T12:05:17.106Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1859881395354106\"}"
+  },
+  {
+    "at": "2026-12-07T12:05:20.800Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122120508693533116 ()"
+  },
+  {
+    "at": "2026-12-07T12:05:27.312Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1892136185369054\"}"
   }
 ]
