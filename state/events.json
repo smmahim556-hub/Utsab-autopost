@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-07T03:31:22.195Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1856057318974892\"}"
-  },
-  {
-    "at": "2026-12-07T03:31:25.739Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132681499459930 ()"
-  },
-  {
-    "at": "2026-12-07T03:31:33.005Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1871842350622287\"}"
-  },
-  {
-    "at": "2026-12-07T03:35:53.708Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:37:17.112Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T03:38:07.110Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T03:39:10.938Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-07T04:02:15.038Z",
     "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132684391459930\"}"
+  },
+  {
+    "at": "2026-12-07T04:46:08.445Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152654299140193 ()"
+  },
+  {
+    "at": "2026-12-07T04:46:14.404Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1162546316492551\"}"
+  },
+  {
+    "at": "2026-12-07T04:46:18.258Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132688855459930 ()"
+  },
+  {
+    "at": "2026-12-07T04:46:24.998Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3187804998226167\"}"
+  },
+  {
+    "at": "2026-12-07T04:46:28.585Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122120440071533116 ()"
+  },
+  {
+    "at": "2026-12-07T04:46:34.115Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1721286819618331\"}"
   }
 ]
