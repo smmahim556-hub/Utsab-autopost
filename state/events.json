@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:52:34.373Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:53:18.055Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:53:18.300Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:53:18.641Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T11:59:12.003Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T14:11:34.285Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1853407735811932\"}"
+  },
+  {
+    "at": "2026-12-07T14:31:31.648Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152703271140193 (https://utsabtv.com/ganges-water-sharing-treaty-dhaka-receives-delhi-reply-after-three-letters)"
+  },
+  {
+    "at": "2026-12-07T14:31:37.550Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1162695189575565\"}"
+  },
+  {
+    "at": "2026-12-07T14:31:43.447Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132766405459930 (https://utsabtv.com/ganges-water-sharing-treaty-dhaka-receives-delhi-reply-after-three-letters)"
+  },
+  {
+    "at": "2026-12-07T14:31:49.340Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1168735592424643\"}"
   }
 ]

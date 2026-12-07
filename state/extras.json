@@ -16,13 +16,18 @@
     "TOP5": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
     "https://utsabtv.com/jairo-president-meets-prime-minister-calls-increased-japanese-investment-bangladesh",
@@ -60,7 +65,8 @@
     "https://utsabtv.com/sylhet-al-hamra-shopping-city-fire-seven-injured-zindabazar",
     "https://utsabtv.com/bgb-three-missing-soldiers-bodies-recovered-ruma-knf-clash-dg-visit",
     "https://utsabtv.com/guterres-iran-nuclear-enrichment-right-hormuz-strait-reopen",
-    "https://utsabtv.com/sundarbans-missing-tourist-body-recovered-after-18-hours-nayon-biswas"
+    "https://utsabtv.com/sundarbans-missing-tourist-body-recovered-after-18-hours-nayon-biswas",
+    "https://utsabtv.com/ganges-water-sharing-treaty-dhaka-receives-delhi-reply-after-three-letters"
   ],
   "quiz": {
     "q": "বাংলাদেশের কোন জেলার সাথে ভারত ও মায়ানমার—দুটি দেশেরই সীমান্ত রয়েছে?",
