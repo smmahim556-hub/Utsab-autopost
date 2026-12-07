@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T08:04:03.076Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-07T08:57:35.790Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152674201140193 ()"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-07T10:17:10.030Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T10:18:43.576Z",
     "text": "album FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
