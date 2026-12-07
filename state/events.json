@@ -156,7 +156,7 @@
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
   {
-    "at": "2026-12-07T07:01:48.552Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+    "at": "2026-12-07T07:02:59.917Z",
+    "text": "breaking reel FAILED: Error: me/accounts: (#4) Application request limit reached\n    at loadPages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:172:26)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async pages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:184:55)\n    at async breakingReelRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2514:24)"
   }
 ]
