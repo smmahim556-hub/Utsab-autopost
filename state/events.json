@@ -1,5 +1,17 @@
 [
   {
+    "at": "2026-12-07T10:48:10.926Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:00:49.492Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152684815140193 ()"
+  },
+  {
+    "at": "2026-12-07T11:00:55.601Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1170946755309702\"}"
+  },
+  {
     "at": "2026-12-07T11:00:59.825Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132735655459930 ()"
   },
@@ -144,19 +156,7 @@
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
   {
-    "at": "2026-12-07T11:31:47.765Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:31:48.061Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:33:08.597Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:33:08.842Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+    "at": "2026-12-07T11:34:02.615Z",
+    "text": "breaking reel FAILED: Error: me/accounts: (#4) Application request limit reached\n    at loadPages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:172:26)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async pages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:184:55)\n    at async breakingReelRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2514:24)"
   }
 ]
