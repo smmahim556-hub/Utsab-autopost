@@ -21,6 +21,9 @@ const CROPS = {
   voice: { x: 44, y: 222, w: 516, h: 400, fw: 720 },   // voice news reel photo
   gta: { x: 0, y: 316, w: 720, h: 536, fw: 720 },
   clip: REEL_CROP,
+  breaking: { x: 44, y: 258, w: 628, h: 490, fw: 720 },   // news card photo inside the breaking / top-10 reel slides
+  top10: { x: 44, y: 258, w: 628, h: 490, fw: 720 },
+  weather: { x: 30, y: 232, w: 660, h: 640, fw: 720 },    // weather card (sun + temperature), without the slide header
 };
 const TAGS = { manual: 'সংবাদ', voice: 'সর্বশেষ সংবাদ', gta: 'গেমিং খবর', clip: 'সংবাদ', top10: 'শীর্ষ ১০', weather: 'আবহাওয়া', prayer: 'নামাজের সময়', breaking: 'সর্বশেষ সংবাদ', other: 'সংবাদ' };
 
@@ -95,7 +98,12 @@ async function headline(kind, msg) {
         if (!v.source) { st.done[p.vid] = String(v.error?.message || 'no source').slice(0, 120); continue; }
         const jpg = `/tmp/cv-${p.vid}.jpg`, out = `/tmp/cv-${p.vid}-cover.jpg`;
         try {
-          execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String((v.length || 20) * .4), '-i', v.source, '-frames:v', '1', '-vf', "scale='if(gt(iw,ih),iw,720)':-2", '-q:v', '2', jpg], { timeout: 120000 });
+          // A still at 40%; if it is (nearly) black, try other points.
+          for (const at of [.4, .25, .6, .15, .75]) {
+            execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String((v.length || 20) * at), '-i', v.source, '-frames:v', '1', '-vf', "scale='if(gt(iw,ih),iw,720)':-2", '-q:v', '2', jpg], { timeout: 120000 });
+            const luma = execFileSync('ffmpeg', ['-v', 'error', '-i', jpg, '-vf', 'scale=1:1', '-f', 'rawvideo', '-pix_fmt', 'gray', '-'])[0];
+            if (luma > 40) break;
+          }
           const [w, h] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', jpg]).toString().trim().split(',').map(Number);
           const wide = w > h * 1.2;
           const hook = await headline(kind, p.msg);
