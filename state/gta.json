@@ -191,18 +191,22 @@
     "1406430145892267": "29229482310077986"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-07-news",
+   "at": "2026-12-07T06:53:58.320Z",
+   "kind": "news",
+   "head": "জিটিএ সিক্সের গেমপ্লে নিয়ে বিতর্ক চীনে নিষিদ্ধ গেমের পতাকায় তোলপাড়",
+   "ids": {
+    "872606492607357": "2194385155290535",
+    "1276101408920358": "2405648880217307",
+    "1406430145892267": "1599142498708412"
+   },
+   "sources": []
   }
  ],
- "offset": 76.8357560000004,
+ "offset": 372.8357560000004,
  "log": [
-  "2026-12-02T07:08:36.905Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-02T07:08:37.017Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-02T07:08:37.082Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-02T07:08:37.082Z error: ElevenLabs failed",
-  "2026-12-02T14:53:32.633Z fact: জিটিএ সিক্সে অদ্ভুত কাণ্ড / চশমার জন্য চলছে ছিনতাই! (gemini-3.5-flash)",
-  "2026-12-02T14:53:32.790Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-02T14:53:32.878Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-02T14:53:33.006Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-02T14:53:33.006Z error: ElevenLabs failed",
   "2026-12-03T06:51:28.765Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-03T06:51:28.900Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
@@ -254,6 +258,14 @@
   "2026-12-06T14:58:39.822Z fact: জিটিএ সিক্সে বিশেষ মোড / বাচ্চাদের জন্য 'ড্যাড মোড' (gemini-3-flash-preview)",
   "2026-12-06T14:59:42.269Z reel 2250024849229045 on 872606492607357",
   "2026-12-06T14:59:50.975Z reel 1493950966285489 on 1276101408920358",
-  "2026-12-06T14:59:59.772Z reel 29229482310077986 on 1406430145892267"
+  "2026-12-06T14:59:59.772Z reel 29229482310077986 on 1406430145892267",
+  "2026-12-07T06:52:36.382Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "2026-12-07T06:52:36.524Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-07T06:52:36.653Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-07T06:52:36.750Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-07T06:52:40.278Z news: জিটিএ সিক্সের গেমপ্লে নিয়ে বিতর্ক / চীনে নিষিদ্ধ গেমের পতাকায় তোলপাড় (gemini-3.1-flash-lite)",
+  "2026-12-07T06:53:38.930Z reel 2194385155290535 on 872606492607357",
+  "2026-12-07T06:53:48.628Z reel 2405648880217307 on 1276101408920358",
+  "2026-12-07T06:53:58.320Z reel 1599142498708412 on 1406430145892267"
  ]
 }

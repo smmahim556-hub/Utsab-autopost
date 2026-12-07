@@ -1,49 +1,45 @@
 {
- "head1": "জিটিএ সিক্সে গেমারদের বড় বাধা",
- "head2": "৯০ শতাংশ গেমারই আটকে আছেন",
- "caption": "জিটিএ সিক্স মুক্তির দুই সপ্তাহ পার হলেও গেমাররা একটি নির্দিষ্ট পয়েন্ট পার করতে পারছেন না। প্রায় ৯০ শতাংশ গেমারই এই কঠিন চ্যালেঞ্জের মুখে পড়েছেন।",
+ "head1": "জিটিএ সিক্সের গেমপ্লে নিয়ে বিতর্ক",
+ "head2": "চীনে নিষিদ্ধ গেমের পতাকায় তোলপাড়",
+ "caption": "জিটিএ সিক্সের একটি অটো শপে তাইওয়ানের পতাকা দেখা যাওয়ায় ক্ষুব্ধ চীনা গেমাররা। গেমটি চীনে নিষিদ্ধ হওয়া সত্ত্বেও রাষ্ট্রীয় গণমাধ্যমে চলছে তীব্র সমালোচনা।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স মুক্তির দুই সপ্তাহ পার হলেও গেমারদের জন্য এক অবাক করা খবর এসেছে।",
-   "sub": "জিটিএ সিক্স নিয়ে অবাক করা খবর"
+   "say": "জিটিএ সিক্স গেমের ভেতরে তাইওয়ানের পতাকা দেখা নিয়ে তৈরি হয়েছে নতুন বিতর্ক।",
+   "sub": "জিটিএ সিক্স নিয়ে নতুন বিতর্ক"
   },
   {
-   "say": "দেখা গেছে প্রায় নব্বই শতাংশ গেমারই গেমের একটি নির্দিষ্ট পয়েন্ট পার করতে পারছেন না।",
-   "sub": "৯০% গেমার এক জায়গায় আটকে"
+   "say": "গেমটির একটি অটো শপে এই পতাকা দেখে ক্ষুব্ধ হয়েছেন চীনের গেমাররা।",
+   "sub": "অটো শপে তাইওয়ানের পতাকা"
   },
   {
-   "say": "ট্র্যাকিং ডেটা অনুযায়ী গেমাররা গেমের একটি নির্দিষ্ট অংশে এসে বড় চ্যালেঞ্জের মুখে পড়েছেন।",
-   "sub": "গেমের নির্দিষ্ট অংশে বড় চ্যালেঞ্জ"
+   "say": "যদিও চীনে এই গেমটি কেনা বা খেলা পুরোপুরি নিষিদ্ধ।",
+   "sub": "চীনে গেমটি নিষিদ্ধ"
   },
   {
-   "say": "দুই সপ্তাহ পার হওয়ার পরও এই বিশাল সংখ্যক গেমার গেমটিতে সামনে এগোতে পারছেন না।",
-   "sub": "২ সপ্তাহ পরও এগোতে পারছেন না"
+   "say": "তবুও দেশটির রাষ্ট্রীয় গণমাধ্যমে এই বিষয়টি নিয়ে চলছে তীব্র সমালোচনা।",
+   "sub": "রাষ্ট্রীয় গণমাধ্যমে তীব্র সমালোচনা"
   },
   {
-   "say": "গেমের এই অংশটি পার করা গেমারদের জন্য এখন বড় বাধা হয়ে দাঁড়িয়েছে।",
-   "sub": "গেমের এই অংশটিই বড় বাধা"
+   "say": "গেমের ভেতর এমন রাজনৈতিক প্রতীক থাকা নিয়ে আপনারা কী মনে করেন?",
+   "sub": "আপনার মতামত জানান"
   },
   {
-   "say": "আপনি কি জিটিএ সিক্সের এই কঠিন বাধাটি পার করতে পেরেছেন?",
-   "sub": "আপনি কি বাধাটি পার করেছেন?"
-  },
-  {
-   "say": "কমেন্ট করে আমাদের দ্রুত জানান।",
-   "sub": "কমেন্টে আপনার মতামত জানান"
+   "say": "কমেন্ট বক্সে অবশ্যই আপনাদের মূল্যবান মতামত আমাদের জানিয়ে দিন।",
+   "sub": "কমেন্টে জানান আপনার মতামত"
   }
  ],
- "model": "gemini-3-flash-preview",
+ "model": "gemini-3.1-flash-lite",
  "sources": [],
  "context": [
-  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sun, 06 Dec 2026)",
-  "- How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes (Sat, 05 Dec 2026)",
-  "- The Biggest Game Gets Bigger: 5 Things We Want From GTA 6’s DLC - PCMag (Sat, 05 Dec 2026)",
-  "- ‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point - Yahoo News Singapore (Sun, 06 Dec 2026)",
-  "- Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online - Digital Foundry (Sat, 05 Dec 2026)",
-  "- 5 Best GTA 6 Map Locations, Ranked - SVG (Sun, 06 Dec 2026)",
-  "- Rockstar Just Preserved GTA 6's Development In An Unprecedented Way - Polygon.com (Sat, 05 Dec 2026)",
-  "- GTA 6 PC Release Confirmed in Take-Two Complaint - shattered.io (Sun, 06 Dec 2026)",
-  "- Zelda Retakes 'Greatest Game of All Time' Throne From GTA6 - Comic Book Resources (Sun, 06 Dec 2026)",
-  "- How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated) - Lifehacker (Fri, 04 Dec 2026)"
+  "- Chinese gamers, state media melt down over Taiwanese flag in ‘GTA 6’ - New York Post (Sun, 06 Dec 2026)",
+  "- GTA 6 Jason Actor Issues Official Statement to Fans - IMDb (Sun, 06 Dec 2026)",
+  "- All Investigate the Photos Locations in GTA 6 – Serial Killer Quest Explained - VICE (Sun, 06 Dec 2026)",
+  "- Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city - PC Gamer (Sun, 06 Dec 2026)",
+  "- GTA 6: Should You Pay Andy's Cellerica Fee? - ScreenRant (Sun, 06 Dec 2026)",
+  "- Parents Can Say No to GTA 6 - Parents Talk Back - UExpress (Mon, 07 Dec 2026)",
+  "- GTA 6 Isn’t Even on PC Yet, But It Reportedly Already Cost Steam Millions in Revenue - LevelUp (Sun, 06 Dec 2026)",
+  "- GTA 6 vice president of animation says Rockstar decided ‘early on’ to ‘push the variation in character sizes and body types,’ which meant animators had to ‘adopt new techniques compared to a traditional approach’ - TechRadar (Sun, 06 Dec 2026)",
+  "- 10 Best Open-World Action Games to Play After GTA 6 - Polygon.com (Mon, 07 Dec 2026)",
+  "- 7 Best Unique Shotguns in GTA 6 Ranked - Mobalytics (Sun, 06 Dec 2026)"
  ]
 }
