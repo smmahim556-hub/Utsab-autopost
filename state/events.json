@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T07:20:04.990Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152667823140193 ()"
-  },
-  {
     "at": "2026-12-07T07:20:10.277Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1677816963992916\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-07T09:23:00.300Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1108876358847641\"}"
+  },
+  {
+    "at": "2026-12-07T09:27:48.113Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
