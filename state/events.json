@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-07T13:28:23.746Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4449929268652592\"}"
-  },
-  {
-    "at": "2026-12-07T13:54:10.427Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152699149140193 ()"
-  },
-  {
     "at": "2026-12-07T13:54:17.151Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2696123100894228\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-07T16:01:06.719Z",
     "text": "album FAILED: Gemini: gemini-3.5-flash: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, hea | gemini-3.1-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3-flash-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.8-flash: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-flash"
+  },
+  {
+    "at": "2026-12-07T16:05:05.073Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152709577140193\"}"
+  },
+  {
+    "at": "2026-12-07T16:05:12.696Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132779611459930\"}"
   }
 ]
