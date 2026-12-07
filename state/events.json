@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T05:48:14.839Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122120447541533116 ()"
-  },
-  {
     "at": "2026-12-07T05:48:20.664Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1419871843278868\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-07T07:54:55.952Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T07:56:05.986Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
