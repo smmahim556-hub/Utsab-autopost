@@ -6,9 +6,9 @@ const fs = require('fs'), G = 'https://graph.facebook.com/v26.0', MAIN = '872606
   const tok = (acc.data || []).find(a => a.id === MAIN)?.access_token;
   const out = { tests: {}, videos: [] };
   let url = `${G}/${MAIN}/videos?fields=id,created_time,description,length,permalink_url,views&limit=100&access_token=${tok}`, pages = 0;
-  while (url && pages < 200) {
+  while (url && pages < 400) {
     const r = await (await fetch(url)).json();
-    if (r.error) { out.err = r.error.message; break; }
+    if (r.error) { const m = url.match(/limit=(\d+)/); if (/reduce the amount/.test(r.error.message) && m && +m[1] > 10) { url = url.replace(/limit=\d+/, `limit=${Math.floor(m[1] / 2)}`); continue; } out.err = r.error.message; break; }
     for (const v of r.data || []) out.videos.push({ id: v.id, at: v.created_time, views: v.views, len: Math.round(v.length || 0), d: (v.description || '').split('\n')[0].slice(0, 80), url: v.permalink_url });
     url = r.paging?.next; pages++;
   }
