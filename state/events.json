@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:10:05.300Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132737131459930 (https://utsabtv.com/chattogram-ex-mp-motaleb-son-jubo-league-leader-wahidul-arrested)"
-  },
-  {
-    "at": "2026-12-07T11:10:11.316Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"979332788333450\"}"
-  },
-  {
-    "at": "2026-12-07T11:12:02.979Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-07T11:12:36.901Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152685949140193 (https://utsabtv.com/no-one-allowed-destroy-countrys-peace-prime-minister)"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-12-07T11:37:05.440Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:38:08.527Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:38:08.742Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:38:08.964Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
