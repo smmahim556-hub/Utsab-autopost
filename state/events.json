@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:21:21.567Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:21:21.841Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:23:27.063Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152687563140193 (https://utsabtv.com/ganges-water-sharing-treaty-dhaka-receives-delhi-reply-after-three-letters)"
-  },
-  {
-    "at": "2026-12-07T11:23:32.306Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1362503152575521\"}"
-  },
-  {
     "at": "2026-12-07T11:23:37.337Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132740107459930 (https://utsabtv.com/ganges-water-sharing-treaty-dhaka-receives-delhi-reply-after-three-letters)"
   },
@@ -157,6 +141,22 @@
   },
   {
     "at": "2026-12-07T11:42:04.463Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:44:01.212Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-07T11:44:01.575Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:44:01.822Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:44:02.033Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
