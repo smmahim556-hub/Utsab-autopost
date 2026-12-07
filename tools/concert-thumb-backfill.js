@@ -8,7 +8,7 @@ try { execSync('which ffmpeg'); } catch { execSync('sudo apt-get update -qq && s
 const { chromium } = require('playwright');
 const { makeConcertThumb, REEL_CROP, GANBAZ_CROP } = require('./concert-thumb');
 const ROOT = path.join(__dirname, '..'), G = 'https://graph.facebook.com/v26.0', MAIN = '872606492607357';
-const OUT = path.join(ROOT, 'state', 'concert-thumb-probe.json'), MAX = Number(process.env.THUMB_MAX || 45);
+const OUT = path.join(ROOT, 'state', 'concert-thumb-probe.json'), MAX = Number(process.env.THUMB_MAX || 80);
 let res = {}; try { res = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
 const save = () => fs.writeFileSync(OUT, JSON.stringify(res, null, 1));
 const items = [];
@@ -44,7 +44,7 @@ for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, '
       f.append('is_preferred', 'true'); f.append('access_token', tok[pid]);
       const b = await call(`${G}/${vid}/thumbnails`, { method: 'POST', body: f });
       r[pid] = b.success ? 'ok' : String(b.error?.message || JSON.stringify(b)).slice(0, 160);
-      await new Promise(s => setTimeout(s, 1200));
+      await new Promise(s => setTimeout(s, 25000));   // spread calls over the run so the live autopost keeps its share
     }
     if (!fs.existsSync(path.join(ROOT, 'preview', 'thumb', 'concert-last.jpg')) || Math.random() < .2) fs.copyFileSync(cover, path.join(ROOT, 'preview', 'thumb', 'concert-last.jpg'));
     save();
