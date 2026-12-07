@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T05:21:40.307Z",
-    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AQyjEtaNOpFA3lh5xQLQ8Dk\"}"
-  },
-  {
     "at": "2026-12-07T05:25:35.773Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152658109140193 (https://utsabtv.com/pm-tarique-rahman-navy-winter-president-parade-chattogram)"
   },
@@ -156,7 +152,11 @@
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
   {
-    "at": "2026-12-07T07:02:59.917Z",
-    "text": "breaking reel FAILED: Error: me/accounts: (#4) Application request limit reached\n    at loadPages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:172:26)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async pages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:184:55)\n    at async breakingReelRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2514:24)"
+    "at": "2026-12-07T07:01:48.552Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T07:03:11.939Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
