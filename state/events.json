@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T05:32:57.423Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2215054209080332\"}"
-  },
-  {
-    "at": "2026-12-07T05:33:03.374Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132696253459930 (https://utsabtv.com/khulna-jubo-dal-leader-tuhin-shot-dead-no-case-filed)"
-  },
-  {
-    "at": "2026-12-07T05:33:08.883Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1457647809862627\"}"
-  },
-  {
-    "at": "2026-12-07T05:44:49.394Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152660293140193 ()"
-  },
-  {
     "at": "2026-12-07T05:44:55.164Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1608923477657821\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T07:33:09.365Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-07T07:46:25.198Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152669803140193 ()"
+  },
+  {
+    "at": "2026-12-07T07:46:31.820Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1947416196239441\"}"
+  },
+  {
+    "at": "2026-12-07T07:46:35.613Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132711991459930 ()"
+  },
+  {
+    "at": "2026-12-07T07:46:41.645Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2376596209827921\"}"
   }
 ]
