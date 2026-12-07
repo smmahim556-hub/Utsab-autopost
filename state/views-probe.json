@@ -6,7 +6,7 @@
      "message": "(#100) The value must be a valid insights metric",
      "type": "OAuthException",
      "code": 100,
-     "fbtrace_id": "ACfpMUaiGDtIPbP37gTsQ_4"
+     "fbtrace_id": "AI9YyShOZ8dhFdmOvVo8JSP"
     }
    },
    "fields=views,post_views,video_insights.metric(total_video_views)": {
@@ -14,7 +14,7 @@
      "message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
      "type": "OAuthException",
      "code": 200,
-     "fbtrace_id": "A-7LgjzvBwuNwm2DCpMRev1"
+     "fbtrace_id": "AgnpL66-15r57_WuoObNNSL"
     }
    }
   },
@@ -24,7 +24,7 @@
      "message": "(#100) The value must be a valid insights metric",
      "type": "OAuthException",
      "code": 100,
-     "fbtrace_id": "AUG_iT3GOCvxjHFB4apSk5c"
+     "fbtrace_id": "AraHSvUGwLoaBvLBvkGeXbA"
     }
    },
    "fields=views,post_views,video_insights.metric(total_video_views)": {
@@ -32,7 +32,7 @@
      "message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
      "type": "OAuthException",
      "code": 200,
-     "fbtrace_id": "ABl_TZxZOBcnI4xYduwXwSD"
+     "fbtrace_id": "AM34zx0ZXh7dQtHdmZSKsX6"
     }
    }
   },
@@ -42,7 +42,7 @@
      "message": "(#100) The value must be a valid insights metric",
      "type": "OAuthException",
      "code": 100,
-     "fbtrace_id": "APCSyBX6yaPAXYikgfuBKFX"
+     "fbtrace_id": "AMaTq_tMMVsAv4yos2lWqMJ"
     }
    },
    "fields=views,post_views,video_insights.metric(total_video_views)": {
@@ -50,7 +50,7 @@
      "message": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)",
      "type": "OAuthException",
      "code": 200,
-     "fbtrace_id": "AzmsaJbmaIj-jZGsjUN3I5w"
+     "fbtrace_id": "Ash4EgK1MOfgL6HTOqcjDbu"
     }
    }
   }
@@ -193,6 +193,14 @@
    "url": "/reel/3026654147693297/"
   },
   {
+   "id": "2865859363792817",
+   "at": "2026-08-13T18:03:10+0000",
+   "views": 1182,
+   "len": 50,
+   "d": "সড়কের ভেতরে ড্রেজার পাইপ ভেঙ্গে ",
+   "url": "/reel/2865859363792817/"
+  },
+  {
    "id": "38959949936981981",
    "at": "2026-10-11T11:17:26+0000",
    "views": 1169,
@@ -207,6 +215,14 @@
    "len": 39,
    "d": "পাঠাতন ভে/ঙে যাত্রীবাহী নৌকাডুবি",
    "url": "/reel/864209156629072/"
+  },
+  {
+   "id": "1037970789119076",
+   "at": "2026-08-14T06:21:32+0000",
+   "views": 1114,
+   "len": 66,
+   "d": "পরিত্যক্ত কুয়া থেকে আঠারো বছর বয়সী এক যুবককে উদ্ধার",
+   "url": "/reel/1037970789119076/"
   },
   {
    "id": "1046478094854535",
@@ -247,6 +263,14 @@
    "len": 43,
    "d": "বিদ্যুৎ বিল হাতে প্রধানমন্ত্রীর গাড়ি থামালেন এক নারী",
    "url": "/reel/2476237742881079/"
+  },
+  {
+   "id": "3947700138705511",
+   "at": "2026-08-14T13:08:03+0000",
+   "views": 880,
+   "len": 23,
+   "d": "বিশ্বকে চমক দিলো চিন,",
+   "url": "/reel/3947700138705511/"
   },
   {
    "id": "2111154593091942",
@@ -327,6 +351,14 @@
    "len": 52,
    "d": "টঙ্গীতে মা'দ'ক'কে কেন্দ্র করে কু'পি'য়ে হ'ত্যা; ৩ মেয়ের আহাজারি",
    "url": "/reel/28662964879975136/"
+  },
+  {
+   "id": "1047134254564458",
+   "at": "2026-08-15T15:30:07+0000",
+   "views": 709,
+   "len": 52,
+   "d": "শেখ হাসিনা আওয়ামী লীগ যে দেশের শত্রু ভারত ",
+   "url": "/reel/1047134254564458/"
   },
   {
    "id": "1433101785436620",
@@ -441,6 +473,14 @@
    "url": "/reel/1640284790967811/"
   },
   {
+   "id": "1765830597878408",
+   "at": "2026-08-15T08:12:03+0000",
+   "views": 563,
+   "len": 40,
+   "d": "আইন নিজের হাতে নেওয়া নিয়ে প্রশ্ন করতেই চড়াও হয়ে গেলেন আয়াস",
+   "url": "/reel/1765830597878408/"
+  },
+  {
    "id": "1870000161033051",
    "at": "2026-10-23T07:22:39+0000",
    "views": 562,
@@ -495,46 +535,6 @@
    "len": 88,
    "d": "এক আসামিকে ধরে নিয়ে যাওয়ার সময় ",
    "url": "/reel/1685891400208616/"
-  },
-  {
-   "id": "1624535112427026",
-   "at": "2026-08-21T06:57:21+0000",
-   "views": 525,
-   "len": 28,
-   "d": "দিনে দুপুরে হাসপাতালের মধ্যে ",
-   "url": "/reel/1624535112427026/"
-  },
-  {
-   "id": "1529090505853855",
-   "at": "2026-11-11T12:02:16+0000",
-   "views": 522,
-   "len": 35,
-   "d": "প্রাথমিক শিক্ষকদের বদলির নীতিমালা উপজেলা-জেলা-বিভাগীয় পর্যায়ে ডিসেন্ট্রালাইজ ক",
-   "url": "/reel/1529090505853855/"
-  },
-  {
-   "id": "1008607768921653",
-   "at": "2026-10-14T08:04:44+0000",
-   "views": 520,
-   "len": 13,
-   "d": "হাদির ক'ব'র নজরুলের পাশে থাকবে না থাকবে বুড়িগঙ্গায় : বীর মুক্তিযোদ্ধা ",
-   "url": "/reel/1008607768921653/"
-  },
-  {
-   "id": "1602676274600267",
-   "at": "2026-09-05T13:28:50+0000",
-   "views": 520,
-   "len": 19,
-   "d": "কালো হেলমেট পরে প্রধানমন্ত্রীর নিরাপত্তা প্রটোকলে ডুকে পড়ল যুবক, অতঃপর..",
-   "url": "/reel/1602676274600267/"
-  },
-  {
-   "id": "1074633125428210",
-   "at": "2026-08-25T07:11:25+0000",
-   "views": 516,
-   "len": 86,
-   "d": "সবাই মনে করে রাত ১০ টার পরে যে মেয়ে বাইরে",
-   "url": "/reel/1074633125428210/"
   }
  ],
  "err": "Please reduce the amount of data you're asking for, then retry your request",
@@ -600,7 +600,7 @@
    "views": 6
   }
  ],
- "total": 2000,
- "withViews": 2000,
- "oldest": "2026-08-16T08:48:15+0000"
+ "total": 2050,
+ "withViews": 2050,
+ "oldest": "2026-08-13T11:38:19+0000"
 }
