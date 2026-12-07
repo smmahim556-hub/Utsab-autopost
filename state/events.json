@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:48:55.917Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:48:56.157Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T11:50:00.711Z",
     "text": "album FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-07T13:54:28.710Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4216915315271401\"}"
+  },
+  {
+    "at": "2026-12-07T14:01:36.917Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152700289140193 https://utsabtv.com/eisenkot-rushed-government-formation-block-iran-strike-katz-claim"
+  },
+  {
+    "at": "2026-12-07T14:01:49.299Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122132761623459930 https://utsabtv.com/eisenkot-rushed-government-formation-block-iran-strike-katz-claim"
   }
 ]
