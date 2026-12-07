@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-07T10:42:06.027Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:42:06.270Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T10:43:26.404Z",
     "text": "album FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-07T11:20:25.010Z",
     "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AIriVhxbrIlRxFpD-b44pLp\"}"
+  },
+  {
+    "at": "2026-12-07T11:21:21.567Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:21:21.841Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
