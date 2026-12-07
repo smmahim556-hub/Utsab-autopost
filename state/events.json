@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T10:41:12.197Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:41:12.435Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:42:02.457Z",
-    "text": "prayer rem-maghrib FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:42:05.742Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T10:42:06.027Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T11:16:40.656Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1180538004709083\"}"
+  },
+  {
+    "at": "2026-12-07T11:20:10.253Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152686999140193 (https://utsabtv.com/eisenkot-rushed-government-formation-block-iran-strike-katz-claim)"
+  },
+  {
+    "at": "2026-12-07T11:20:15.915Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1702564561611628\"}"
+  },
+  {
+    "at": "2026-12-07T11:20:22.602Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132739603459930 (https://utsabtv.com/eisenkot-rushed-government-formation-block-iran-strike-katz-claim)"
+  },
+  {
+    "at": "2026-12-07T11:20:25.010Z",
+    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AIriVhxbrIlRxFpD-b44pLp\"}"
   }
 ]
