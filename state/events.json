@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:41:07.926Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:42:03.873Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:42:04.190Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T11:42:04.463Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T11:44:01.212Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T12:32:52.133Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T13:00:42.361Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152693935140193 ()"
+  },
+  {
+    "at": "2026-12-07T13:00:49.143Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1830571711557186\"}"
+  },
+  {
+    "at": "2026-12-07T13:00:53.349Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132752575459930 ()"
+  },
+  {
+    "at": "2026-12-07T13:00:59.989Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1490443386360377\"}"
   }
 ]
