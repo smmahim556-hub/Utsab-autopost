@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-07T10:37:04.263Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:37:04.485Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:38:55.931Z",
-    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:38:56.139Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-07T10:38:56.335Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T10:40:20.913Z",
     "text": "album FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-07T11:10:11.316Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"979332788333450\"}"
+  },
+  {
+    "at": "2026-12-07T11:12:02.979Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-07T11:12:36.901Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152685949140193 (https://utsabtv.com/no-one-allowed-destroy-countrys-peace-prime-minister)"
+  },
+  {
+    "at": "2026-12-07T11:12:42.822Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1842915637018935\"}"
+  },
+  {
+    "at": "2026-12-07T11:12:48.155Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132737743459930 (https://utsabtv.com/no-one-allowed-destroy-countrys-peace-prime-minister)"
+  },
+  {
+    "at": "2026-12-07T11:12:54.070Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1521894186812238\"}"
   }
 ]
