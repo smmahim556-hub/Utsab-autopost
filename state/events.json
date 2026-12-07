@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-07T15:57:07.725Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2355880195189369\"}"
-  },
-  {
-    "at": "2026-12-07T16:01:06.719Z",
-    "text": "album FAILED: Gemini: gemini-3.5-flash: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, hea | gemini-3.1-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3-flash-preview: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-3.8-flash: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. | gemini-flash"
-  },
-  {
-    "at": "2026-12-07T16:05:05.073Z",
-    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152709577140193\"}"
-  },
-  {
-    "at": "2026-12-07T16:05:12.696Z",
-    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132779611459930\"}"
-  },
-  {
     "at": "2026-12-07T16:07:50.869Z",
     "text": "mirror: 872606492607357_122152709355140193 (video) -> Digital 29681039751507903"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-07T17:19:47.923Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1426068815980357\"}"
+  },
+  {
+    "at": "2026-12-07T17:30:24.458Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152717401140193 ()"
+  },
+  {
+    "at": "2026-12-07T17:30:31.431Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1622670336555870\"}"
+  },
+  {
+    "at": "2026-12-07T17:30:35.581Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132795997459930 ()"
+  },
+  {
+    "at": "2026-12-07T17:30:42.527Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2064593087589152\"}"
   }
 ]
