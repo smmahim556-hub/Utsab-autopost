@@ -6,7 +6,7 @@ const fs = require('fs'), G = 'https://graph.facebook.com/v26.0', MAIN = '872606
   const tok = (acc.data || []).find(a => a.id === MAIN)?.access_token;
   const out = { tests: {}, videos: [] };
   let url = `${G}/${MAIN}/videos?fields=id,created_time,description,length,permalink_url,views&limit=100&access_token=${tok}`, pages = 0;
-  while (url && pages < 15) {
+  while (url && pages < 200) {
     const r = await (await fetch(url)).json();
     if (r.error) { out.err = r.error.message; break; }
     for (const v of r.data || []) out.videos.push({ id: v.id, at: v.created_time, views: v.views, len: Math.round(v.length || 0), d: (v.description || '').split('\n')[0].slice(0, 80), url: v.permalink_url });
@@ -23,7 +23,7 @@ const fs = require('fs'), G = 'https://graph.facebook.com/v26.0', MAIN = '872606
   out.reels = rr.error ? rr.error.message : (rr.data || []).slice(0, 10);
   out.total = out.videos.length; out.withViews = out.videos.filter(v => v.views != null).length;
   out.videos.sort((a, b) => (b.views || 0) - (a.views || 0));
-  out.videos = out.videos.slice(0, 80);
+  out.oldest = out.videos.reduce((m, v) => v.at < m ? v.at : m, "9"); out.videos = out.videos.slice(0, 60);
   fs.writeFileSync('state/views-probe.json', JSON.stringify(out, null, 1));
   console.log(out.total, out.withViews, out.err || '');
 })();
