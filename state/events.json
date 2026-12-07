@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:41:07.748Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-07T11:41:07.926Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-07T12:05:27.312Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1892136185369054\"}"
+  },
+  {
+    "at": "2026-12-07T12:32:52.133Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
