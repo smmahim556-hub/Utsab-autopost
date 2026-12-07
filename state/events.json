@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T05:32:51.779Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152659159140193 (https://utsabtv.com/khulna-jubo-dal-leader-tuhin-shot-dead-no-case-filed)"
-  },
-  {
     "at": "2026-12-07T05:32:57.423Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2215054209080332\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-07T07:25:16.340Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1717281079741359\"}"
+  },
+  {
+    "at": "2026-12-07T07:33:09.365Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
