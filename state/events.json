@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-07T11:12:54.070Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1521894186812238\"}"
-  },
-  {
-    "at": "2026-12-07T11:16:20.872Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152686423140193 (https://utsabtv.com/tejgaon-banned-awami-league-ward-leader-arrested)"
-  },
-  {
-    "at": "2026-12-07T11:16:27.502Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1733413085079881\"}"
-  },
-  {
     "at": "2026-12-07T11:16:34.164Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132738487459930 (https://utsabtv.com/tejgaon-banned-awami-league-ward-leader-arrested)"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-12-07T11:38:58.988Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:40:06.064Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:40:06.260Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-07T11:40:06.479Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
