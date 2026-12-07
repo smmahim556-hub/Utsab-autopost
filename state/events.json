@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-07T05:21:25.866Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152657713140193 (https://utsabtv.com/bus-fire-gabtoli-bus-terminal-dhaka-basumati)"
-  },
-  {
     "at": "2026-12-07T05:21:28.966Z",
     "text": "story on Page 872606492607357 FAILED: Graph 872606492607357/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AIZbd08KyE1vdU4KW3nG3fb\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-07T06:54:56.159Z",
     "text": "mirror: 872606492607357_122152665315140193 (video) -> Digital 2386031942214305"
+  },
+  {
+    "at": "2026-12-07T06:58:56.863Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
