@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-08T10:29:36.939Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152788417140193 (https://utsabtv.com/fake-police-officer-arrested-passport-office-dhaka)"
-  },
-  {
     "at": "2026-12-08T10:29:42.715Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1545956825257834\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-08T11:33:09.222Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132957781459930\"}"
+  },
+  {
+    "at": "2026-12-08T11:45:40.088Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
