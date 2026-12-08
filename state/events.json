@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-08T06:28:01.522Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2041248189873101\"}"
-  },
-  {
     "at": "2026-12-08T06:33:46.769Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152770411140193 (https://utsabtv.com/south-africa-record-run-chase-whitewash-bangladesh-cape-town-odi)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-08T08:14:40.619Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1196429306379307\"}"
+  },
+  {
+    "at": "2026-12-08T08:20:43.736Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
