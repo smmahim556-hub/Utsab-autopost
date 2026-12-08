@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-08T10:34:37.722Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152789263140193 (https://utsabtv.com/ugandan-national-cocaine-recovered-shahjalal-airport-21-crore)"
-  },
-  {
-    "at": "2026-12-08T10:34:44.535Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1224119483454366\"}"
-  },
-  {
     "at": "2026-12-08T10:34:51.167Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132947581459930 (https://utsabtv.com/ugandan-national-cocaine-recovered-shahjalal-airport-21-crore)"
   },
@@ -152,11 +144,19 @@
     "text": "mirror: 872606492607357_122152795437140193 (video) -> Digital 1173363528566999"
   },
   {
-    "at": "2026-12-08T12:01:57.731Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152796295140193\"}"
+    "at": "2026-12-08T12:02:35.728Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152796463140193 ()"
   },
   {
-    "at": "2026-12-08T12:02:08.971Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132964417459930\"}"
+    "at": "2026-12-08T12:02:42.216Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1702434501553763\"}"
+  },
+  {
+    "at": "2026-12-08T12:02:45.815Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132964615459930 ()"
+  },
+  {
+    "at": "2026-12-08T12:02:51.664Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30512683701653069\"}"
   }
 ]
