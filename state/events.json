@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-08T01:42:44.874Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1807266417166043\"}"
-  },
-  {
-    "at": "2026-12-08T01:56:33.313Z",
-    "text": "weather reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152747983140193\"}"
-  },
-  {
-    "at": "2026-12-08T01:56:40.067Z",
-    "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132860059459930\"}"
-  },
-  {
-    "at": "2026-12-08T02:02:20.552Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152748577140193 ()"
-  },
-  {
     "at": "2026-12-08T02:02:26.743Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1649093170595232\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-08T04:05:26.999Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1899041264844379\"}"
+  },
+  {
+    "at": "2026-12-08T04:06:37.480Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152758261140193 ()"
+  },
+  {
+    "at": "2026-12-08T04:06:44.096Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1652984479128157\"}"
+  },
+  {
+    "at": "2026-12-08T04:06:47.300Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132884857459930 ()"
+  },
+  {
+    "at": "2026-12-08T04:06:53.430Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4760141267599864\"}"
   }
 ]
