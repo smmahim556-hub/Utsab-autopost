@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-08T09:00:45.756Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2313092666284818\"}"
-  },
-  {
-    "at": "2026-12-08T09:06:56.029Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1625488582141491\"}"
-  },
-  {
-    "at": "2026-12-08T09:07:01.151Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1209945168137262\"}"
-  },
-  {
-    "at": "2026-12-08T09:08:08.915Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T09:16:23.651Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152781697140193 ()"
-  },
-  {
     "at": "2026-12-08T09:16:29.154Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1143467345396898\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-08T10:34:58.899Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1875436127073197\"}"
+  },
+  {
+    "at": "2026-12-08T10:42:04.805Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152789803140193 ()"
+  },
+  {
+    "at": "2026-12-08T10:42:11.353Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1146301728288983\"}"
+  },
+  {
+    "at": "2026-12-08T10:42:15.120Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132948955459930 ()"
+  },
+  {
+    "at": "2026-12-08T10:42:21.561Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1685605429951803\"}"
+  },
+  {
+    "at": "2026-12-08T10:43:29.313Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
