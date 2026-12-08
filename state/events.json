@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-08T10:04:04.164Z",
-    "text": "album on Page 872606492607357: 872606492607357_122152785855140193 https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
-  },
-  {
     "at": "2026-12-08T10:04:17.026Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122132941773459930 https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-08T11:07:26.571Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4677068215901388\"}"
+  },
+  {
+    "at": "2026-12-08T11:14:39.883Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
