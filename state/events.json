@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-08T10:29:48.188Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132946699459930 (https://utsabtv.com/fake-police-officer-arrested-passport-office-dhaka)"
-  },
-  {
-    "at": "2026-12-08T10:29:54.330Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2423611995080650\"}"
-  },
-  {
     "at": "2026-12-08T10:34:37.722Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152789263140193 (https://utsabtv.com/ugandan-national-cocaine-recovered-shahjalal-airport-21-crore)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-08T11:55:50.127Z",
     "text": "mirror: 872606492607357_122152795437140193 (video) -> Digital 1173363528566999"
+  },
+  {
+    "at": "2026-12-08T12:01:57.731Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152796295140193\"}"
+  },
+  {
+    "at": "2026-12-08T12:02:08.971Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132964417459930\"}"
   }
 ]
