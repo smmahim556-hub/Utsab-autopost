@@ -203,17 +203,22 @@
     "1406430145892267": "1599142498708412"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-08-news",
+   "at": "2026-12-08T06:52:54.624Z",
+   "kind": "news",
+   "head": "জিটিএ সিক্সের অবিশ্বাস্য আয় ছাড়িয়ে গেল ৫ বিলিয়ন ডলার",
+   "ids": {
+    "872606492607357": "2172264393394277",
+    "1276101408920358": "1152426927425469",
+    "1406430145892267": "1189761296758776"
+   },
+   "sources": []
   }
  ],
- "offset": 372.8357560000004,
+ "offset": 705.8357560000004,
  "log": [
-  "2026-12-03T06:53:05.241Z reel 1528498812429434 on 1406430145892267",
-  "2026-12-03T14:53:05.800Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-03T14:53:05.877Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-03T14:53:05.942Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-03T14:53:05.993Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-03T14:53:07.613Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-03T14:53:08.213Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "2026-12-03T14:53:08.214Z error: no script",
   "2026-12-04T06:51:57.018Z news: জিটিএ সিক্সের পিসি সংস্করণ / অফিশিয়াল মুক্তির ঘোষণা দিলো টেক-টু (gemini-3.5-flash)",
   "2026-12-04T06:53:18.826Z reel 1136354082524957 on 872606492607357",
@@ -266,6 +271,13 @@
   "2026-12-07T14:51:55.405Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-07T14:52:05.507Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "2026-12-07T14:52:07.851Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-07T14:52:07.851Z error: no script"
+  "2026-12-07T14:52:07.851Z error: no script",
+  "2026-12-08T06:51:04.729Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-08T06:51:04.842Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-08T06:51:04.957Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-08T06:51:13.075Z news: জিটিএ সিক্সের অবিশ্বাস্য আয় / ছাড়িয়ে গেল ৫ বিলিয়ন ডলার (gemini-3-flash-preview)",
+  "2026-12-08T06:52:36.144Z reel 2172264393394277 on 872606492607357",
+  "2026-12-08T06:52:46.357Z reel 1152426927425469 on 1276101408920358",
+  "2026-12-08T06:52:54.624Z reel 1189761296758776 on 1406430145892267"
  ]
 }

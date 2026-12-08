@@ -1,45 +1,49 @@
 {
- "head1": "জিটিএ সিক্সের গেমপ্লে নিয়ে বিতর্ক",
- "head2": "চীনে নিষিদ্ধ গেমের পতাকায় তোলপাড়",
- "caption": "জিটিএ সিক্সের একটি অটো শপে তাইওয়ানের পতাকা দেখা যাওয়ায় ক্ষুব্ধ চীনা গেমাররা। গেমটি চীনে নিষিদ্ধ হওয়া সত্ত্বেও রাষ্ট্রীয় গণমাধ্যমে চলছে তীব্র সমালোচনা।",
+ "head1": "জিটিএ সিক্সের অবিশ্বাস্য আয়",
+ "head2": "ছাড়িয়ে গেল ৫ বিলিয়ন ডলার",
+ "caption": "জিটিএ সিক্সের আয় ও বিক্রিতে নতুন রেকর্ড। প্লে-স্টেশন ফাইভ কনসোলেই বিক্রি হয়েছে সবচেয়ে বেশি।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমের ভেতরে তাইওয়ানের পতাকা দেখা নিয়ে তৈরি হয়েছে নতুন বিতর্ক।",
-   "sub": "জিটিএ সিক্স নিয়ে নতুন বিতর্ক"
+   "say": "গেমিং দুনিয়ায় ঝড় তুলেছে রকস্টার গেমসের নতুন সৃষ্টি জিটিএ সিক্স।",
+   "sub": "গেমিং দুনিয়ায় ঝড় তুলেছে জিটিএ সিক্স"
   },
   {
-   "say": "গেমটির একটি অটো শপে এই পতাকা দেখে ক্ষুব্ধ হয়েছেন চীনের গেমাররা।",
-   "sub": "অটো শপে তাইওয়ানের পতাকা"
+   "say": "মুক্তির অল্প সময়ের মধ্যেই গেমটি এখন ষাট মিলিয়ন কপি বিক্রির দ্বারপ্রান্তে।",
+   "sub": "৬০ মিলিয়ন কপি বিক্রির দ্বারপ্রান্তে গেমটি"
   },
   {
-   "say": "যদিও চীনে এই গেমটি কেনা বা খেলা পুরোপুরি নিষিদ্ধ।",
-   "sub": "চীনে গেমটি নিষিদ্ধ"
+   "say": "শুধু তাই নয়, এই গেম থেকে আয় এখন প্রায় পাঁচ বিলিয়ন ডলার ছুঁইছুঁই।",
+   "sub": "আয় প্রায় ৫ বিলিয়ন ডলার ছুঁইছুঁই"
   },
   {
-   "say": "তবুও দেশটির রাষ্ট্রীয় গণমাধ্যমে এই বিষয়টি নিয়ে চলছে তীব্র সমালোচনা।",
-   "sub": "রাষ্ট্রীয় গণমাধ্যমে তীব্র সমালোচনা"
+   "say": "আশ্চর্যের বিষয় হলো, মোট বিক্রির সাতাত্তর শতাংশই এসেছে প্লে-স্টেশন ফাইভ থেকে।",
+   "sub": "৭৭% বিক্রি এসেছে প্লে-স্টেশন ৫ থেকে"
   },
   {
-   "say": "গেমের ভেতর এমন রাজনৈতিক প্রতীক থাকা নিয়ে আপনারা কী মনে করেন?",
-   "sub": "আপনার মতামত জানান"
+   "say": "গেমিং ইতিহাসে আয়ের দিক থেকে এটি এক অনন্য মাইলফলক তৈরি করছে।",
+   "sub": "গেমিং ইতিহাসে আয়ের অনন্য মাইলফলক"
   },
   {
-   "say": "কমেন্ট বক্সে অবশ্যই আপনাদের মূল্যবান মতামত আমাদের জানিয়ে দিন।",
-   "sub": "কমেন্টে জানান আপনার মতামত"
+   "say": "জিটিএ সিক্সের এই আকাশচুম্বী সাফল্য নিয়ে আপনার মতামত কী?",
+   "sub": "আপনার মতামত কমেন্টে জানান"
+  },
+  {
+   "say": "এখনই কমেন্ট করে আমাদের জানান।",
+   "sub": "এখনই কমেন্ট করে জানান"
   }
  ],
- "model": "gemini-3.1-flash-lite",
+ "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- Chinese gamers, state media melt down over Taiwanese flag in ‘GTA 6’ - New York Post (Sun, 06 Dec 2026)",
-  "- GTA 6 Jason Actor Issues Official Statement to Fans - IMDb (Sun, 06 Dec 2026)",
-  "- All Investigate the Photos Locations in GTA 6 – Serial Killer Quest Explained - VICE (Sun, 06 Dec 2026)",
-  "- Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city - PC Gamer (Sun, 06 Dec 2026)",
-  "- GTA 6: Should You Pay Andy's Cellerica Fee? - ScreenRant (Sun, 06 Dec 2026)",
-  "- Parents Can Say No to GTA 6 - Parents Talk Back - UExpress (Mon, 07 Dec 2026)",
-  "- GTA 6 Isn’t Even on PC Yet, But It Reportedly Already Cost Steam Millions in Revenue - LevelUp (Sun, 06 Dec 2026)",
-  "- GTA 6 vice president of animation says Rockstar decided ‘early on’ to ‘push the variation in character sizes and body types,’ which meant animators had to ‘adopt new techniques compared to a traditional approach’ - TechRadar (Sun, 06 Dec 2026)",
-  "- 10 Best Open-World Action Games to Play After GTA 6 - Polygon.com (Mon, 07 Dec 2026)",
-  "- 7 Best Unique Shotguns in GTA 6 Ranked - Mobalytics (Sun, 06 Dec 2026)"
+  "- Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost - PCMag (Tue, 08 Dec 2026)",
+  "- The 8 Steps To Make ‘GTA 6’ Bank Vault Heists Very Easy - Forbes (Mon, 07 Dec 2026)",
+  "- Seven GTA 6 Partner Commands You Should Be Using - Lifehacker (Mon, 07 Dec 2026)",
+  "- GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6' - Fox News (Mon, 07 Dec 2026)",
+  "- GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades - IGN (Mon, 07 Dec 2026)",
+  "- Clothing store locations and options in GTA 6 - Polygon.com (Mon, 07 Dec 2026)",
+  "- GTA 6 Online Rumor Points To 100-Player Chaos And $40 Standalone Play - HotHardware (Mon, 07 Dec 2026)",
+  "- GTA 6 Glitch Maxes Out Jason and Lucia’s Relationship in Seconds - VICE (Mon, 07 Dec 2026)",
+  "- You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs - Kotaku (Tue, 08 Dec 2026)",
+  "- GTA 6’s Bulletproof Car Hype Is A Little Overblown - GameSpot (Mon, 07 Dec 2026)"
  ]
 }
