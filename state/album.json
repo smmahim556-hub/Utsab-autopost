@@ -98,17 +98,23 @@
     "https://utsabtv.com/khulna-jubo-dal-leader-tuhin-shot-dead-no-case-filed",
     "https://utsabtv.com/eisenkot-rushed-government-formation-block-iran-strike-katz-claim",
     "https://utsabtv.com/no-one-allowed-destroy-countrys-peace-prime-minister",
-    "https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
+    "https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment",
+    "https://utsabtv.com/china-largest-airshow-zhuhai-us-officials-space-weapon-test"
   ],
   "date": "2026-12-08",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
+    "960": "https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment",
+    "1200": "https://utsabtv.com/china-largest-airshow-zhuhai-us-officials-space-weapon-test"
   },
   "failedAt": 1796659266719
 }
