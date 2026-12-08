@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-08T07:34:01.404Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T07:49:53.243Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-08T08:01:04.107Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152775895140193 ()"
-  },
-  {
-    "at": "2026-12-08T08:01:10.531Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1490416459878191\"}"
-  },
-  {
-    "at": "2026-12-08T08:01:14.378Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132923275459930 ()"
-  },
-  {
-    "at": "2026-12-08T08:01:20.951Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1870818450627991\"}"
-  },
-  {
     "at": "2026-12-08T08:04:49.801Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-08T09:55:56.018Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-08T10:02:35.080Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152785375140193 ()"
+  },
+  {
+    "at": "2026-12-08T10:02:40.388Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1934830001021088\"}"
+  },
+  {
+    "at": "2026-12-08T10:02:43.399Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132941179459930 ()"
+  },
+  {
+    "at": "2026-12-08T10:02:49.463Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"977699691873897\"}"
+  },
+  {
+    "at": "2026-12-08T10:04:04.164Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152785855140193 https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
+  },
+  {
+    "at": "2026-12-08T10:04:17.026Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122132941773459930 https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
   }
 ]
