@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সে বিশেষ মোড",
- "head2": "বাচ্চাদের জন্য 'ড্যাড মোড'",
- "caption": "জিটিএ সিক্স গেমে যুক্ত হয়েছে দারুণ এক ফিচার। এখন বাচ্চাদের সামনেও নিশ্চিন্তে খেলা যাবে এই গেম।",
+ "head1": "জিটিএ সিক্সে চরিত্ররা এত রাগী কেন?",
+ "head2": "রহস্য উন্মোচন করলেন রকস্টার প্রধান",
+ "caption": "জিটিএ সিক্সের সাধারণ চরিত্রগুলো কেন এত বেশি রাগী, তার পেছনের মজার কারণ জানালেন রকস্টার প্রধান। গেমটির নির্মাতাদের এই ব্যঙ্গাত্মক ভাবনা নিয়ে আপনার মতামত কমেন্টে জানান।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেম নিয়ে এলো এক অদ্ভুত কিন্তু কাজের ফিচার।",
-   "sub": "জিটিএ সিক্সের অদ্ভুত এক ফিচার"
+   "say": "জিটিএ সিক্স গেমের পথচারীরা কেন এত রাগী, কখনও কি ভেবেছেন?",
+   "sub": "জিটিএ সিক্সে পথচারীরা এত রাগী কেন?"
   },
   {
-   "say": "গেমটিতে যুক্ত করা হয়েছে বিশেষ ড্যাড মোড বা বাবাদের জন্য বিশেষ সেটিংস।",
-   "sub": "গেমে যুক্ত হলো 'ড্যাড মোড'"
+   "say": "সম্প্রতি এই রহস্যের পেছনের আসল কারণ প্রকাশ করেছেন রকস্টার প্রধান।",
+   "sub": "রহস্য উন্মোচন করলেন রকস্টার প্রধান"
   },
   {
-   "say": "এই মোড চালু করলে গেমের সব আপত্তিকর দৃশ্য স্বয়ংক্রিয়ভাবে লুকিয়ে ফেলা যাবে।",
-   "sub": "আপত্তিকর দৃশ্য অটোমেটিক লুকিয়ে যাবে"
+   "say": "তিনি জানান, গেমটির সাধারণ চরিত্রগুলোকে ইচ্ছে করেই অতিরিক্ত রাগী বানানো হয়েছে।",
+   "sub": "চরিত্রগুলো অহেতুক রাগী বানিয়ে উপস্থাপন"
   },
   {
-   "say": "ফলে এখন পরিবারের ছোট সদস্যদের সামনেও গেমটি খেলা সম্ভব হবে।",
-   "sub": "ছোটদের সামনেও খেলা যাবে গেম"
+   "say": "কারণ এরা আসলে আমাদের আজকের বাস্তব পৃথিবীর মানুষেরই এক মজার রূপ।",
+   "sub": "আজকের বাস্তব পৃথিবীর এক মজার রূপ"
   },
   {
-   "say": "রকস্টার গেমসের এমন সৃজনশীল আইডিয়া গেমারদের বেশ অবাক করেছে।",
-   "sub": "রকস্টারের সৃজনশীল আইডিয়ায় সবাই অবাক"
+   "say": "বাস্তব জীবনের রাগ ও ক্ষোভকে কেবল রসিকতার ছলে গেমে তুলে ধরা হয়েছে।",
+   "sub": "বাস্তবের রাগকেই হাস্যরসে রূপ দেওয়া হয়েছে"
   },
   {
-   "say": "এমন ফিচার কি অন্য সব গেমসেও থাকা উচিত বলে আপনি মনে করেন?",
-   "sub": "আপনার মতামত কমেন্টে জানান"
+   "say": "রকস্টারের এই মজার উদ্যোগ আপনার কেমন লাগলো, তা কমেন্টে জানান।",
+   "sub": "আপনার মতামত কমেন্টে লিখে জানান"
   }
  ],
- "model": "gemini-3-flash-preview",
+ "model": "gemini-3.5-flash",
  "sources": [],
  "context": [
-  "- How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes (Sat, 05 Dec 2026)",
-  "- GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports - PCMag (Fri, 04 Dec 2026)",
-  "- One Of GTA 6's Radio Hosts Is Voiced By A Fan-Favorite Star Of Netflix's Series - IMDb (Sun, 06 Dec 2026)",
-  "- Gaming in 2026: GTA 6, Pokémon Pokopia and the biggest games of the year - BBC (Sun, 06 Dec 2026)",
-  "- Meet the real-life Miami artists whose work was featured in GTA 6 - USA Today (Sun, 06 Dec 2026)",
-  "- ‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point - Yahoo Tech (Sun, 06 Dec 2026)",
-  "- GTA 6 at 60fps or Even 120fps: Veyra PC Frame Generation Tested - Digital Foundry (Fri, 04 Dec 2026)",
-  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sun, 06 Dec 2026)",
-  "- GTA 6 came out. Then police noticed something unusual happening in their city - Cleveland.com (Fri, 04 Dec 2026)",
-  "- Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China - Tom's Hardware (Sun, 06 Dec 2026)"
+  "- New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed - RockstarINTEL (Tue, 08 Dec 2026)",
+  "- Tsunami Zorrusso GTA 6 Location – How to Get the Bullet Proof Supercar - VICE (Tue, 08 Dec 2026)",
+  "- 'GTA 6' illegal PC port now reportedly runs on handheld systems - Mashable (Tue, 08 Dec 2026)",
+  "- \"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design - GamesIndustry.biz (Mon, 07 Dec 2026)",
+  "- What's Next for GTA 6? My Dream DLC Wishlist - PCMag (Tue, 08 Dec 2026)",
+  "- Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\" - Yahoo Tech (Mon, 07 Dec 2026)",
+  "- GTA 6 Appears to Be Hiding a Giant Mystery Inside of One of Its Songs - IGN (Mon, 07 Dec 2026)",
+  "- GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6' - Fox News (Mon, 07 Dec 2026)",
+  "- You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs - Kotaku (Tue, 08 Dec 2026)",
+  "- GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves - Polygon.com (Tue, 08 Dec 2026)"
  ]
 }
