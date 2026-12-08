@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-08T08:04:49.801Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-08T08:12:30.121Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152776675140193 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-08T10:04:17.026Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122132941773459930 https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment"
+  },
+  {
+    "at": "2026-12-08T10:11:37.113Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
