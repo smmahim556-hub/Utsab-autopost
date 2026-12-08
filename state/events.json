@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-08T06:18:22.141Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1509355144415170\"}"
-  },
-  {
-    "at": "2026-12-08T06:18:28.795Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132909895459930 (https://utsabtv.com/illegal-arms-drugs-big-challenge-hills-army-seeks-cooperation-rangamati)"
-  },
-  {
-    "at": "2026-12-08T06:18:35.487Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1068020799662458\"}"
-  },
-  {
-    "at": "2026-12-08T06:23:05.225Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152769139140193 (https://utsabtv.com/vincent-bollore-slapped-paris-court-corruption-trial)"
-  },
-  {
-    "at": "2026-12-08T06:23:12.457Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1478599551043406\"}"
-  },
-  {
-    "at": "2026-12-08T06:23:20.557Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132910633459930 (https://utsabtv.com/vincent-bollore-slapped-paris-court-corruption-trial)"
-  },
-  {
     "at": "2026-12-08T06:23:27.899Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4652368258375761\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-08T08:04:49.801Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-08T08:12:30.121Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152776675140193 ()"
+  },
+  {
+    "at": "2026-12-08T08:12:36.671Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1546111227573774\"}"
+  },
+  {
+    "at": "2026-12-08T08:12:40.920Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132925297459930 ()"
+  },
+  {
+    "at": "2026-12-08T08:12:48.765Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1131943679609488\"}"
+  },
+  {
+    "at": "2026-12-08T08:12:53.036Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122120743281533116 ()"
+  },
+  {
+    "at": "2026-12-08T08:12:58.676Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"3825787280931486\"}"
   }
 ]
