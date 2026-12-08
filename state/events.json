@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-08T10:44:33.241Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1807425303704289\"}"
-  },
-  {
-    "at": "2026-12-08T10:49:32.348Z",
-    "text": "missing FAILED: terminated"
-  },
-  {
-    "at": "2026-12-08T10:51:03.367Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-08T10:58:41.709Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T11:02:32.220Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152791477140193 (https://utsabtv.com/anthropic-ceo-us-should-not-pause-ai-unilaterally-unless-china-joins)"
-  },
-  {
-    "at": "2026-12-08T11:02:37.889Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1503839211672934\"}"
-  },
-  {
     "at": "2026-12-08T11:02:43.938Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132951679459930 (https://utsabtv.com/anthropic-ceo-us-should-not-pause-ai-unilaterally-unless-china-joins)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-08T12:20:34.083Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1762477271517050\"}"
+  },
+  {
+    "at": "2026-12-08T12:22:53.165Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152798431140193 ()"
+  },
+  {
+    "at": "2026-12-08T12:22:59.445Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1103904339275472\"}"
+  },
+  {
+    "at": "2026-12-08T12:23:02.384Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132967987459930 ()"
+  },
+  {
+    "at": "2026-12-08T12:23:07.853Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2473181336550802\"}"
+  },
+  {
+    "at": "2026-12-08T12:23:11.663Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122120792097533116 ()"
+  },
+  {
+    "at": "2026-12-08T12:23:16.990Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"3023977877959830\"}"
   }
 ]
