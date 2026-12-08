@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-08T06:12:50.026Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152767867140193 (https://utsabtv.com/ec-seeks-ruling-party-cooperation-up-elections-cec)"
-  },
-  {
-    "at": "2026-12-08T06:12:56.601Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1161299229930373\"}"
-  },
-  {
-    "at": "2026-12-08T06:13:03.501Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132908803459930 (https://utsabtv.com/ec-seeks-ruling-party-cooperation-up-elections-cec)"
-  },
-  {
-    "at": "2026-12-08T06:13:09.457Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1473356774252845\"}"
-  },
-  {
     "at": "2026-12-08T06:18:15.667Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152768569140193 (https://utsabtv.com/illegal-arms-drugs-big-challenge-hills-army-seeks-cooperation-rangamati)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-08T07:49:53.243Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-08T08:01:04.107Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152775895140193 ()"
+  },
+  {
+    "at": "2026-12-08T08:01:10.531Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1490416459878191\"}"
+  },
+  {
+    "at": "2026-12-08T08:01:14.378Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132923275459930 ()"
+  },
+  {
+    "at": "2026-12-08T08:01:20.951Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1870818450627991\"}"
   }
 ]
