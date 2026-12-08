@@ -41,7 +41,8 @@
     "ep39-hill-fear",
     "ep40-ford-friends",
     "ep41-carnegie-mastermind",
-    "ep42-invisible-council"
+    "ep42-invisible-council",
+    "ep43-lincoln-bedside"
   ],
   "slots": [
     "2026-11-07-eve",
@@ -85,16 +86,10 @@
     "2026-12-06-eve",
     "2026-12-07-noon",
     "2026-12-07-eve",
-    "2026-12-08-noon"
+    "2026-12-08-noon",
+    "2026-12-08-eve"
   ],
   "log": [
-    "2026-12-01T13:26:45.655Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-12-02T08:56:47.727Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-12-02T13:38:25.860Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to cont",
-    "2026-12-02T15:58:52.693Z rendered ep31-blair-3 55.5s",
-    "2026-12-02T15:59:02.678Z golpo reel 4652605048352706 ep31-blair-3",
-    "2026-12-02T15:59:15.271Z reel 1165208323103338 on 872606492607357",
-    "2026-12-02T15:59:26.546Z reel 1681807567065447 on 1276101408920358",
     "2026-12-03T09:00:16.883Z rendered ep32-ford-court 61.3s",
     "2026-12-03T09:00:23.677Z golpo reel 2660639824398174 ep32-ford-court",
     "2026-12-03T09:00:33.082Z reel 2337664307023244 on 872606492607357",
@@ -147,7 +142,14 @@
     "2026-12-08T09:00:59.433Z reel 1035451639606485 on 1276101408920358",
     "2026-12-08T09:01:46.337Z thumb set 1909745873515036",
     "2026-12-08T09:01:48.498Z thumb set 1148813951267951",
-    "2026-12-08T09:01:50.465Z thumb set 1035451639606485"
+    "2026-12-08T09:01:50.465Z thumb set 1035451639606485",
+    "2026-12-08T13:30:54.838Z rendered ep43-lincoln-bedside 50.4s",
+    "2026-12-08T13:31:03.614Z golpo reel 2239614303605322 ep43-lincoln-bedside",
+    "2026-12-08T13:31:15.361Z reel 1430204062292653 on 872606492607357",
+    "2026-12-08T13:31:26.481Z reel 1702868688291831 on 1276101408920358",
+    "2026-12-08T13:32:13.534Z thumb set 2239614303605322",
+    "2026-12-08T13:32:15.422Z thumb set 1430204062292653",
+    "2026-12-08T13:32:17.272Z thumb set 1702868688291831"
   ],
   "reels": {
     "ep01-archimedes": {
@@ -359,6 +361,11 @@
       "1417588244778601": "1909745873515036",
       "872606492607357": "1148813951267951",
       "1276101408920358": "1035451639606485"
+    },
+    "ep43-lincoln-bedside": {
+      "1417588244778601": "2239614303605322",
+      "872606492607357": "1430204062292653",
+      "1276101408920358": "1702868688291831"
     }
   },
   "lastDate": "2026-12-08"
