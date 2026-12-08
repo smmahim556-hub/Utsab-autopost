@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-08T11:33:09.222Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132957781459930\"}"
-  },
-  {
-    "at": "2026-12-08T11:45:40.088Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T11:55:50.127Z",
-    "text": "mirror: 872606492607357_122152795437140193 (video) -> Digital 1173363528566999"
-  },
-  {
-    "at": "2026-12-08T12:02:35.728Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152796463140193 ()"
-  },
-  {
     "at": "2026-12-08T12:02:42.216Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1702434501553763\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-08T14:02:13.233Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122132982597459930 https://utsabtv.com/china-largest-airshow-zhuhai-us-officials-space-weapon-test"
+  },
+  {
+    "at": "2026-12-08T14:23:47.857Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152807923140193 ()"
+  },
+  {
+    "at": "2026-12-08T14:23:54.541Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1973594750944763\"}"
+  },
+  {
+    "at": "2026-12-08T14:23:58.201Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132987049459930 ()"
+  },
+  {
+    "at": "2026-12-08T14:24:04.528Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2670007620138907\"}"
   }
 ]
