@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-08T06:18:15.667Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152768569140193 (https://utsabtv.com/illegal-arms-drugs-big-challenge-hills-army-seeks-cooperation-rangamati)"
-  },
-  {
-    "at": "2026-12-08T06:18:22.141Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1509355144415170\"}"
-  },
-  {
     "at": "2026-12-08T06:18:28.795Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132909895459930 (https://utsabtv.com/illegal-arms-drugs-big-challenge-hills-army-seeks-cooperation-rangamati)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-08T08:01:20.951Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1870818450627991\"}"
+  },
+  {
+    "at": "2026-12-08T08:04:13.808Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152776225140193\"}"
+  },
+  {
+    "at": "2026-12-08T08:04:20.342Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122132923785459930\"}"
   }
 ]
