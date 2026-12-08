@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-08T11:07:26.571Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4677068215901388\"}"
-  },
-  {
-    "at": "2026-12-08T11:14:39.883Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T11:17:24.310Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152792593140193 (https://utsabtv.com/us-measles-outbreak-6943-cases-35-year-high-death-definition-dispute)"
-  },
-  {
-    "at": "2026-12-08T11:17:30.762Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3111271469215478\"}"
-  },
-  {
     "at": "2026-12-08T11:17:36.502Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122132954049459930 (https://utsabtv.com/us-measles-outbreak-6943-cases-35-year-high-death-definition-dispute)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-08T12:55:16.552Z",
     "text": "missing FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-08T13:00:54.625Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152801659140193 ()"
+  },
+  {
+    "at": "2026-12-08T13:01:01.303Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2171933963695025\"}"
+  },
+  {
+    "at": "2026-12-08T13:01:05.059Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132973795459930 ()"
+  },
+  {
+    "at": "2026-12-08T13:01:11.341Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1034055535684023\"}"
   }
 ]
