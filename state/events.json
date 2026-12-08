@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-08T07:10:44.778Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122120733459533116 ()"
-  },
-  {
-    "at": "2026-12-08T07:10:50.771Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1441808294396074\"}"
-  },
-  {
     "at": "2026-12-08T07:17:41.002Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-08T09:24:06.945Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-08T09:40:07.649Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-08T09:40:12.864Z",
+    "text": "mirror: 872606492607357_122152783425140193 (video) -> Digital 1670198711505444"
   }
 ]
