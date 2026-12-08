@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-08T06:43:49.497Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1199089289313931\"}"
-  },
-  {
-    "at": "2026-12-08T06:43:56.132Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122132914479459930 (https://utsabtv.com/faridpur-three-way-collision-two-buses-covered-van-five-killed-20-injured)"
-  },
-  {
-    "at": "2026-12-08T06:44:04.740Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2320966031969552\"}"
-  },
-  {
     "at": "2026-12-08T07:02:06.030Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-08T09:00:45.756Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2313092666284818\"}"
+  },
+  {
+    "at": "2026-12-08T09:06:56.029Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1625488582141491\"}"
+  },
+  {
+    "at": "2026-12-08T09:07:01.151Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1209945168137262\"}"
+  },
+  {
+    "at": "2026-12-08T09:08:08.915Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
