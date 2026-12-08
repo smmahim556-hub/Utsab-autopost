@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-08T09:24:06.945Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T09:40:07.649Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-08T09:40:12.864Z",
-    "text": "mirror: 872606492607357_122152783425140193 (video) -> Digital 1670198711505444"
-  },
-  {
-    "at": "2026-12-08T09:55:56.018Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-08T10:02:35.080Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152785375140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-08T10:58:41.709Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-08T11:02:32.220Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152791477140193 (https://utsabtv.com/anthropic-ceo-us-should-not-pause-ai-unilaterally-unless-china-joins)"
+  },
+  {
+    "at": "2026-12-08T11:02:37.889Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1503839211672934\"}"
+  },
+  {
+    "at": "2026-12-08T11:02:43.938Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122132951679459930 (https://utsabtv.com/anthropic-ceo-us-should-not-pause-ai-unilaterally-unless-china-joins)"
+  },
+  {
+    "at": "2026-12-08T11:02:49.558Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2185866312018420\"}"
   }
 ]
