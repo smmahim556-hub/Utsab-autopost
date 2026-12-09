@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-09T05:02:13.594Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133105717459930 (https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan)"
-  },
-  {
-    "at": "2026-12-09T05:02:20.224Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1127073070089567\"}"
-  },
-  {
-    "at": "2026-12-09T05:05:20.849Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-09T05:13:38.008Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152873953140193 ()"
-  },
-  {
-    "at": "2026-12-09T05:13:44.804Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2242302719719941\"}"
-  },
-  {
-    "at": "2026-12-09T05:13:48.725Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133108729459930 ()"
-  },
-  {
-    "at": "2026-12-09T05:13:54.970Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1197106053269839\"}"
-  },
-  {
     "at": "2026-12-09T05:13:59.001Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122120986839533116 ()"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-09T07:05:09.318Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133122223459930\"}"
+  },
+  {
+    "at": "2026-12-09T07:20:07.069Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152882299140193 ()"
+  },
+  {
+    "at": "2026-12-09T07:20:13.078Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1200064202579258\"}"
+  },
+  {
+    "at": "2026-12-09T07:20:17.232Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133123225459930 ()"
+  },
+  {
+    "at": "2026-12-09T07:20:23.582Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"993744026782356\"}"
+  },
+  {
+    "at": "2026-12-09T07:20:26.955Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121000609533116 ()"
+  },
+  {
+    "at": "2026-12-09T07:20:32.414Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1172367052109982\"}"
+  },
+  {
+    "at": "2026-12-09T07:21:41.090Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
