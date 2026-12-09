@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-09T05:36:51.200Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152875567140193 (https://utsabtv.com/barcelona-beat-manchester-city-top-champions-league-bayern-lose-slavia)"
-  },
-  {
-    "at": "2026-12-09T05:36:58.235Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2125979221370524\"}"
-  },
-  {
-    "at": "2026-12-09T05:37:04.947Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133112179459930 (https://utsabtv.com/barcelona-beat-manchester-city-top-champions-league-bayern-lose-slavia)"
-  },
-  {
-    "at": "2026-12-09T05:37:11.426Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2133150778074112\"}"
-  },
-  {
-    "at": "2026-12-09T06:03:33.660Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152877373140193 ()"
-  },
-  {
     "at": "2026-12-09T06:03:41.046Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1123737993815603\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-09T08:03:00.380Z",
     "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133126879459930\"}"
+  },
+  {
+    "at": "2026-12-09T08:07:39.935Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152884891140193 ()"
+  },
+  {
+    "at": "2026-12-09T08:07:48.781Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1472350547667860\"}"
+  },
+  {
+    "at": "2026-12-09T08:07:53.502Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133127563459930 ()"
+  },
+  {
+    "at": "2026-12-09T08:08:02.612Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1125364926933320\"}"
+  },
+  {
+    "at": "2026-12-09T08:09:10.914Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
