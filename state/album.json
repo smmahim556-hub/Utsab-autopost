@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/bhutan-glacial-lake-outburst-flood-west-bengal-assam-alert-bangladesh-risk",
     "https://utsabtv.com/septic-tank-explosion-gazipur-naojor-one-killed",
     "https://utsabtv.com/israel-election-no-coalition-majority-netanyahu-ahead-final-results",
     "https://utsabtv.com/hormuz-tanker-limpet-mine-explosion-27-indian-sailors-rescued",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/china-largest-airshow-zhuhai-us-officials-space-weapon-test",
     "https://utsabtv.com/anthropic-ceo-us-should-not-pause-ai-unilaterally-unless-china-joins",
     "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit",
-    "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan"
+    "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan",
+    "https://utsabtv.com/us-flu-season-rising-cdc-18673-hospitalizations-week-nov-28"
   ],
   "date": "2026-12-09",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit",
-    "1200": "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan"
+    "1200": "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan",
+    "1320": "https://utsabtv.com/us-flu-season-rising-cdc-18673-hospitalizations-week-nov-28"
   },
   "failedAt": 1796659266719
 }
