@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-09T11:31:24.799Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-09T11:47:27.805Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-09T12:02:49.487Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152903083140193\"}"
-  },
-  {
-    "at": "2026-12-09T12:02:56.048Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133161337459930\"}"
-  },
-  {
     "at": "2026-12-09T12:03:54.256Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1143225238608577\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-09T14:13:56.147Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1148270204787639\"}"
+  },
+  {
+    "at": "2026-12-09T14:31:37.402Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152916607140193 (https://utsabtv.com/arakan-army-kyao-han-arrest-thailand-myanmar-czech-diplomatic-row)"
+  },
+  {
+    "at": "2026-12-09T14:31:43.642Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1145547751622286\"}"
+  },
+  {
+    "at": "2026-12-09T14:31:51.402Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133181683459930 (https://utsabtv.com/arakan-army-kyao-han-arrest-thailand-myanmar-czech-diplomatic-row)"
+  },
+  {
+    "at": "2026-12-09T14:31:57.482Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1863003281370983\"}"
   }
 ]
