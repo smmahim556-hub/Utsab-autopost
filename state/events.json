@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-09T14:13:39.938Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152915173140193 ()"
-  },
-  {
-    "at": "2026-12-09T14:13:46.603Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1155677213843965\"}"
-  },
-  {
     "at": "2026-12-09T14:13:50.165Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133179613459930 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-09T16:02:47.280Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122133193443459930 https://utsabtv.com/us-flu-season-rising-cdc-18673-hospitalizations-week-nov-28"
+  },
+  {
+    "at": "2026-12-09T16:10:06.772Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152925205140193\"}"
+  },
+  {
+    "at": "2026-12-09T16:10:13.006Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133194733459930\"}"
   }
 ]
