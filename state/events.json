@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-09T09:00:47.182Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2046824466733763\"}"
-  },
-  {
-    "at": "2026-12-09T09:07:00.740Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1714351230287731\"}"
-  },
-  {
-    "at": "2026-12-09T09:07:06.379Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4752121328391728\"}"
-  },
-  {
-    "at": "2026-12-09T09:07:14.015Z",
-    "text": "mirror: 872606492607357_122152890033140193 (video) -> Digital 2059563862856043"
-  },
-  {
-    "at": "2026-12-09T09:08:45.764Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-09T09:11:37.438Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-09T09:23:11.519Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152891215140193 ()"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-09T11:16:00.292Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-09T11:27:50.093Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152900431140193 ()"
+  },
+  {
+    "at": "2026-12-09T11:27:57.125Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1950976845883222\"}"
+  },
+  {
+    "at": "2026-12-09T11:28:00.961Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133156963459930 ()"
+  },
+  {
+    "at": "2026-12-09T11:28:07.425Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1546549087524923\"}"
+  },
+  {
+    "at": "2026-12-09T11:28:11.034Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121043041533116 ()"
+  },
+  {
+    "at": "2026-12-09T11:28:17.021Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2083098552378630\"}"
   }
 ]
