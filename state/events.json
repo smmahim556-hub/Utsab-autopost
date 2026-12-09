@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-09T08:08:02.612Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1125364926933320\"}"
-  },
-  {
-    "at": "2026-12-09T08:09:10.914Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-09T08:21:43.546Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152886067140193 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-09T09:58:09.393Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-09T10:05:01.571Z",
+    "text": "album on Page 872606492607357: 872606492607357_122152894161140193 https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit"
+  },
+  {
+    "at": "2026-12-09T10:05:11.591Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122133141435459930 https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit"
   }
 ]
