@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/ronaldo-beats-messi-ball-on-dor-best-of-all-time-vote",
     "https://utsabtv.com/bhutan-glacial-lake-outburst-flood-west-bengal-assam-alert-bangladesh-risk",
     "https://utsabtv.com/septic-tank-explosion-gazipur-naojor-one-killed",
     "https://utsabtv.com/israel-election-no-coalition-majority-netanyahu-ahead-final-results",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/bangladesh-china-hope-expand-defence-cooperation-dhaka-cantonment",
     "https://utsabtv.com/china-largest-airshow-zhuhai-us-officials-space-weapon-test",
     "https://utsabtv.com/anthropic-ceo-us-should-not-pause-ai-unilaterally-unless-china-joins",
-    "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit"
+    "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit",
+    "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan"
   ],
   "date": "2026-12-09",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit"
+    "960": "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit",
+    "1200": "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan"
   },
   "failedAt": 1796659266719
 }
