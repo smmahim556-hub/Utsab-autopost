@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-09T06:31:32.036Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2302424063646081\"}"
-  },
-  {
-    "at": "2026-12-09T06:31:37.300Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133119067459930 (https://utsabtv.com/arakan-army-kyao-han-arrest-thailand-myanmar-czech-diplomatic-row)"
-  },
-  {
-    "at": "2026-12-09T06:31:43.729Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3028045667529910\"}"
-  },
-  {
-    "at": "2026-12-09T07:02:16.613Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-09T07:05:03.130Z",
     "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152881507140193\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-09T08:56:17.124Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-09T09:00:28.219Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152889415140193 ()"
+  },
+  {
+    "at": "2026-12-09T09:00:34.835Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2256848725251690\"}"
+  },
+  {
+    "at": "2026-12-09T09:00:38.867Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133134739459930 ()"
+  },
+  {
+    "at": "2026-12-09T09:00:47.182Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2046824466733763\"}"
   }
 ]
