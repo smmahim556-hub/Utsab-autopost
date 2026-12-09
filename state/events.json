@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-09T06:16:03.093Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122120993793533116 ()"
-  },
-  {
-    "at": "2026-12-09T06:16:08.912Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1141034412160919\"}"
-  },
-  {
-    "at": "2026-12-09T06:16:43.173Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152878627140193 (https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit)"
-  },
-  {
-    "at": "2026-12-09T06:16:49.268Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1902869484303416\"}"
-  },
-  {
     "at": "2026-12-09T06:16:54.957Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133116985459930 (https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-09T08:24:34.765Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-09T08:29:14.788Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152886733140193 ()"
+  },
+  {
+    "at": "2026-12-09T08:29:20.276Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1817532742792819\"}"
+  },
+  {
+    "at": "2026-12-09T08:29:24.036Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133130737459930 ()"
+  },
+  {
+    "at": "2026-12-09T08:29:29.684Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1314749177511009\"}"
   }
 ]
