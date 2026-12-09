@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-09T08:49:26.910Z",
-    "text": "mirror: 872606492607357_122152888641140193 (video) -> Digital 3569830929891098"
-  },
-  {
-    "at": "2026-12-09T08:56:17.124Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-09T09:00:28.219Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152889415140193 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-09T10:32:46.612Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2063350101020038\"}"
+  },
+  {
+    "at": "2026-12-09T10:43:03.384Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1802541094382161\"}"
+  },
+  {
+    "at": "2026-12-09T10:43:09.072Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1157990537023596\"}"
   }
 ]
