@@ -1,49 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের অবিশ্বাস্য আয়",
- "head2": "ছাড়িয়ে গেল ৫ বিলিয়ন ডলার",
- "caption": "জিটিএ সিক্সের আয় ও বিক্রিতে নতুন রেকর্ড। প্লে-স্টেশন ফাইভ কনসোলেই বিক্রি হয়েছে সবচেয়ে বেশি।",
+ "head1": "কনসোল ছাড়াই খেলুন জিটিএ সিক্স",
+ "head2": "স্যামসাং স্মার্ট টিভিতে বড় চমক",
+ "caption": "এখন কনসোল ছাড়াই খেলা যাবে জিটিএ সিক্স। স্যামসাং স্মার্ট টিভি ও ক্লাউড গেমিংয়ে যুক্ত হলো এই বিশেষ সুবিধা।",
  "lines": [
   {
-   "say": "গেমিং দুনিয়ায় ঝড় তুলেছে রকস্টার গেমসের নতুন সৃষ্টি জিটিএ সিক্স।",
-   "sub": "গেমিং দুনিয়ায় ঝড় তুলেছে জিটিএ সিক্স"
+   "say": "জিটিএ সিক্স গেমারদের জন্য এলো এক বিশাল সুখবর।",
+   "sub": "জিটিএ সিক্স গেমারদের জন্য বড় খবর"
   },
   {
-   "say": "মুক্তির অল্প সময়ের মধ্যেই গেমটি এখন ষাট মিলিয়ন কপি বিক্রির দ্বারপ্রান্তে।",
-   "sub": "৬০ মিলিয়ন কপি বিক্রির দ্বারপ্রান্তে গেমটি"
+   "say": "এখন আর দামি কনসোল ছাড়াই সরাসরি খেলা যাবে জিটিএ সিক্স।",
+   "sub": "কনসোল ছাড়াই খেলুন জিটিএ সিক্স"
   },
   {
-   "say": "শুধু তাই নয়, এই গেম থেকে আয় এখন প্রায় পাঁচ বিলিয়ন ডলার ছুঁইছুঁই।",
-   "sub": "আয় প্রায় ৫ বিলিয়ন ডলার ছুঁইছুঁই"
+   "say": "স্যামসাং স্মার্ট টিভি এবং এক্সবক্স ক্লাউড গেমিংয়ে এই সুবিধা চালু হয়েছে।",
+   "sub": "স্যামসাং স্মার্ট টিভিতে মিলবে এই গেম"
   },
   {
-   "say": "আশ্চর্যের বিষয় হলো, মোট বিক্রির সাতাত্তর শতাংশই এসেছে প্লে-স্টেশন ফাইভ থেকে।",
-   "sub": "৭৭% বিক্রি এসেছে প্লে-স্টেশন ৫ থেকে"
+   "say": "এর ফলে গেমাররা সরাসরি টিভিতেই ভাইস সিটির রোমাঞ্চ নিতে পারবেন।",
+   "sub": "সরাসরি টিভিতেই চলবে ভাইস সিটি"
   },
   {
-   "say": "গেমিং ইতিহাসে আয়ের দিক থেকে এটি এক অনন্য মাইলফলক তৈরি করছে।",
-   "sub": "গেমিং ইতিহাসে আয়ের অনন্য মাইলফলক"
+   "say": "পাশাপাশি বাফটা গেম অ্যাওয়ার্ডসের মনোনয়নে বারোটি ক্যাটাগরিতে জায়গা পেয়েছে গেমটি।",
+   "sub": "বাফটা অ্যাওয়ার্ডসে ১২টি মনোনয়ন"
   },
   {
-   "say": "জিটিএ সিক্সের এই আকাশচুম্বী সাফল্য নিয়ে আপনার মতামত কী?",
+   "say": "কনসোল ছাড়া খেলার এই সুবিধা আপনার কেমন লাগলো? কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
-  },
-  {
-   "say": "এখনই কমেন্ট করে আমাদের জানান।",
-   "sub": "এখনই কমেন্ট করে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost - PCMag (Tue, 08 Dec 2026)",
-  "- The 8 Steps To Make ‘GTA 6’ Bank Vault Heists Very Easy - Forbes (Mon, 07 Dec 2026)",
-  "- Seven GTA 6 Partner Commands You Should Be Using - Lifehacker (Mon, 07 Dec 2026)",
-  "- GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6' - Fox News (Mon, 07 Dec 2026)",
-  "- GTA 6 Fans Want to See Hotels, Changes to Hair and Makeup, and Other Quality of Life Upgrades - IGN (Mon, 07 Dec 2026)",
-  "- Clothing store locations and options in GTA 6 - Polygon.com (Mon, 07 Dec 2026)",
-  "- GTA 6 Online Rumor Points To 100-Player Chaos And $40 Standalone Play - HotHardware (Mon, 07 Dec 2026)",
-  "- GTA 6 Glitch Maxes Out Jason and Lucia’s Relationship in Seconds - VICE (Mon, 07 Dec 2026)",
-  "- You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs - Kotaku (Tue, 08 Dec 2026)",
-  "- GTA 6’s Bulletproof Car Hype Is A Little Overblown - GameSpot (Mon, 07 Dec 2026)"
+  "- GTA 6 hides a rare, free car you can completely miss in Chapter 3 - Mashable (Wed, 09 Dec 2026)",
+  "- Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost - PCMag (Wed, 09 Dec 2026)",
+  "- The Ultimate Guide to Getting Around Town In GTA 6 - Lifehacker (Tue, 08 Dec 2026)",
+  "- GTA 6 Has a Giant Conspiracy Involving Aliens, Abductions, and a Mysterious 'Gliding Man' - IGN (Tue, 08 Dec 2026)",
+  "- The Real Difference Between Professional, Hardened And Psycho In ‘GTA 6’ - Forbes (Tue, 08 Dec 2026)",
+  "- How to Find Rita the Psychic in GTA 6 and Get Your Fortune Told - VICE (Tue, 08 Dec 2026)",
+  "- ‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE) - Variety (Tue, 08 Dec 2026)",
+  "- There’s Now A Way To Play GTA 6 Without A Game Console - Kotaku (Tue, 08 Dec 2026)",
+  "- Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire (Tue, 08 Dec 2026)",
+  "- GTA 6 best trucks: Where to find the best off-road vehicles and 4x4s - Radio Times (Wed, 09 Dec 2026)"
  ]
 }

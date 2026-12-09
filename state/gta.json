@@ -227,16 +227,22 @@
     "1406430145892267": "1177472851320321"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-09-news",
+   "at": "2026-12-09T07:00:24.648Z",
+   "kind": "news",
+   "head": "কনসোল ছাড়াই খেলুন জিটিএ সিক্স স্যামসাং স্মার্ট টিভিতে বড় চমক",
+   "ids": {
+    "872606492607357": "2242820303336025",
+    "1276101408920358": "1799371054504333",
+    "1406430145892267": "2027350511555820"
+   },
+   "sources": []
   }
  ],
- "offset": 1038.8357560000004,
+ "offset": 1334.8357560000004,
  "log": [
-  "2026-12-04T06:53:32.408Z reel 1967015184462701 on 1406430145892267",
-  "2026-12-04T14:52:37.671Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-04T14:52:37.757Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-04T14:53:01.489Z script retry gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-04T14:53:01.899Z script retry gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-04T14:53:07.753Z fact: জিটিএ সিক্সের অদ্ভুত এক চমক / গেমের ভেতরেই টিভি শো (gemini-3.1-flash-lite)",
   "2026-12-04T14:54:30.588Z reel 1452248637021305 on 872606492607357",
   "2026-12-04T14:54:41.674Z reel 1149178420825887 on 1276101408920358",
   "2026-12-04T14:54:49.971Z reel 2704240120010617 on 1406430145892267",
@@ -290,6 +296,12 @@
   "2026-12-08T14:51:42.714Z fact: জিটিএ সিক্সে চরিত্ররা এত রাগী কেন? / রহস্য উন্মোচন করলেন রকস্টার প্রধান (gemini-3.5-flash)",
   "2026-12-08T14:52:53.803Z reel 2551044242088620 on 872606492607357",
   "2026-12-08T14:53:07.996Z reel 1902368251079880 on 1276101408920358",
-  "2026-12-08T14:53:21.838Z reel 1177472851320321 on 1406430145892267"
+  "2026-12-08T14:53:21.838Z reel 1177472851320321 on 1406430145892267",
+  "2026-12-09T06:59:05.893Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-09T06:59:05.974Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-09T06:59:13.573Z news: কনসোল ছাড়াই খেলুন জিটিএ সিক্স / স্যামসাং স্মার্ট টিভিতে বড় চমক (gemini-3-flash-preview)",
+  "2026-12-09T07:00:09.572Z reel 2242820303336025 on 872606492607357",
+  "2026-12-09T07:00:17.524Z reel 1799371054504333 on 1276101408920358",
+  "2026-12-09T07:00:24.648Z reel 2027350511555820 on 1406430145892267"
  ]
 }
