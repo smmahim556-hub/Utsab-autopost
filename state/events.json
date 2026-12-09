@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-09T10:32:40.103Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133147069459930 ()"
-  },
-  {
-    "at": "2026-12-09T10:32:46.612Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2063350101020038\"}"
-  },
-  {
-    "at": "2026-12-09T10:43:03.384Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1802541094382161\"}"
-  },
-  {
-    "at": "2026-12-09T10:43:09.072Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1157990537023596\"}"
-  },
-  {
-    "at": "2026-12-09T10:45:02.865Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-09T11:01:07.865Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-09T11:16:00.292Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-09T13:06:52.288Z",
     "text": "mirror: 872606492607357_122152908441140193 (video) -> Digital 1918830325656226"
+  },
+  {
+    "at": "2026-12-09T13:32:00.052Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152911351140193 ()"
+  },
+  {
+    "at": "2026-12-09T13:32:06.867Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1144400968645177\"}"
+  },
+  {
+    "at": "2026-12-09T13:32:10.433Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133173589459930 ()"
+  },
+  {
+    "at": "2026-12-09T13:32:17.342Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1685214579965425\"}"
+  },
+  {
+    "at": "2026-12-09T13:32:22.389Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121067347533116 ()"
+  },
+  {
+    "at": "2026-12-09T13:32:29.141Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"986141467624877\"}"
   }
 ]
