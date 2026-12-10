@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-10T05:41:06.129Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1829074781641703\"}"
-  },
-  {
-    "at": "2026-12-10T05:41:14.294Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133297585459930 (https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured)"
-  },
-  {
     "at": "2026-12-10T05:41:20.999Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1095554026850827\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-10T07:48:49.013Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-10T08:02:37.799Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152995861140193\"}"
+  },
+  {
+    "at": "2026-12-10T08:02:45.412Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133320421459930\"}"
   }
 ]
