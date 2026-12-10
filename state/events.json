@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-10T09:00:38.153Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1550041246956226\"}"
-  },
-  {
-    "at": "2026-12-10T09:00:42.685Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133327015459930 ()"
-  },
-  {
-    "at": "2026-12-10T09:00:48.909Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"28940342035648778\"}"
-  },
-  {
-    "at": "2026-12-10T09:07:35.288Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-10T09:08:32.153Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1458186636354210\"}"
-  },
-  {
-    "at": "2026-12-10T09:08:37.951Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2234640837469156\"}"
-  },
-  {
     "at": "2026-12-10T09:11:49.537Z",
     "text": "mirror: 872606492607357_122153001207140193 (video) -> Digital 1315793400727266"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-10T10:56:29.986Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-10T10:58:07.930Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153010399140193 ()"
+  },
+  {
+    "at": "2026-12-10T10:58:13.300Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1206779408468492\"}"
+  },
+  {
+    "at": "2026-12-10T10:58:16.172Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133345579459930 ()"
+  },
+  {
+    "at": "2026-12-10T10:58:21.570Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4507082352837744\"}"
+  },
+  {
+    "at": "2026-12-10T10:58:24.548Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121359763533116 ()"
+  },
+  {
+    "at": "2026-12-10T10:58:30.278Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1634130574591053\"}"
   }
 ]
