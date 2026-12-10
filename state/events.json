@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-10T10:58:24.548Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122121359763533116 ()"
-  },
-  {
-    "at": "2026-12-10T10:58:30.278Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1634130574591053\"}"
-  },
-  {
-    "at": "2026-12-10T11:12:34.969Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-10T11:14:18.219Z",
-    "text": "mirror: 872606492607357_122153011737140193 (video) -> Digital 40553980407583889"
-  },
-  {
     "at": "2026-12-10T11:28:06.958Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-10T14:08:50.132Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2178542419441414\"}"
+  },
+  {
+    "at": "2026-12-10T14:14:37.351Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153025297140193 (https://utsabtv.com/china-humanoid-robot-soldier-unveiled-battlefield-deployment-5-10-years)"
+  },
+  {
+    "at": "2026-12-10T14:14:43.442Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2314289146180406\"}"
+  },
+  {
+    "at": "2026-12-10T14:14:50.292Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133391557459930 (https://utsabtv.com/china-humanoid-robot-soldier-unveiled-battlefield-deployment-5-10-years)"
+  },
+  {
+    "at": "2026-12-10T14:14:56.584Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1806294380640914\"}"
   }
 ]
