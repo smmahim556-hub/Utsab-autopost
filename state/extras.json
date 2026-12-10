@@ -12,13 +12,18 @@
     "TOP5": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
     "https://utsabtv.com/jairo-president-meets-prime-minister-calls-increased-japanese-investment-bangladesh",
@@ -59,7 +64,8 @@
     "https://utsabtv.com/sundarbans-missing-tourist-body-recovered-after-18-hours-nayon-biswas",
     "https://utsabtv.com/ganges-water-sharing-treaty-dhaka-receives-delhi-reply-after-three-letters",
     "https://utsabtv.com/china-largest-airshow-zhuhai-us-officials-space-weapon-test",
-    "https://utsabtv.com/arakan-army-kyao-han-arrest-thailand-myanmar-czech-diplomatic-row"
+    "https://utsabtv.com/arakan-army-kyao-han-arrest-thailand-myanmar-czech-diplomatic-row",
+    "https://utsabtv.com/zaima-rahman-passes-bar-council-enrollment-written-exam-2026"
   ],
   "quiz": {
     "q": "বাংলাদেশের কোন পর্যটন কেন্দ্রটি 'সাগর কন্যা' নামে পরিচিত?",
