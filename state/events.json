@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-10T14:35:58.137Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153029053140193 (https://utsabtv.com/shahjalal-airport-speakers-hidden-1100-mobiles-seized-customs)"
-  },
-  {
-    "at": "2026-12-10T14:36:05.760Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2103573583655621\"}"
-  },
-  {
-    "at": "2026-12-10T14:36:14.058Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133396069459930 (https://utsabtv.com/shahjalal-airport-speakers-hidden-1100-mobiles-seized-customs)"
-  },
-  {
-    "at": "2026-12-10T14:36:22.286Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1819160792646590\"}"
-  },
-  {
-    "at": "2026-12-10T15:02:50.435Z",
-    "text": "voice reel FAILED: TypeError: fetch failed\n    at node:internal/deps/undici/undici:15456:13\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async loadPages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:171:24)\n    at async pages (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:184:55)\n    at async voiceRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2865:17)"
-  },
-  {
-    "at": "2026-12-10T15:09:40.301Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153031153140193 ()"
-  },
-  {
     "at": "2026-12-10T15:09:46.245Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1828750375016887\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-10T16:49:45.502Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1892241495110025\"}"
+  },
+  {
+    "at": "2026-12-10T17:12:44.897Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153040267140193 ()"
+  },
+  {
+    "at": "2026-12-10T17:12:52.162Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1782767069480772\"}"
+  },
+  {
+    "at": "2026-12-10T17:12:55.906Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133417315459930 ()"
+  },
+  {
+    "at": "2026-12-10T17:13:02.540Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2064301050914538\"}"
+  },
+  {
+    "at": "2026-12-10T17:13:08.198Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121446097533116 ()"
+  },
+  {
+    "at": "2026-12-10T17:13:14.911Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"990923120443020\"}"
   }
 ]
