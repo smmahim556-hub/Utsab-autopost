@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-10T09:53:54.251Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-10T09:54:03.197Z",
-    "text": "mirror: 872606492607357_122153004345140193 (video) -> Digital 29727442783534379"
-  },
-  {
-    "at": "2026-12-10T09:58:23.324Z",
-    "text": "mirror: 872606492607357_122153004789140193 (video) -> Digital 30135549522799283"
-  },
-  {
-    "at": "2026-12-10T10:04:58.959Z",
-    "text": "album on Page 872606492607357: 872606492607357_122153005659140193 https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured"
-  },
-  {
-    "at": "2026-12-10T10:05:10.917Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122133338187459930 https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured"
-  },
-  {
-    "at": "2026-12-10T10:09:47.873Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-10T10:11:22.470Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -152,11 +128,35 @@
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   },
   {
-    "at": "2026-12-10T12:03:07.460Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153014797140193\"}"
+    "at": "2026-12-10T12:03:43.558Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1144148441927338\"}"
   },
   {
-    "at": "2026-12-10T12:03:15.114Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133363393459930\"}"
+    "at": "2026-12-10T12:03:49.179Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1190005600144964\"}"
+  },
+  {
+    "at": "2026-12-10T12:04:15.196Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153015253140193 ()"
+  },
+  {
+    "at": "2026-12-10T12:04:21.642Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1156068967144789\"}"
+  },
+  {
+    "at": "2026-12-10T12:04:26.079Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133363795459930 ()"
+  },
+  {
+    "at": "2026-12-10T12:04:32.049Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1180304171203378\"}"
+  },
+  {
+    "at": "2026-12-10T12:04:36.439Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121375897533116 ()"
+  },
+  {
+    "at": "2026-12-10T12:04:42.112Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"3766032410215260\"}"
   }
 ]
