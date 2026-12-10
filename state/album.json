@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/israel-election-no-coalition-majority-netanyahu-ahead-final-results",
     "https://utsabtv.com/hormuz-tanker-limpet-mine-explosion-27-indian-sailors-rescued",
     "https://utsabtv.com/bodies-of-seven-bangladeshis-killed-in-saudi-fire-arrive-home",
     "https://utsabtv.com/hsc-2026-results-40084-students-gpa-5-pass-rate-52-12",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/president-fakhrul-returns-bangladesh-after-jordan-visit",
     "https://utsabtv.com/banned-awami-league-leader-nuh-ul-alam-lenin-police-custody-kalabagan",
     "https://utsabtv.com/us-flu-season-rising-cdc-18673-hospitalizations-week-nov-28",
-    "https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured"
+    "https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured",
+    "https://utsabtv.com/us-unemployment-systems-cyberattacks-17-states-7-offline-ai"
   ],
   "date": "2026-12-10",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured"
+    "960": "https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured",
+    "1200": "https://utsabtv.com/us-unemployment-systems-cyberattacks-17-states-7-offline-ai"
   },
   "failedAt": 1796659266719
 }
