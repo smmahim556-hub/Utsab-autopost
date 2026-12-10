@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-10T05:17:25.338Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152978017140193 (https://utsabtv.com/171-bangladeshi-migrants-return-libya-detention-centers)"
-  },
-  {
-    "at": "2026-12-10T05:17:31.691Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1156604270453624\"}"
-  },
-  {
-    "at": "2026-12-10T05:17:37.298Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133294615459930 (https://utsabtv.com/171-bangladeshi-migrants-return-libya-detention-centers)"
-  },
-  {
-    "at": "2026-12-10T05:17:43.207Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1141919771785717\"}"
-  },
-  {
-    "at": "2026-12-10T05:23:05.102Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1650735613492576\"}"
-  },
-  {
-    "at": "2026-12-10T05:23:10.519Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4274328956199065\"}"
-  },
-  {
-    "at": "2026-12-10T05:23:37.186Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152978623140193 (https://utsabtv.com/126-platoon-bgb-deployed-nine-districts-law-order)"
-  },
-  {
     "at": "2026-12-10T05:23:42.795Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29267775249582084\"}"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-10T06:26:31.783Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2688924972042109\"}"
+  },
+  {
+    "at": "2026-12-10T07:00:40.034Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152992201140193 ()"
+  },
+  {
+    "at": "2026-12-10T07:00:45.039Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1850750666253113\"}"
+  },
+  {
+    "at": "2026-12-10T07:00:48.431Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133308799459930 ()"
+  },
+  {
+    "at": "2026-12-10T07:00:54.194Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"28767659192912996\"}"
+  },
+  {
+    "at": "2026-12-10T07:00:57.338Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121295437533116 ()"
+  },
+  {
+    "at": "2026-12-10T07:01:02.295Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1490605263018693\"}"
+  },
+  {
+    "at": "2026-12-10T07:02:08.596Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
