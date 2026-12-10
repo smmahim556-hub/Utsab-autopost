@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-10T11:28:06.958Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-10T11:32:46.279Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153012853140193\"}"
-  },
-  {
-    "at": "2026-12-10T11:32:53.677Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133348807459930\"}"
-  },
-  {
-    "at": "2026-12-10T11:37:43.233Z",
-    "text": "mirror: 872606492607357_122153013087140193 (video) -> Digital 2950015028708263"
-  },
-  {
-    "at": "2026-12-10T11:43:53.801Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-10T11:59:52.434Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-10T12:03:43.558Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1144148441927338\"}"
-  },
-  {
-    "at": "2026-12-10T12:03:49.179Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1190005600144964\"}"
-  },
-  {
     "at": "2026-12-10T12:04:15.196Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153015253140193 ()"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-10T14:14:56.584Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1806294380640914\"}"
+  },
+  {
+    "at": "2026-12-10T14:19:21.322Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153025903140193 ()"
+  },
+  {
+    "at": "2026-12-10T14:19:26.991Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2965426267167930\"}"
+  },
+  {
+    "at": "2026-12-10T14:19:29.455Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133392301459930 ()"
+  },
+  {
+    "at": "2026-12-10T14:19:35.002Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1416320760578073\"}"
+  },
+  {
+    "at": "2026-12-10T14:20:28.618Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153026233140193 (https://utsabtv.com/ishwardi-three-way-clash-sand-business-jubo-dal-leader-killed)"
+  },
+  {
+    "at": "2026-12-10T14:20:34.006Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1148970228054824\"}"
+  },
+  {
+    "at": "2026-12-10T14:20:38.649Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133392781459930 (https://utsabtv.com/ishwardi-three-way-clash-sand-business-jubo-dal-leader-killed)"
+  },
+  {
+    "at": "2026-12-10T14:20:44.816Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1173499562217684\"}"
   }
 ]
