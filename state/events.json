@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-10T03:30:57.886Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1190796883333982\"}"
-  },
-  {
-    "at": "2026-12-10T03:39:38.690Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-10T04:02:10.243Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122152971921140193\"}"
-  },
-  {
-    "at": "2026-12-10T04:02:17.363Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133283569459930\"}"
-  },
-  {
     "at": "2026-12-10T04:05:46.425Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152972191140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-10T05:23:55.288Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1174003662053892\"}"
+  },
+  {
+    "at": "2026-12-10T05:27:04.536Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122152979043140193 (https://utsabtv.com/people-must-be-economically-successful-to-make-democracy-succeed-pm)"
+  },
+  {
+    "at": "2026-12-10T05:27:10.563Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1166131242734016\"}"
+  },
+  {
+    "at": "2026-12-10T05:27:16.647Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133295743459930 (https://utsabtv.com/people-must-be-economically-successful-to-make-democracy-succeed-pm)"
+  },
+  {
+    "at": "2026-12-10T05:27:22.462Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1689470735956715\"}"
   }
 ]
