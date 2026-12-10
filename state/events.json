@@ -152,11 +152,11 @@
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
   {
-    "at": "2026-12-10T11:31:36.607Z",
-    "text": "missing FAILED: fetch failed"
+    "at": "2026-12-10T11:32:46.279Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153012853140193\"}"
   },
   {
-    "at": "2026-12-10T11:32:37.676Z",
-    "text": "mirror: 872606492607357_122153012421140193 (video) -> Digital 1198216605995299"
+    "at": "2026-12-10T11:32:53.677Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133348807459930\"}"
   }
 ]
