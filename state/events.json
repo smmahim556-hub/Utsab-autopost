@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-10T08:40:17.547Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122121315723533116 ()"
-  },
-  {
-    "at": "2026-12-10T08:40:22.595Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2411458689674128\"}"
-  },
-  {
-    "at": "2026-12-10T08:45:08.005Z",
-    "text": "mirror: 872606492607357_122152999125140193 (video) -> Digital 1168152382372774"
-  },
-  {
-    "at": "2026-12-10T08:51:36.682Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-10T09:00:31.958Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153000151140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-10T10:48:24.793Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1687698692807955\"}"
+  },
+  {
+    "at": "2026-12-10T10:54:02.604Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153009697140193 (https://utsabtv.com/china-november-2026-cpi-0-6-percent-ppi-5-3-percent)"
+  },
+  {
+    "at": "2026-12-10T10:54:09.201Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1185744530674554\"}"
+  },
+  {
+    "at": "2026-12-10T10:54:17.174Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133344955459930 (https://utsabtv.com/china-november-2026-cpi-0-6-percent-ppi-5-3-percent)"
+  },
+  {
+    "at": "2026-12-10T10:54:23.596Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1806436278152219\"}"
   }
 ]
