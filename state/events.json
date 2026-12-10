@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-10T06:26:25.569Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133305811459930 (https://utsabtv.com/govt-plans-163mw-power-waste-aminbazar-matwail-landfill)"
-  },
-  {
     "at": "2026-12-10T06:26:31.783Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2688924972042109\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-10T09:00:48.909Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"28940342035648778\"}"
+  },
+  {
+    "at": "2026-12-10T09:07:35.288Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
