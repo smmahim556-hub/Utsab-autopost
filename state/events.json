@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-10T05:27:22.462Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1689470735956715\"}"
-  },
-  {
     "at": "2026-12-10T05:41:00.064Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152980411140193 (https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-10T07:33:16.379Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-10T07:37:36.211Z",
+    "text": "mirror: 872606492607357_122152994457140193 (video) -> Digital 2056161168386857"
   }
 ]
