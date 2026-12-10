@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-10T07:48:49.013Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-10T08:04:27.532Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-10T08:09:20.760Z",
     "text": "posted to Page 872606492607357: 872606492607357_122152996395140193 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-10T09:58:23.324Z",
     "text": "mirror: 872606492607357_122153004789140193 (video) -> Digital 30135549522799283"
+  },
+  {
+    "at": "2026-12-10T10:04:58.959Z",
+    "text": "album on Page 872606492607357: 872606492607357_122153005659140193 https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured"
+  },
+  {
+    "at": "2026-12-10T10:05:10.917Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122133338187459930 https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured"
   }
 ]
