@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-10T06:25:43.070Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133305541459930 ()"
-  },
-  {
-    "at": "2026-12-10T06:25:49.247Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1143885494942371\"}"
-  },
-  {
-    "at": "2026-12-10T06:26:12.814Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122152984281140193 (https://utsabtv.com/govt-plans-163mw-power-waste-aminbazar-matwail-landfill)"
-  },
-  {
-    "at": "2026-12-10T06:26:19.082Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1962265174736403\"}"
-  },
-  {
     "at": "2026-12-10T06:26:25.569Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133305811459930 (https://utsabtv.com/govt-plans-163mw-power-waste-aminbazar-matwail-landfill)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-10T08:51:36.682Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-10T09:00:31.958Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153000151140193 ()"
+  },
+  {
+    "at": "2026-12-10T09:00:38.153Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1550041246956226\"}"
+  },
+  {
+    "at": "2026-12-10T09:00:42.685Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133327015459930 ()"
+  },
+  {
+    "at": "2026-12-10T09:00:48.909Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"28940342035648778\"}"
   }
 ]
