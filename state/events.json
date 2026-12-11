@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-11T08:25:48.814Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1500551141478609\"}"
-  },
-  {
     "at": "2026-12-11T08:28:30.347Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153152035140193 (https://utsabtv.com/jamaat-ameer-warns-shokun-drishti-somuochito-jobab)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-11T09:44:25.986Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1580911017416674\"}"
+  },
+  {
+    "at": "2026-12-11T09:52:59.033Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
