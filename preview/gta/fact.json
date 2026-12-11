@@ -1,45 +1,41 @@
 {
- "head1": "জিটিএ সিক্সে ভাগ্য গণনা",
- "head2": "জ্যোতিষী রিটার রহস্যময় উপস্থিতি",
- "caption": "জিটিএ সিক্স গেমে এবার যোগ হয়েছে ভাগ্য গণনার সুযোগ। রহস্যময়ী রিটা কি পারবে আপনার ভবিষ্যৎ বদলে দিতে?",
+ "head1": "জিটিএ সিক্সের মিউজিক নিয়ে",
+ "head2": "অবিশ্বাস্য এক রেকর্ড",
+ "caption": "জিটিএ সিক্স গেমের জন্য তৈরি হয়েছে রেকর্ড পরিমাণ মিউজিক। একটি ব্যান্ডের ক্যারিয়ারের সব গানের চেয়েও বেশি গান থাকছে এই গেমে!",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমে এবার আপনার ভাগ্য গণনা করবে রিটা নামের এক জ্যোতিষী।",
-   "sub": "জিটিএ সিক্সে ভাগ্য গণনা করবে রিটা"
+   "say": "জিটিএ সিক্স গেমটি কতটা বিশাল তা এর মিউজিক আয়োজন শুনলেই বোঝা যায়।",
+   "sub": "জিটিএ সিক্সের বিশাল মিউজিক আয়োজন"
   },
   {
-   "say": "ভাইস সিটির এই রহস্যময়ী নারী আপনার চরিত্রের ভবিষ্যৎ বলে দিতে সক্ষম।",
-   "sub": "চরিত্রের ভবিষ্যৎ বলবে এই রহস্যময়ী নারী"
+   "say": "জনপ্রিয় ব্যান্ড জাস্টিস জানিয়েছে, তারা এই গেমের জন্য অবিশ্বাস্য পরিমাণ গান তৈরি করেছে।",
+   "sub": "ব্যান্ড জাস্টিসের অবিশ্বাস্য মিউজিক কালেকশন"
   },
   {
-   "say": "গেমের ভেতরেই এই ফিচারটি নিয়ে গেমারদের মধ্যে ব্যাপক কৌতূহল তৈরি হয়েছে।",
-   "sub": "গেমের ভেতরেই মিলবে এই বিশেষ ফিচার"
+   "say": "তাদের আগের সব অ্যালবামের মোট গানের চেয়েও বেশি মিউজিক থাকছে শুধু এই একটি গেমে।",
+   "sub": "ক্যারিয়ারের সব অ্যালবামের চেয়েও বেশি গান"
   },
   {
-   "say": "শুধু তাই নয়, তার প্রতিটি ভবিষ্যৎবাণী গেমের গল্পের সাথেও মিলে যেতে পারে।",
-   "sub": "ভবিষ্যৎবাণী মিলবে গেমের গল্পের সাথে"
+   "say": "রকস্টার গেমস প্রতিটি ছোট বিষয়ে কতটা গুরুত্ব দিচ্ছে, এটি তারই বড় প্রমাণ।",
+   "sub": "রকস্টারের নিখুঁত কাজের বড় প্রমাণ"
   },
   {
-   "say": "রকস্টারের এই নতুন সংযোজন গেমটিকে আরও বাস্তবসম্মত করে তুলেছে।",
-   "sub": "গেমটিকে আরও বাস্তবসম্মত করেছে রকস্টার"
-  },
-  {
-   "say": "জিটিএ সিক্সের এই জ্যোতিষী চরিত্রটি আপনার কেমন লেগেছে, কমেন্টে জানান।",
-   "sub": "রিটার চরিত্রটি কেমন লেগেছে? কমেন্টে জানান"
+   "say": "গেমটির সাউন্ডট্র্যাক নিয়ে আপনার প্রত্যাশা কেমন? কমেন্টে আমাদের জানান।",
+   "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire (Wed, 09 Dec 2026)",
-  "- ‘GTA 6’ Tops 2027 BAFTA Game Awards Longlist With 12 Nods - Variety (Tue, 08 Dec 2026)",
-  "- GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists - Polygon.com (Wed, 09 Dec 2026)",
-  "- GTA 6 Is Nominated in 11 of 17 BAFTA Games Awards 2027 Categories - 80 Level (Wed, 09 Dec 2026)",
-  "- Vapid Shifter GTA 6 Location – Where to Find the Best Heist Van In the Game - VICE (Wed, 09 Dec 2026)",
-  "- You can now play 'GTA 6' on Samsung TVs without a console - Mashable (Wed, 09 Dec 2026)",
-  "- Max Manhours Bro GTA 6 Location – What Do You Get From Him? - VICE (Wed, 09 Dec 2026)",
-  "- What's Next for GTA 6? My Dream DLC Wishlist - PCMag (Mon, 07 Dec 2026)",
-  "- ‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion - Deadline (Tue, 08 Dec 2026)",
-  "- It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit - Yahoo Tech (Tue, 08 Dec 2026)"
+  "- The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List) - Variety (Thu, 10 Dec 2026)",
+  "- Justice: 'We made more music for GTA 6 than all our previous albums combined' - BBC (Fri, 11 Dec 2026)",
+  "- Grand Theft Torrent: First Days of the GTA 6 Leak - Bitsight (Thu, 10 Dec 2026)",
+  "- 'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight - Mashable (Wed, 09 Dec 2026)",
+  "- Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound? - Yahoo Finance (Fri, 11 Dec 2026)",
+  "- Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027 - Kotaku (Wed, 09 Dec 2026)",
+  "- Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp (Wed, 09 Dec 2026)",
+  "- Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch - GamesIndustry.biz (Thu, 10 Dec 2026)",
+  "- The new villain in GTA 6 is health care - STAT (Fri, 11 Dec 2026)",
+  "- Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban - Consequence of Sound (Thu, 10 Dec 2026)"
  ]
 }

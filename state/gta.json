@@ -263,16 +263,22 @@
     "1406430145892267": "1546174170667159"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-11-fact",
+   "at": "2026-12-11T14:54:14.517Z",
+   "kind": "fact",
+   "head": "জিটিএ সিক্সের মিউজিক নিয়ে অবিশ্বাস্য এক রেকর্ড",
+   "ids": {
+    "872606492607357": "1670304734020298",
+    "1276101408920358": "1773935713704689",
+    "1406430145892267": "982779988028470"
+   },
+   "sources": []
   }
  ],
- "offset": 623.2946950000005,
+ "offset": 919.2946950000005,
  "log": [
-  "2026-12-06T06:54:09.394Z reel 1880212319983631 on 1406430145892267",
-  "2026-12-06T14:52:32.631Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-06T14:55:32.632Z script retry gemini-3.5-flash: ",
-  "2026-12-06T14:58:32.633Z script retry gemini-3-flash-preview: ",
-  "2026-12-06T14:58:39.822Z fact: জিটিএ সিক্সে বিশেষ মোড / বাচ্চাদের জন্য 'ড্যাড মোড' (gemini-3-flash-preview)",
-  "2026-12-06T14:59:42.269Z reel 2250024849229045 on 872606492607357",
   "2026-12-06T14:59:50.975Z reel 1493950966285489 on 1276101408920358",
   "2026-12-06T14:59:59.772Z reel 29229482310077986 on 1406430145892267",
   "2026-12-07T06:52:36.382Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -326,6 +332,12 @@
   "2026-12-11T06:51:59.897Z news: জিটিএ সিক্সের বিশ্বজয় / গেম অ্যাওয়ার্ডসে ইতিহাস সৃষ্টি (gemini-3-flash-preview)",
   "2026-12-11T06:53:15.393Z reel 1665259108628095 on 872606492607357",
   "2026-12-11T06:53:26.543Z reel 1169627548878420 on 1276101408920358",
-  "2026-12-11T06:53:35.387Z reel 1546174170667159 on 1406430145892267"
+  "2026-12-11T06:53:35.387Z reel 1546174170667159 on 1406430145892267",
+  "2026-12-11T14:52:53.001Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-11T14:52:53.070Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-11T14:53:00.266Z fact: জিটিএ সিক্সের মিউজিক নিয়ে / অবিশ্বাস্য এক রেকর্ড (gemini-3-flash-preview)",
+  "2026-12-11T14:53:58.024Z reel 1670304734020298 on 872606492607357",
+  "2026-12-11T14:54:05.930Z reel 1773935713704689 on 1276101408920358",
+  "2026-12-11T14:54:14.516Z reel 982779988028470 on 1406430145892267"
  ]
 }
