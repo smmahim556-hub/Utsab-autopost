@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-11T15:02:56.671Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153189031140193\"}"
-  },
-  {
     "at": "2026-12-11T15:03:04.506Z",
     "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133615957459930\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-11T18:03:08.526Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30012660518338387\"}"
+  },
+  {
+    "at": "2026-12-11T18:18:00.510Z",
+    "text": "missing FAILED: fetch failed"
   }
 ]
