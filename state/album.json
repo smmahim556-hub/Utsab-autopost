@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/gopalganj-two-trucks-collision-one-killed-kashiani",
     "https://utsabtv.com/garment-workers-blockade-mirpur-10-traffic-halted-minimum-wage-protest",
     "https://utsabtv.com/tahseef-death-evidence-against-friend-dwip-bar-girl-disha-arrested",
     "https://utsabtv.com/netanyahu-pressing-trump-nuclear-strike-iran-pickaxe-mountain",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/us-unemployment-systems-cyberattacks-17-states-7-offline-ai",
     "https://utsabtv.com/shahjalal-airport-speakers-hidden-1100-mobiles-seized-customs",
     "https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel",
-    "https://utsabtv.com/pm-tarek-rahman-spends-time-with-children-after-jummah-prayer"
+    "https://utsabtv.com/pm-tarek-rahman-spends-time-with-children-after-jummah-prayer",
+    "https://utsabtv.com/osman-hadi-murder-trial-inkilab-mancha-deadline-december-18"
   ],
   "date": "2026-12-11",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel",
-    "1200": "https://utsabtv.com/pm-tarek-rahman-spends-time-with-children-after-jummah-prayer"
+    "1200": "https://utsabtv.com/pm-tarek-rahman-spends-time-with-children-after-jummah-prayer",
+    "1320": "https://utsabtv.com/osman-hadi-murder-trial-inkilab-mancha-deadline-december-18"
   },
   "failedAt": 1796659266719
 }
