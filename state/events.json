@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:29:25.578Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:30:15.392Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:31:11.996Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:32:47.680Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:33:44.354Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:34:36.583Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-11T05:36:08.858Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-11T06:30:41.103Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1188977977116675\"}"
+  },
+  {
+    "at": "2026-12-11T06:42:10.871Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153143437140193 ()"
+  },
+  {
+    "at": "2026-12-11T06:42:15.860Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1490801879118052\"}"
+  },
+  {
+    "at": "2026-12-11T06:42:18.703Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133533961459930 ()"
+  },
+  {
+    "at": "2026-12-11T06:42:24.111Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2343970789724989\"}"
+  },
+  {
+    "at": "2026-12-11T06:42:26.775Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121553659533116 ()"
+  },
+  {
+    "at": "2026-12-11T06:42:32.006Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1775150870245104\"}"
   }
 ]
