@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:36:08.858Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-11T05:37:46.160Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-11T06:42:32.006Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1775150870245104\"}"
+  },
+  {
+    "at": "2026-12-11T07:01:15.242Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
