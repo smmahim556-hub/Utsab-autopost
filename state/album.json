@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/bodies-of-seven-bangladeshis-killed-in-saudi-fire-arrive-home",
     "https://utsabtv.com/hsc-2026-results-40084-students-gpa-5-pass-rate-52-12",
     "https://utsabtv.com/gopalganj-two-trucks-collision-one-killed-kashiani",
     "https://utsabtv.com/garment-workers-blockade-mirpur-10-traffic-halted-minimum-wage-protest",
@@ -99,27 +98,18 @@
     "https://utsabtv.com/us-flu-season-rising-cdc-18673-hospitalizations-week-nov-28",
     "https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured",
     "https://utsabtv.com/us-unemployment-systems-cyberattacks-17-states-7-offline-ai",
-    "https://utsabtv.com/shahjalal-airport-speakers-hidden-1100-mobiles-seized-customs"
+    "https://utsabtv.com/shahjalal-airport-speakers-hidden-1100-mobiles-seized-customs",
+    "https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel"
   ],
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/beirut-hezbollah-supporters-clashes-security-forces-115-injured",
-    "1200": "https://utsabtv.com/us-unemployment-systems-cyberattacks-17-states-7-offline-ai",
-    "1320": "https://utsabtv.com/shahjalal-airport-speakers-hidden-1100-mobiles-seized-customs"
+    "960": "https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel"
   },
   "failedAt": 1796659266719
 }
