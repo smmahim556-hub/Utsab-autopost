@@ -1,45 +1,49 @@
 {
- "head1": "কনসোল ছাড়াই খেলুন জিটিএ সিক্স",
- "head2": "স্যামসাং স্মার্ট টিভিতে বড় চমক",
- "caption": "এখন কনসোল ছাড়াই খেলা যাবে জিটিএ সিক্স। স্যামসাং স্মার্ট টিভি ও ক্লাউড গেমিংয়ে যুক্ত হলো এই বিশেষ সুবিধা।",
+ "head1": "জিটিএ সিক্সের বিশ্বজয়",
+ "head2": "গেম অ্যাওয়ার্ডসে ইতিহাস সৃষ্টি",
+ "caption": "দ্য গেম অ্যাওয়ার্ডস ২০২৬-এ বাজিমাত করলো জিটিএ সিক্স। গেম অফ দ্য ইয়ারসহ মোট ৮টি পুরস্কার জিতে সব রেকর্ড ভেঙে দিলো রকস্টার গেমস।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমারদের জন্য এলো এক বিশাল সুখবর।",
-   "sub": "জিটিএ সিক্স গেমারদের জন্য বড় খবর"
+   "say": "দ্য গেম অ্যাওয়ার্ডস দুই হাজার ছাব্বিশের মঞ্চে ইতিহাস গড়লো বহুল প্রতীক্ষিত গেম জিটিএ সিক্স।",
+   "sub": "গেম অ্যাওয়ার্ডসে জিটিএ সিক্সের ইতিহাস"
   },
   {
-   "say": "এখন আর দামি কনসোল ছাড়াই সরাসরি খেলা যাবে জিটিএ সিক্স।",
-   "sub": "কনসোল ছাড়াই খেলুন জিটিএ সিক্স"
+   "say": "আসরের সর্বোচ্চ সম্মান গেম অফ দ্য ইয়ার পুরস্কার জিতে নিয়েছে রকস্টার গেমসের এই সৃষ্টি।",
+   "sub": "জিতলো গেম অফ দ্য ইয়ার পুরস্কার"
   },
   {
-   "say": "স্যামসাং স্মার্ট টিভি এবং এক্সবক্স ক্লাউড গেমিংয়ে এই সুবিধা চালু হয়েছে।",
-   "sub": "স্যামসাং স্মার্ট টিভিতে মিলবে এই গেম"
+   "say": "শুধু তাই নয়, এক রাতেই গেম অফ দ্য ইয়ারসহ মোট আটটি ভিন্ন বিভাগে পুরস্কার জিতেছে গেমটি।",
+   "sub": "এক রাতেই ৮টি পুরস্কার জয়"
   },
   {
-   "say": "এর ফলে গেমাররা সরাসরি টিভিতেই ভাইস সিটির রোমাঞ্চ নিতে পারবেন।",
-   "sub": "সরাসরি টিভিতেই চলবে ভাইস সিটি"
+   "say": "গেম অ্যাওয়ার্ডসের ইতিহাসে সবচেয়ে বেশি পুরস্কার জয়ের রেকর্ডও এখন জিটিএ সিক্সের দখলে।",
+   "sub": "ভাঙলো গেম অ্যাওয়ার্ডসের সব রেকর্ড"
   },
   {
-   "say": "পাশাপাশি বাফটা গেম অ্যাওয়ার্ডসের মনোনয়নে বারোটি ক্যাটাগরিতে জায়গা পেয়েছে গেমটি।",
-   "sub": "বাফটা অ্যাওয়ার্ডসে ১২টি মনোনয়ন"
+   "say": "গেমটির প্রধান চরিত্র লুসিয়ার কণ্ঠদানকারী মান্নি পেরেজ জিতে নিয়েছেন সেরা পারফরম্যান্সের পুরস্কার।",
+   "sub": "সেরা পারফরম্যান্স লুসিয়া চরিত্রের মান্নির"
   },
   {
-   "say": "কনসোল ছাড়া খেলার এই সুবিধা আপনার কেমন লাগলো? কমেন্টে জানান।",
+   "say": "মুক্তির পর মাত্র কয়েক দিনেই গেমটির বিক্রি ছাড়িয়ে গেছে ছয় কোটি কপি।",
+   "sub": "বিক্রি ছাড়ালো ৬ কোটি কপি"
+  },
+  {
+   "say": "জিটিএ সিক্সের এই রাজকীয় জয় নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- GTA 6 hides a rare, free car you can completely miss in Chapter 3 - Mashable (Wed, 09 Dec 2026)",
-  "- Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost - PCMag (Wed, 09 Dec 2026)",
-  "- The Ultimate Guide to Getting Around Town In GTA 6 - Lifehacker (Tue, 08 Dec 2026)",
-  "- GTA 6 Has a Giant Conspiracy Involving Aliens, Abductions, and a Mysterious 'Gliding Man' - IGN (Tue, 08 Dec 2026)",
-  "- The Real Difference Between Professional, Hardened And Psycho In ‘GTA 6’ - Forbes (Tue, 08 Dec 2026)",
-  "- How to Find Rita the Psychic in GTA 6 and Get Your Fortune Told - VICE (Tue, 08 Dec 2026)",
-  "- ‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE) - Variety (Tue, 08 Dec 2026)",
-  "- There’s Now A Way To Play GTA 6 Without A Game Console - Kotaku (Tue, 08 Dec 2026)",
-  "- Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required - XBOX Wire (Tue, 08 Dec 2026)",
-  "- GTA 6 best trucks: Where to find the best off-road vehicles and 4x4s - Radio Times (Wed, 09 Dec 2026)"
+  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Fri, 11 Dec 2026)",
+  "- ‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory - Variety (Fri, 11 Dec 2026)",
+  "- Justice: 'We made more music for GTA 6 than all our previous albums combined' - BBC (Fri, 11 Dec 2026)",
+  "- GTA 6 takes home Game of the Year at The Game Awards, surprising no-one - GAMINGbible (Fri, 11 Dec 2026)",
+  "- 'GTA 6' wins Game of the Year in near sweep at The Game Awards - Polygon.com (Fri, 11 Dec 2026)",
+  "- You Are Missing Some Of The Best ‘GTA 6’ Guns, Almost Guaranteed - Forbes (Thu, 10 Dec 2026)",
+  "- The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, Which Should Be Illegal - GameSpot (Fri, 11 Dec 2026)",
+  "- Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound? - Yahoo Finance (Fri, 11 Dec 2026)",
+  "- GTA 6 Wins Best Game Direction at The Game Awards 2026 - IGN (Fri, 11 Dec 2026)",
+  "- How to Play GTA 6 on Your Samsung Smart TV Without a Console - VICE (Thu, 10 Dec 2026)"
  ]
 }

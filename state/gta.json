@@ -251,17 +251,22 @@
     "1406430145892267": "2414763879260593"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-11-news",
+   "at": "2026-12-11T06:53:35.388Z",
+   "kind": "news",
+   "head": "জিটিএ সিক্সের বিশ্বজয় গেম অ্যাওয়ার্ডসে ইতিহাস সৃষ্টি",
+   "ids": {
+    "872606492607357": "1665259108628095",
+    "1276101408920358": "1169627548878420",
+    "1406430145892267": "1546174170667159"
+   },
+   "sources": []
   }
  ],
- "offset": 216.2946950000005,
+ "offset": 623.2946950000005,
  "log": [
-  "2026-12-05T14:54:44.808Z reel 1017691087467689 on 1276101408920358",
-  "2026-12-05T14:54:53.357Z reel 1464337679217436 on 1406430145892267",
-  "2026-12-06T06:52:20.414Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-06T06:52:20.535Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-06T06:52:47.375Z news: জিটিএ সিক্সে গেমারদের বড় বাধা / ৯০ শতাংশ গেমারই আটকে আছেন (gemini-3-flash-preview)",
-  "2026-12-06T06:53:54.231Z reel 1857829162337825 on 872606492607357",
-  "2026-12-06T06:54:02.821Z reel 1861521341717729 on 1276101408920358",
   "2026-12-06T06:54:09.394Z reel 1880212319983631 on 1406430145892267",
   "2026-12-06T14:52:32.631Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-06T14:55:32.632Z script retry gemini-3.5-flash: ",
@@ -314,6 +319,13 @@
   "2026-12-10T14:52:28.801Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-10T14:52:29.646Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "2026-12-10T14:52:29.834Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-10T14:52:29.835Z error: no script"
+  "2026-12-10T14:52:29.835Z error: no script",
+  "2026-12-11T06:51:50.519Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-11T06:51:50.699Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-11T06:51:50.868Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-11T06:51:59.897Z news: জিটিএ সিক্সের বিশ্বজয় / গেম অ্যাওয়ার্ডসে ইতিহাস সৃষ্টি (gemini-3-flash-preview)",
+  "2026-12-11T06:53:15.393Z reel 1665259108628095 on 872606492607357",
+  "2026-12-11T06:53:26.543Z reel 1169627548878420 on 1276101408920358",
+  "2026-12-11T06:53:35.387Z reel 1546174170667159 on 1406430145892267"
  ]
 }
