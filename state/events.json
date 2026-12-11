@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:56:45.782Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:57:45.654Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:59:10.147Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T06:30:24.081Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153142417140193 (https://utsabtv.com/chattogram-karnaphuli-police-attacked-mediating-dispute-five-injured)"
-  },
-  {
-    "at": "2026-12-11T06:30:29.394Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2324096155099090\"}"
-  },
-  {
     "at": "2026-12-11T06:30:35.539Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133533043459930 (https://utsabtv.com/chattogram-karnaphuli-police-attacked-mediating-dispute-five-injured)"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-11T08:17:37.488Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1492933382934748\"}"
+  },
+  {
+    "at": "2026-12-11T08:19:39.772Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-11T08:20:06.306Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153150823140193 (https://utsabtv.com/habiganj-banned-jubo-league-leader-ramzan-ali-arrested)"
+  },
+  {
+    "at": "2026-12-11T08:20:12.604Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2653198338458749\"}"
+  },
+  {
+    "at": "2026-12-11T08:20:19.802Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133549501459930 (https://utsabtv.com/habiganj-banned-jubo-league-leader-ramzan-ali-arrested)"
+  },
+  {
+    "at": "2026-12-11T08:20:26.328Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"41094009430197477\"}"
   }
 ]
