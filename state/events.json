@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:40:43.347Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122121546015533116 ()"
-  },
-  {
-    "at": "2026-12-11T05:40:48.906Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1195915379563859\"}"
-  },
-  {
-    "at": "2026-12-11T05:40:49.027Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:41:39.801Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-11T05:43:18.466Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-11T08:04:24.757Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-11T08:13:25.670Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153149293140193 (https://utsabtv.com/chandpur-bnp-office-fire-two-banned-chhatra-league-workers-arrested)"
+  },
+  {
+    "at": "2026-12-11T08:13:31.218Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1186922660580938\"}"
+  },
+  {
+    "at": "2026-12-11T08:13:37.094Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133547581459930 (https://utsabtv.com/chandpur-bnp-office-fire-two-banned-chhatra-league-workers-arrested)"
+  },
+  {
+    "at": "2026-12-11T08:13:42.717Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1164515252618755\"}"
   }
 ]
