@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:47:44.601Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:49:15.165Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:50:14.685Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:51:27.893Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:52:51.966Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:54:11.460Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:55:11.250Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:56:02.091Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-11T05:56:45.782Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-11T08:15:00.498Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4751183018486505\"}"
+  },
+  {
+    "at": "2026-12-11T08:16:23.727Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153149923140193 ()"
+  },
+  {
+    "at": "2026-12-11T08:16:30.575Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1140394332120636\"}"
+  },
+  {
+    "at": "2026-12-11T08:16:34.165Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133548391459930 ()"
+  },
+  {
+    "at": "2026-12-11T08:16:39.960Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1056585563370226\"}"
+  },
+  {
+    "at": "2026-12-11T08:17:17.920Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153150187140193 (https://utsabtv.com/dhaka-mawa-expressway-two-accidents-same-spot-17-injured)"
+  },
+  {
+    "at": "2026-12-11T08:17:23.925Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1029340760231796\"}"
+  },
+  {
+    "at": "2026-12-11T08:17:30.240Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133548919459930 (https://utsabtv.com/dhaka-mawa-expressway-two-accidents-same-spot-17-injured)"
+  },
+  {
+    "at": "2026-12-11T08:17:37.488Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1492933382934748\"}"
   }
 ]
