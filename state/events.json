@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-11T06:42:18.703Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133533961459930 ()"
-  },
-  {
-    "at": "2026-12-11T06:42:24.111Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2343970789724989\"}"
-  },
-  {
-    "at": "2026-12-11T06:42:26.775Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122121553659533116 ()"
-  },
-  {
-    "at": "2026-12-11T06:42:32.006Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1775150870245104\"}"
-  },
-  {
     "at": "2026-12-11T07:01:15.242Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-11T08:25:48.814Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1500551141478609\"}"
+  },
+  {
+    "at": "2026-12-11T08:28:30.347Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153152035140193 (https://utsabtv.com/jamaat-ameer-warns-shokun-drishti-somuochito-jobab)"
+  },
+  {
+    "at": "2026-12-11T08:28:36.377Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1842714376875827\"}"
+  },
+  {
+    "at": "2026-12-11T08:28:42.987Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133550971459930 (https://utsabtv.com/jamaat-ameer-warns-shokun-drishti-somuochito-jobab)"
+  },
+  {
+    "at": "2026-12-11T08:28:49.419Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"28958060453894891\"}"
   }
 ]
