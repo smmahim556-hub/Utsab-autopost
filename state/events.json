@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-11T10:15:22.008Z",
-    "text": "album on Page 872606492607357: 872606492607357_122153163819140193 https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel"
-  },
-  {
-    "at": "2026-12-11T10:15:32.199Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122133566025459930 https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel"
-  },
-  {
-    "at": "2026-12-11T10:19:45.078Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153164611140193 (https://utsabtv.com/osman-hadi-murder-trial-inkilab-mancha-deadline-december-18)"
-  },
-  {
-    "at": "2026-12-11T10:19:49.969Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1755765562646510\"}"
-  },
-  {
-    "at": "2026-12-11T10:19:55.913Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133566853459930 (https://utsabtv.com/osman-hadi-murder-trial-inkilab-mancha-deadline-december-18)"
-  },
-  {
     "at": "2026-12-11T10:20:01.728Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29520160870986667\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-11T11:38:26.889Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133578499459930\"}"
+  },
+  {
+    "at": "2026-12-11T11:45:41.052Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153171985140193 ()"
+  },
+  {
+    "at": "2026-12-11T11:45:47.073Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1201910425856869\"}"
+  },
+  {
+    "at": "2026-12-11T11:45:50.593Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133579669459930 ()"
+  },
+  {
+    "at": "2026-12-11T11:45:56.234Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2227205434898395\"}"
+  },
+  {
+    "at": "2026-12-11T11:47:04.443Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
