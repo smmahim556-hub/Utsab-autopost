@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-11T08:17:30.240Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133548919459930 (https://utsabtv.com/dhaka-mawa-expressway-two-accidents-same-spot-17-injured)"
-  },
-  {
-    "at": "2026-12-11T08:17:37.488Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1492933382934748\"}"
-  },
-  {
-    "at": "2026-12-11T08:19:39.772Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-11T08:20:06.306Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153150823140193 (https://utsabtv.com/habiganj-banned-jubo-league-leader-ramzan-ali-arrested)"
-  },
-  {
-    "at": "2026-12-11T08:20:12.604Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2653198338458749\"}"
-  },
-  {
-    "at": "2026-12-11T08:20:19.802Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133549501459930 (https://utsabtv.com/habiganj-banned-jubo-league-leader-ramzan-ali-arrested)"
-  },
-  {
     "at": "2026-12-11T08:20:26.328Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"41094009430197477\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-11T09:36:59.698Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-11T09:41:43.955Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153160231140193 ()"
+  },
+  {
+    "at": "2026-12-11T09:41:50.591Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1500845448716483\"}"
+  },
+  {
+    "at": "2026-12-11T09:41:54.073Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133560835459930 ()"
+  },
+  {
+    "at": "2026-12-11T09:42:00.609Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2657398844725728\"}"
+  },
+  {
+    "at": "2026-12-11T09:42:05.735Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121584199533116 ()"
+  },
+  {
+    "at": "2026-12-11T09:42:12.068Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1512951644047833\"}"
   }
 ]
