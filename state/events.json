@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-11T05:24:55.493Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:25:57.424Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:26:50.523Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-11T05:28:04.130Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-11T05:29:25.578Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-11T05:59:10.147Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-11T06:30:24.081Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153142417140193 (https://utsabtv.com/chattogram-karnaphuli-police-attacked-mediating-dispute-five-injured)"
+  },
+  {
+    "at": "2026-12-11T06:30:29.394Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2324096155099090\"}"
+  },
+  {
+    "at": "2026-12-11T06:30:35.539Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133533043459930 (https://utsabtv.com/chattogram-karnaphuli-police-attacked-mediating-dispute-five-injured)"
+  },
+  {
+    "at": "2026-12-11T06:30:41.103Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1188977977116675\"}"
   }
 ]
