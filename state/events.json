@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-11T08:17:23.925Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1029340760231796\"}"
-  },
-  {
     "at": "2026-12-11T08:17:30.240Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133548919459930 (https://utsabtv.com/dhaka-mawa-expressway-two-accidents-same-spot-17-injured)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-11T09:21:44.188Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-11T09:36:59.698Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
