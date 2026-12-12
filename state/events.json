@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-12T14:28:09.379Z",
+    "text": "mirror: 872606492607357_122153310717140193 (video) -> Digital 1140329255543346"
+  },
+  {
+    "at": "2026-12-12T14:31:55.254Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153312265140193 (https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide)"
+  },
+  {
     "at": "2026-12-12T14:32:01.117Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1001559219277532\"}"
   },
@@ -144,19 +152,11 @@
     "text": "album on Page 1276101408920358: 1276101408920358_122133864447459930 https://utsabtv.com/bhola-rice-harvest-clash-six-shot-farmer-wrist-severed"
   },
   {
-    "at": "2026-12-12T16:02:24.249Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153321235140193 ()"
+    "at": "2026-12-12T16:05:46.634Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153321691140193\"}"
   },
   {
-    "at": "2026-12-12T16:02:30.479Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29607632788861797\"}"
-  },
-  {
-    "at": "2026-12-12T16:02:33.760Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133865083459930 ()"
-  },
-  {
-    "at": "2026-12-12T16:02:40.231Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1144107251731439\"}"
+    "at": "2026-12-12T16:05:54.452Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133865917459930\"}"
   }
 ]
