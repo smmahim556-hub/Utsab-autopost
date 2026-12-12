@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-12T07:44:50.879Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1160772116673858\"}"
-  },
-  {
-    "at": "2026-12-12T07:44:58.146Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133772119459930 (https://utsabtv.com/houthis-warn-riyadh-jeddah-residents-evacuate-ahead-attacks)"
-  },
-  {
-    "at": "2026-12-12T07:45:04.770Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2127054838177318\"}"
-  },
-  {
-    "at": "2026-12-12T07:49:38.694Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-12T08:02:01.815Z",
     "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153256429140193\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-12T08:53:37.097Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T09:00:37.514Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153277117140193 ()"
+  },
+  {
+    "at": "2026-12-12T09:00:43.196Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3294059317453918\"}"
+  },
+  {
+    "at": "2026-12-12T09:00:46.201Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133786099459930 ()"
+  },
+  {
+    "at": "2026-12-12T09:00:52.038Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1870587710646668\"}"
   }
 ]
