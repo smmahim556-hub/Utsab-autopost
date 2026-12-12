@@ -1,41 +1,5 @@
 [
   {
-    "at": "2026-12-12T07:16:46.249Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133766971459930 (https://utsabtv.com/actor-faiyaz-ahmed-bobby-dies-ibrahim-cardiac-hospital)"
-  },
-  {
-    "at": "2026-12-12T07:16:51.933Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1983358565971553\"}"
-  },
-  {
-    "at": "2026-12-12T07:18:46.636Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T07:18:53.315Z",
-    "text": "mirror: 872606492607357_122153251245140193 (video) -> Digital 1864713004744874"
-  },
-  {
-    "at": "2026-12-12T07:27:16.240Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153252139140193 (https://utsabtv.com/gaza-strikes-eisenkot-first-day-pm-10-killed-including-child)"
-  },
-  {
-    "at": "2026-12-12T07:27:24.967Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1660721679428763\"}"
-  },
-  {
-    "at": "2026-12-12T07:27:31.710Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133768351459930 (https://utsabtv.com/gaza-strikes-eisenkot-first-day-pm-10-killed-including-child)"
-  },
-  {
-    "at": "2026-12-12T07:27:38.773Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2360235584831700\"}"
-  },
-  {
-    "at": "2026-12-12T07:28:43.035Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153252487140193 ()"
-  },
-  {
     "at": "2026-12-12T07:28:49.576Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1717087286440320\"}"
   },
@@ -158,5 +122,41 @@
   {
     "at": "2026-12-12T08:16:02.748Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1709849820929362\"}"
+  },
+  {
+    "at": "2026-12-12T08:20:15.235Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153260215140193 ()"
+  },
+  {
+    "at": "2026-12-12T08:20:20.988Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4261572493973590\"}"
+  },
+  {
+    "at": "2026-12-12T08:20:24.001Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133779451459930 ()"
+  },
+  {
+    "at": "2026-12-12T08:20:29.680Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2409442576260462\"}"
+  },
+  {
+    "at": "2026-12-12T08:21:01.906Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153260503140193 ()"
+  },
+  {
+    "at": "2026-12-12T08:21:08.800Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1887027862295412\"}"
+  },
+  {
+    "at": "2026-12-12T08:21:14.466Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133779745459930 ()"
+  },
+  {
+    "at": "2026-12-12T08:21:20.948Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29136612029367593\"}"
+  },
+  {
+    "at": "2026-12-12T08:22:26.717Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
