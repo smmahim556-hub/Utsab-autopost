@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-12T11:14:06.603Z",
-    "text": "mirror: 872606492607357_122153291265140193 (video) -> Digital 2276980492881065"
-  },
-  {
-    "at": "2026-12-12T11:15:55.374Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T11:31:32.275Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T11:34:03.577Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153292861140193\"}"
-  },
-  {
     "at": "2026-12-12T11:34:11.351Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133811689459930\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-12T13:07:00.469Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1300324225644168\"}"
+  },
+  {
+    "at": "2026-12-12T13:09:53.766Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153303355140193 (https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide)"
+  },
+  {
+    "at": "2026-12-12T13:10:00.537Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2403647293780907\"}"
+  },
+  {
+    "at": "2026-12-12T13:10:08.584Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133829611459930 (https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide)"
+  },
+  {
+    "at": "2026-12-12T13:10:15.275Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2397602734329141\"}"
   }
 ]
