@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-12T07:40:29.431Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3758988504257585\"}"
-  },
-  {
     "at": "2026-12-12T07:44:44.702Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153254167140193 (https://utsabtv.com/houthis-warn-riyadh-jeddah-residents-evacuate-ahead-attacks)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-12T08:31:01.917Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1676662653912997\"}"
+  },
+  {
+    "at": "2026-12-12T08:38:04.804Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
