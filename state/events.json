@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-12T08:24:39.159Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153261079140193 ()"
-  },
-  {
-    "at": "2026-12-12T08:24:44.968Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2335585550645729\"}"
-  },
-  {
-    "at": "2026-12-12T08:24:49.340Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133780411459930 ()"
-  },
-  {
-    "at": "2026-12-12T08:24:56.476Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2310209196508429\"}"
-  },
-  {
     "at": "2026-12-12T08:30:34.223Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153261811140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-12T09:26:20.824Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T09:27:55.008Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153280177140193 (https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science)"
+  },
+  {
+    "at": "2026-12-12T09:28:00.704Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1027375937080039\"}"
+  },
+  {
+    "at": "2026-12-12T09:28:06.121Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133792369459930 (https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science)"
+  },
+  {
+    "at": "2026-12-12T09:28:12.013Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2175073473112216\"}"
   }
 ]
