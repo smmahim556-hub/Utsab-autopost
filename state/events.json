@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-12T09:00:46.201Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133786099459930 ()"
-  },
-  {
     "at": "2026-12-12T09:00:52.038Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1870587710646668\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-12T10:02:40.291Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122133796809459930 https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science"
+  },
+  {
+    "at": "2026-12-12T10:14:27.773Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
