@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-12T10:02:27.640Z",
-    "text": "album on Page 872606492607357: 872606492607357_122153283087140193 https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science"
-  },
-  {
-    "at": "2026-12-12T10:02:40.291Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122133796809459930 https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science"
-  },
-  {
-    "at": "2026-12-12T10:14:27.773Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-12T10:22:46.886Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153285037140193 ()"
-  },
-  {
-    "at": "2026-12-12T10:22:53.340Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1865790157792752\"}"
-  },
-  {
-    "at": "2026-12-12T10:22:57.248Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133799863459930 ()"
-  },
-  {
     "at": "2026-12-12T10:23:03.871Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1822361618822384\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-12T11:34:11.351Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133811689459930\"}"
+  },
+  {
+    "at": "2026-12-12T11:36:02.040Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153293281140193 ()"
+  },
+  {
+    "at": "2026-12-12T11:36:08.582Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1122504467506857\"}"
+  },
+  {
+    "at": "2026-12-12T11:36:11.302Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133812361459930 ()"
+  },
+  {
+    "at": "2026-12-12T11:36:17.474Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1179533651600133\"}"
+  },
+  {
+    "at": "2026-12-12T11:36:21.285Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121853167533116 ()"
+  },
+  {
+    "at": "2026-12-12T11:36:26.930Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1728280425664226\"}"
   }
 ]
