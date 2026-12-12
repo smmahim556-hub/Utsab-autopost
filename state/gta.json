@@ -275,16 +275,22 @@
     "1406430145892267": "982779988028470"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-12-news",
+   "at": "2026-12-12T06:53:11.430Z",
+   "kind": "news",
+   "head": "জিটিএ সিক্সে ডিএসএলআর ক্যামেরা গেমের ভেতরেই প্রফেশনাল ফটোগ্রাফি",
+   "ids": {
+    "872606492607357": "1169599045619414",
+    "1276101408920358": "4495095713968281",
+    "1406430145892267": "4912304722388991"
+   },
+   "sources": []
   }
  ],
- "offset": 919.2946950000005,
+ "offset": 1215.2946950000005,
  "log": [
-  "2026-12-06T14:59:50.975Z reel 1493950966285489 on 1276101408920358",
-  "2026-12-06T14:59:59.772Z reel 29229482310077986 on 1406430145892267",
-  "2026-12-07T06:52:36.382Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-07T06:52:36.524Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-07T06:52:36.653Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-07T06:52:36.750Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-07T06:52:40.278Z news: জিটিএ সিক্সের গেমপ্লে নিয়ে বিতর্ক / চীনে নিষিদ্ধ গেমের পতাকায় তোলপাড় (gemini-3.1-flash-lite)",
   "2026-12-07T06:53:38.930Z reel 2194385155290535 on 872606492607357",
   "2026-12-07T06:53:48.628Z reel 2405648880217307 on 1276101408920358",
@@ -338,6 +344,12 @@
   "2026-12-11T14:53:00.266Z fact: জিটিএ সিক্সের মিউজিক নিয়ে / অবিশ্বাস্য এক রেকর্ড (gemini-3-flash-preview)",
   "2026-12-11T14:53:58.024Z reel 1670304734020298 on 872606492607357",
   "2026-12-11T14:54:05.930Z reel 1773935713704689 on 1276101408920358",
-  "2026-12-11T14:54:14.516Z reel 982779988028470 on 1406430145892267"
+  "2026-12-11T14:54:14.516Z reel 982779988028470 on 1406430145892267",
+  "2026-12-12T06:51:14.084Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-12T06:51:14.189Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-12T06:51:40.246Z news: জিটিএ সিক্সে ডিএসএলআর ক্যামেরা / গেমের ভেতরেই প্রফেশনাল ফটোগ্রাফি (gemini-3-flash-preview)",
+  "2026-12-12T06:52:52.615Z reel 1169599045619414 on 872606492607357",
+  "2026-12-12T06:53:02.078Z reel 4495095713968281 on 1276101408920358",
+  "2026-12-12T06:53:11.430Z reel 4912304722388991 on 1406430145892267"
  ]
 }

@@ -1,49 +1,49 @@
 {
- "head1": "জিটিএ সিক্সের বিশ্বজয়",
- "head2": "গেম অ্যাওয়ার্ডসে ইতিহাস সৃষ্টি",
- "caption": "দ্য গেম অ্যাওয়ার্ডস ২০২৬-এ বাজিমাত করলো জিটিএ সিক্স। গেম অফ দ্য ইয়ারসহ মোট ৮টি পুরস্কার জিতে সব রেকর্ড ভেঙে দিলো রকস্টার গেমস।",
+ "head1": "জিটিএ সিক্সে ডিএসএলআর ক্যামেরা",
+ "head2": "গেমের ভেতরেই প্রফেশনাল ফটোগ্রাফি",
+ "caption": "জিটিএ সিক্স গেমারদের জন্য বড় চমক! এখন গেমের ভেতরেই ব্যবহার করা যাবে অফিশিয়াল ডিএসএলআর ক্যামেরা।",
  "lines": [
   {
-   "say": "দ্য গেম অ্যাওয়ার্ডস দুই হাজার ছাব্বিশের মঞ্চে ইতিহাস গড়লো বহুল প্রতীক্ষিত গেম জিটিএ সিক্স।",
-   "sub": "গেম অ্যাওয়ার্ডসে জিটিএ সিক্সের ইতিহাস"
+   "say": "জিটিএ সিক্স গেমারদের জন্য যুক্ত হলো নতুন একটি ফিচার।",
+   "sub": "জিটিএ সিক্সে নতুন ফিচার"
   },
   {
-   "say": "আসরের সর্বোচ্চ সম্মান গেম অফ দ্য ইয়ার পুরস্কার জিতে নিয়েছে রকস্টার গেমসের এই সৃষ্টি।",
-   "sub": "জিতলো গেম অফ দ্য ইয়ার পুরস্কার"
+   "say": "এখন থেকে গেমের ভেতরেই অফিশিয়াল ডিএসএলআর ক্যামেরা ব্যবহার করা যাবে।",
+   "sub": "গেমের ভেতরে ডিএসএলআর ক্যামেরা"
   },
   {
-   "say": "শুধু তাই নয়, এক রাতেই গেম অফ দ্য ইয়ারসহ মোট আটটি ভিন্ন বিভাগে পুরস্কার জিতেছে গেমটি।",
-   "sub": "এক রাতেই ৮টি পুরস্কার জয়"
+   "say": "পলিগন ডট কমের রিপোর্ট অনুযায়ী, গেমাররা এখন প্রফেশনাল ছবি তুলতে পারবেন।",
+   "sub": "প্রফেশনাল ছবি তোলার সুযোগ"
   },
   {
-   "say": "গেম অ্যাওয়ার্ডসের ইতিহাসে সবচেয়ে বেশি পুরস্কার জয়ের রেকর্ডও এখন জিটিএ সিক্সের দখলে।",
-   "sub": "ভাঙলো গেম অ্যাওয়ার্ডসের সব রেকর্ড"
+   "say": "এই ফিচারের মাধ্যমে গেমের প্রতিটি মুহূর্ত আরও নিখুঁতভাবে ফ্রেমবন্দি করা সম্ভব।",
+   "sub": "নিখুঁতভাবে ফ্রেমবন্দি করার সুবিধা"
   },
   {
-   "say": "গেমটির প্রধান চরিত্র লুসিয়ার কণ্ঠদানকারী মান্নি পেরেজ জিতে নিয়েছেন সেরা পারফরম্যান্সের পুরস্কার।",
-   "sub": "সেরা পারফরম্যান্স লুসিয়া চরিত্রের মান্নির"
+   "say": "ভার্চুয়াল জগতে ফটোগ্রাফি করার এই সুযোগ গেমারদের নতুন অভিজ্ঞতা দেবে।",
+   "sub": "গেমারদের জন্য নতুন অভিজ্ঞতা"
   },
   {
-   "say": "মুক্তির পর মাত্র কয়েক দিনেই গেমটির বিক্রি ছাড়িয়ে গেছে ছয় কোটি কপি।",
-   "sub": "বিক্রি ছাড়ালো ৬ কোটি কপি"
+   "say": "আপনি কি জিটিএ সিক্সে ফটোগ্রাফি করতে আগ্রহী?",
+   "sub": "আপনি কি ফটোগ্রাফি করতে আগ্রহী?"
   },
   {
-   "say": "জিটিএ সিক্সের এই রাজকীয় জয় নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
-   "sub": "আপনার মতামত কমেন্টে জানান"
+   "say": "কমেন্টে আপনার মতামত জানান।",
+   "sub": "কমেন্টে আপনার মতামত জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Fri, 11 Dec 2026)",
-  "- ‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory - Variety (Fri, 11 Dec 2026)",
-  "- Justice: 'We made more music for GTA 6 than all our previous albums combined' - BBC (Fri, 11 Dec 2026)",
-  "- GTA 6 takes home Game of the Year at The Game Awards, surprising no-one - GAMINGbible (Fri, 11 Dec 2026)",
-  "- 'GTA 6' wins Game of the Year in near sweep at The Game Awards - Polygon.com (Fri, 11 Dec 2026)",
-  "- You Are Missing Some Of The Best ‘GTA 6’ Guns, Almost Guaranteed - Forbes (Thu, 10 Dec 2026)",
-  "- The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, Which Should Be Illegal - GameSpot (Fri, 11 Dec 2026)",
-  "- Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound? - Yahoo Finance (Fri, 11 Dec 2026)",
-  "- GTA 6 Wins Best Game Direction at The Game Awards 2026 - IGN (Fri, 11 Dec 2026)",
-  "- How to Play GTA 6 on Your Samsung Smart TV Without a Console - VICE (Thu, 10 Dec 2026)"
+  "- Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine - Kotaku (Fri, 11 Dec 2026)",
+  "- The new villain in GTA 6 is health care - STAT (Fri, 11 Dec 2026)",
+  "- 'GTA 6' on PC update: What we know about when it releases - Mashable (Sat, 12 Dec 2026)",
+  "- I tried playing GTA 6 on the Xbox cloud gaming app on a Samsung TV — here’s how it went - TechRadar (Fri, 11 Dec 2026)",
+  "- GTA 6 has already started teasing what comes after the main story - GAMINGbible (Sat, 12 Dec 2026)",
+  "- Best Console for GTA 6: PS5 $649.99 vs Pro $899.99 - shattered.io (Fri, 11 Dec 2026)",
+  "- Why ‘GTA 6’ Really Won Best Score And Music At The Game Awards - Forbes (Fri, 11 Dec 2026)",
+  "- GTA 6 Is Turning Decade-Old Pop Songs Into Billboard Hits - VICE (Fri, 11 Dec 2026)",
+  "- GTA 6 Post-Credits Scene Explained: What Did Cal See? - SVG (Sat, 12 Dec 2026)",
+  "- What parents need to know about GTA 6 and kids - ABC News - Breaking News, Latest News and Videos (Fri, 11 Dec 2026)"
  ]
 }
