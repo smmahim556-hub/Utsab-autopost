@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-12T07:29:09.202Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1664357455468929\"}"
-  },
-  {
-    "at": "2026-12-12T07:29:21.103Z",
-    "text": "mirror: 872606492607357_122153251881140193 (video) -> Digital 1857843955254812"
-  },
-  {
-    "at": "2026-12-12T07:33:57.194Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T07:40:12.163Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153253495140193 (https://utsabtv.com/president-warns-attempts-political-instability-aiub-convocation)"
-  },
-  {
-    "at": "2026-12-12T07:40:17.815Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3070524063291828\"}"
-  },
-  {
-    "at": "2026-12-12T07:40:23.626Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133771045459930 (https://utsabtv.com/president-warns-attempts-political-instability-aiub-convocation)"
-  },
-  {
     "at": "2026-12-12T07:40:29.431Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3758988504257585\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-12T08:24:56.476Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2310209196508429\"}"
+  },
+  {
+    "at": "2026-12-12T08:30:34.223Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153261811140193 ()"
+  },
+  {
+    "at": "2026-12-12T08:30:40.369Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1199611395890476\"}"
+  },
+  {
+    "at": "2026-12-12T08:30:43.589Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133781077459930 ()"
+  },
+  {
+    "at": "2026-12-12T08:30:51.095Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2201580800475683\"}"
+  },
+  {
+    "at": "2026-12-12T08:30:55.732Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121817593533116 ()"
+  },
+  {
+    "at": "2026-12-12T08:31:01.917Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1676662653912997\"}"
   }
 ]
