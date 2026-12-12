@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-12T04:53:43.262Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153240319140193 ()"
-  },
-  {
-    "at": "2026-12-12T04:53:49.024Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1937840444293894\"}"
-  },
-  {
-    "at": "2026-12-12T04:53:51.695Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133750597459930 ()"
-  },
-  {
-    "at": "2026-12-12T04:53:57.458Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3956192077857216\"}"
-  },
-  {
-    "at": "2026-12-12T04:53:59.453Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-12T04:54:59.393Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-12T06:59:53.001Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2557478528366035\"}"
+  },
+  {
+    "at": "2026-12-12T07:02:11.363Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153249037140193 ()"
+  },
+  {
+    "at": "2026-12-12T07:02:18.248Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1463924695816725\"}"
+  },
+  {
+    "at": "2026-12-12T07:02:21.682Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133764301459930 ()"
+  },
+  {
+    "at": "2026-12-12T07:02:28.541Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1032046699303551\"}"
+  },
+  {
+    "at": "2026-12-12T07:03:58.668Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
