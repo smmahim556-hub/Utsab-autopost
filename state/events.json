@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-12T07:02:28.541Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1032046699303551\"}"
-  },
-  {
-    "at": "2026-12-12T07:03:58.668Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-12T07:07:21.280Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153249631140193 (https://utsabtv.com/ai-driven-cyber-attacks-rising-how-to-stay-safe)"
-  },
-  {
-    "at": "2026-12-12T07:07:27.517Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2084804705521053\"}"
-  },
-  {
     "at": "2026-12-12T07:07:32.811Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133765315459930 (https://utsabtv.com/ai-driven-cyber-attacks-rising-how-to-stay-safe)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-12T08:05:36.234Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T08:08:05.762Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153258871140193 ()"
+  },
+  {
+    "at": "2026-12-12T08:08:11.225Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1889532879056192\"}"
+  },
+  {
+    "at": "2026-12-12T08:08:14.467Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133776139459930 ()"
+  },
+  {
+    "at": "2026-12-12T08:08:20.850Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1958589028851099\"}"
   }
 ]
