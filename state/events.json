@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-12T06:34:52.986Z",
-    "text": "mirror: 872606492607357_122153246199140193 (video) -> Digital 1808658386855160"
-  },
-  {
-    "at": "2026-12-12T06:53:06.619Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153247645140193 (https://utsabtv.com/interpol-bring-osman-hadi-killers-back-law-minister)"
-  },
-  {
-    "at": "2026-12-12T06:53:14.381Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1489937685818152\"}"
-  },
-  {
-    "at": "2026-12-12T06:53:21.419Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133763053459930 (https://utsabtv.com/interpol-bring-osman-hadi-killers-back-law-minister)"
-  },
-  {
     "at": "2026-12-12T06:53:27.572Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1147570574828088\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-12T07:33:57.194Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T07:40:12.163Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153253495140193 (https://utsabtv.com/president-warns-attempts-political-instability-aiub-convocation)"
+  },
+  {
+    "at": "2026-12-12T07:40:17.815Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3070524063291828\"}"
+  },
+  {
+    "at": "2026-12-12T07:40:23.626Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133771045459930 (https://utsabtv.com/president-warns-attempts-political-instability-aiub-convocation)"
+  },
+  {
+    "at": "2026-12-12T07:40:29.431Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3758988504257585\"}"
   }
 ]
