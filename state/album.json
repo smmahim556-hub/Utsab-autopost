@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/netanyahu-pressing-trump-nuclear-strike-iran-pickaxe-mountain",
     "https://utsabtv.com/dhaka-tangail-highway-blockade-10-platoons-bgb-deployed-gazipur",
     "https://utsabtv.com/gold-price-jumps-tk3266-per-bhori-bajus",
     "https://utsabtv.com/bsf-personnel-beaten-tripura-ashabari-vehicle-vandalised",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/pm-tarek-rahman-spends-time-with-children-after-jummah-prayer",
     "https://utsabtv.com/osman-hadi-murder-trial-inkilab-mancha-deadline-december-18",
     "https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science",
-    "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide"
+    "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide",
+    "https://utsabtv.com/bhola-rice-harvest-clash-six-shot-farmer-wrist-severed"
   ],
   "date": "2026-12-12",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science",
-    "1200": "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide"
+    "1200": "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide",
+    "1320": "https://utsabtv.com/bhola-rice-harvest-clash-six-shot-farmer-wrist-severed"
   },
   "failedAt": 1796659266719
 }
