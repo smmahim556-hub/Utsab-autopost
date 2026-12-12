@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-12T09:26:20.824Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T09:27:55.008Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153280177140193 (https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science)"
-  },
-  {
-    "at": "2026-12-12T09:28:00.704Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1027375937080039\"}"
-  },
-  {
-    "at": "2026-12-12T09:28:06.121Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133792369459930 (https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science)"
-  },
-  {
-    "at": "2026-12-12T09:28:12.013Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2175073473112216\"}"
-  },
-  {
-    "at": "2026-12-12T09:32:16.763Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153280639140193 ()"
-  },
-  {
-    "at": "2026-12-12T09:32:21.872Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1678809937066923\"}"
-  },
-  {
-    "at": "2026-12-12T09:32:25.315Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133793071459930 ()"
-  },
-  {
     "at": "2026-12-12T09:32:30.978Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1565050762052786\"}"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-12T11:00:26.164Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T11:04:53.196Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153289999140193 ()"
+  },
+  {
+    "at": "2026-12-12T11:04:58.686Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1471479504497109\"}"
+  },
+  {
+    "at": "2026-12-12T11:05:02.963Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133807225459930 ()"
+  },
+  {
+    "at": "2026-12-12T11:05:09.391Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1890736395702733\"}"
+  },
+  {
+    "at": "2026-12-12T11:05:43.863Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153290245140193 (https://utsabtv.com/salman-muktadir-offloaded-shahjalal-airport-immigration-bangkok-flight)"
+  },
+  {
+    "at": "2026-12-12T11:05:49.528Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1498676592217037\"}"
+  },
+  {
+    "at": "2026-12-12T11:05:55.411Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133807663459930 (https://utsabtv.com/salman-muktadir-offloaded-shahjalal-airport-immigration-bangkok-flight)"
+  },
+  {
+    "at": "2026-12-12T11:06:01.356Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2628338897593709\"}"
   }
 ]
