@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-12T08:53:37.097Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-12T09:00:37.514Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153277117140193 ()"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-12T09:42:47.630Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T09:58:20.604Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
