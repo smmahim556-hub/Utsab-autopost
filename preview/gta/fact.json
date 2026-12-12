@@ -1,41 +1,49 @@
 {
- "head1": "জিটিএ সিক্সের মিউজিক নিয়ে",
- "head2": "অবিশ্বাস্য এক রেকর্ড",
- "caption": "জিটিএ সিক্স গেমের জন্য তৈরি হয়েছে রেকর্ড পরিমাণ মিউজিক। একটি ব্যান্ডের ক্যারিয়ারের সব গানের চেয়েও বেশি গান থাকছে এই গেমে!",
+ "head1": "একটিমাত্র রিভিউতেই ধস!",
+ "head2": "জিটিএ সিক্সের রেকর্ড হাতছাড়া",
+ "caption": "একটিমাত্র মিশ্র রিভিউর কারণে সর্বকালের সেরা মেটাক্রিটিক রেকর্ড হাতছাড়া হলো জিটিএ সিক্সের। এই বিষয়ে আপনার মতামত কী?",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমটি কতটা বিশাল তা এর মিউজিক আয়োজন শুনলেই বোঝা যায়।",
-   "sub": "জিটিএ সিক্সের বিশাল মিউজিক আয়োজন"
+   "say": "ভিডিও গেম দুনিয়ায় নতুন ইতিহাস গড়তে চেয়েছিল বহু প্রতীক্ষিত জিটিএ সিক্স।",
+   "sub": "ইতিহাস গড়তে চেয়েছিল GTA 6"
   },
   {
-   "say": "জনপ্রিয় ব্যান্ড জাস্টিস জানিয়েছে, তারা এই গেমের জন্য অবিশ্বাস্য পরিমাণ গান তৈরি করেছে।",
-   "sub": "ব্যান্ড জাস্টিসের অবিশ্বাস্য মিউজিক কালেকশন"
+   "say": "মুক্তির পরপরই মেটাক্রিটিকে এর রিভিউ স্কোর পৌঁছে যায় অবিশ্বাস্য নিরানব্বই পয়েন্টে।",
+   "sub": "মেটাক্রিটিক স্কোর ছিল ৯৯"
   },
   {
-   "say": "তাদের আগের সব অ্যালবামের মোট গানের চেয়েও বেশি মিউজিক থাকছে শুধু এই একটি গেমে।",
-   "sub": "ক্যারিয়ারের সব অ্যালবামের চেয়েও বেশি গান"
+   "say": "সর্বকালের সেরা রেটিং পাওয়া গেমের খেতাব জেতার একেবারে কাছাকাছি ছিল এটি।",
+   "sub": "ছিল সেরা রেটিংয়ের শীর্ষে"
   },
   {
-   "say": "রকস্টার গেমস প্রতিটি ছোট বিষয়ে কতটা গুরুত্ব দিচ্ছে, এটি তারই বড় প্রমাণ।",
-   "sub": "রকস্টারের নিখুঁত কাজের বড় প্রমাণ"
+   "say": "তবে এই সিংহাসন বেশি সময় টিকতে দিল না একটি মাত্র মিশ্র রিভিউ।",
+   "sub": "রাজত্ব ভাঙল একটি রিভিউ"
   },
   {
-   "say": "গেমটির সাউন্ডট্র্যাক নিয়ে আপনার প্রত্যাশা কেমন? কমেন্টে আমাদের জানান।",
+   "say": "মাত্র একজন গেমিং সমালোচকের কম রেটিংয়ের কারণে অল-টাইম রেকর্ডটি হাতছাড়া হয়ে যায়।",
+   "sub": "হাতছাড়া হলো অল-টাইম রেকর্ড"
+  },
+  {
+   "say": "নিরানব্বই থেকে স্কোর এক পয়েন্ট কমে গিয়ে গেমটি বেশ কিছুটা পিছিয়ে পড়ে।",
+   "sub": "কমে গেল চূড়ান্ত রেটিং"
+  },
+  {
+   "say": "একটিমাত্র রিভিউর কারণে এমন রেকর্ড ভাঙা নিয়ে আপনার কী মতামত, কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
- "model": "gemini-3-flash-preview",
+ "model": "gemini-3.5-flash",
  "sources": [],
  "context": [
   "- The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List) - Variety (Thu, 10 Dec 2026)",
-  "- Justice: 'We made more music for GTA 6 than all our previous albums combined' - BBC (Fri, 11 Dec 2026)",
-  "- Grand Theft Torrent: First Days of the GTA 6 Leak - Bitsight (Thu, 10 Dec 2026)",
-  "- 'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight - Mashable (Wed, 09 Dec 2026)",
-  "- Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound? - Yahoo Finance (Fri, 11 Dec 2026)",
+  "- Dragon Gate Furia GTA 6 Location – How to Get a Free Supercar in Chapter 4 - VICE (Sat, 12 Dec 2026)",
+  "- GTA 6 Permanent Stat Boosts for Both Characters – How to Upgrade Jason and Lucia - VICE (Sat, 12 Dec 2026)",
+  "- 'Grand Theft Auto VI: Original Score' out now: How to listen - Mashable (Fri, 11 Dec 2026)",
+  "- Grand Theft Auto VI - A Vulgar Display Of Power (Review) - The Jimquisition (Thu, 10 Dec 2026)",
+  "- ‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes (Sat, 12 Dec 2026)",
   "- Sources: GTA 6 Online Mode Might Not Arrive Until Summer 2027 - Kotaku (Wed, 09 Dec 2026)",
-  "- Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp (Wed, 09 Dec 2026)",
-  "- Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch - GamesIndustry.biz (Thu, 10 Dec 2026)",
-  "- The new villain in GTA 6 is health care - STAT (Fri, 11 Dec 2026)",
-  "- Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban - Consequence of Sound (Thu, 10 Dec 2026)"
+  "- 5 Best Jason Hairstyles In GTA 6, Ranked - SVG (Fri, 11 Dec 2026)",
+  "- F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards - Motorsport.com (Sat, 12 Dec 2026)",
+  "- GTA 6 - All Wyman's Car Locations (Ultimate Edition Exclusive) - IGN (Fri, 11 Dec 2026)"
  ]
 }
