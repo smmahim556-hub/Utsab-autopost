@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-12T08:12:11.014Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1031483786677400\"}"
-  },
-  {
-    "at": "2026-12-12T08:12:14.028Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133777957459930 ()"
-  },
-  {
-    "at": "2026-12-12T08:12:19.314Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2586931115165431\"}"
-  },
-  {
-    "at": "2026-12-12T08:15:47.783Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153259765140193 ()"
-  },
-  {
-    "at": "2026-12-12T08:15:53.391Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"29667676946186967\"}"
-  },
-  {
-    "at": "2026-12-12T08:15:56.440Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133778863459930 ()"
-  },
-  {
-    "at": "2026-12-12T08:16:02.748Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1709849820929362\"}"
-  },
-  {
     "at": "2026-12-12T08:20:15.235Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153260215140193 ()"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-12T09:03:50.098Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1902759867426681\"}"
+  },
+  {
+    "at": "2026-12-12T09:08:26.187Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1208316728547680\"}"
+  },
+  {
+    "at": "2026-12-12T09:08:31.746Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2098658844172070\"}"
+  },
+  {
+    "at": "2026-12-12T09:09:40.163Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T09:10:30.866Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153278569140193 (https://utsabtv.com/serbia-defense-factory-explosion-belgrade-baric-300-injured)"
+  },
+  {
+    "at": "2026-12-12T09:10:36.968Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1128860573305897\"}"
+  },
+  {
+    "at": "2026-12-12T09:10:41.719Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133788961459930 (https://utsabtv.com/serbia-defense-factory-explosion-belgrade-baric-300-injured)"
+  },
+  {
+    "at": "2026-12-12T09:10:47.435Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2441968999875418\"}"
   }
 ]
