@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-12T09:10:47.435Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2441968999875418\"}"
-  },
-  {
-    "at": "2026-12-12T09:16:13.521Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153279073140193 (https://utsabtv.com/anthropic-raises-risk-assessment-model-7-delays-next-training-january)"
-  },
-  {
-    "at": "2026-12-12T09:16:19.417Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1169980772066709\"}"
-  },
-  {
     "at": "2026-12-12T09:16:25.481Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133790545459930 (https://utsabtv.com/anthropic-raises-risk-assessment-model-7-delays-next-training-january)"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-12T10:42:45.555Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2363553944467561\"}"
+  },
+  {
+    "at": "2026-12-12T10:43:47.137Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1177860661268905\"}"
+  },
+  {
+    "at": "2026-12-12T10:43:54.360Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2347479389429808\"}"
+  },
+  {
+    "at": "2026-12-12T10:45:02.059Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
