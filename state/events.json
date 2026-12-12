@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-12T09:42:47.630Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T09:58:20.604Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-12T10:02:27.640Z",
     "text": "album on Page 872606492607357: 872606492607357_122153283087140193 https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-12T11:31:32.275Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T11:34:03.577Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153292861140193\"}"
+  },
+  {
+    "at": "2026-12-12T11:34:11.351Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133811689459930\"}"
   }
 ]
