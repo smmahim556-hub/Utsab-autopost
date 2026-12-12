@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-12T09:03:34.878Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153277873140193 ()"
-  },
-  {
-    "at": "2026-12-12T09:03:40.825Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1475814430657057\"}"
-  },
-  {
-    "at": "2026-12-12T09:03:43.713Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133787317459930 ()"
-  },
-  {
-    "at": "2026-12-12T09:03:50.098Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1902759867426681\"}"
-  },
-  {
-    "at": "2026-12-12T09:08:26.187Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1208316728547680\"}"
-  },
-  {
-    "at": "2026-12-12T09:08:31.746Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2098658844172070\"}"
-  },
-  {
     "at": "2026-12-12T09:09:40.163Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-12T10:29:11.527Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-12T10:33:41.780Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153286081140193 ()"
+  },
+  {
+    "at": "2026-12-12T10:33:48.174Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1161946516705509\"}"
+  },
+  {
+    "at": "2026-12-12T10:33:51.781Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133801483459930 ()"
+  },
+  {
+    "at": "2026-12-12T10:33:57.591Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4511897342395041\"}"
+  },
+  {
+    "at": "2026-12-12T10:34:01.216Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122121839541533116 ()"
+  },
+  {
+    "at": "2026-12-12T10:34:06.722Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2285061415777641\"}"
   }
 ]
