@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-12T09:09:40.163Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-12T09:10:30.866Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153278569140193 (https://utsabtv.com/serbia-defense-factory-explosion-belgrade-baric-300-injured)"
-  },
-  {
-    "at": "2026-12-12T09:10:36.968Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1128860573305897\"}"
-  },
-  {
-    "at": "2026-12-12T09:10:41.719Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133788961459930 (https://utsabtv.com/serbia-defense-factory-explosion-belgrade-baric-300-injured)"
-  },
-  {
     "at": "2026-12-12T09:10:47.435Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2441968999875418\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-12T10:34:06.722Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2285061415777641\"}"
+  },
+  {
+    "at": "2026-12-12T10:42:27.284Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153287227140193 (https://utsabtv.com/bnp-vice-chairman-rabeya-chowdhury-dies-85)"
+  },
+  {
+    "at": "2026-12-12T10:42:33.209Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1162895942898909\"}"
+  },
+  {
+    "at": "2026-12-12T10:42:39.501Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133802665459930 (https://utsabtv.com/bnp-vice-chairman-rabeya-chowdhury-dies-85)"
+  },
+  {
+    "at": "2026-12-12T10:42:45.555Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2363553944467561\"}"
   }
 ]
