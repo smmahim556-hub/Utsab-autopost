@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-12T13:00:56.865Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122133825993459930 ()"
-  },
-  {
-    "at": "2026-12-12T13:01:02.569Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4807330772877739\"}"
-  },
-  {
     "at": "2026-12-12T13:05:11.447Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153302239140193 (https://utsabtv.com/serbia-weapons-factory-explosion-casualties-over-1000-baric)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-12T14:40:47.475Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"30051608081112029\"}"
+  },
+  {
+    "at": "2026-12-12T15:02:12.274Z",
+    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153315121140193\"}"
+  },
+  {
+    "at": "2026-12-12T15:02:20.567Z",
+    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122133850941459930\"}"
   }
 ]
