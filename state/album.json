@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/tahseef-death-evidence-against-friend-dwip-bar-girl-disha-arrested",
     "https://utsabtv.com/netanyahu-pressing-trump-nuclear-strike-iran-pickaxe-mountain",
     "https://utsabtv.com/dhaka-tangail-highway-blockade-10-platoons-bgb-deployed-gazipur",
     "https://utsabtv.com/gold-price-jumps-tk3266-per-bhori-bajus",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/netanyahu-ousted-gadi-eisenkot-new-prime-minister-israel",
     "https://utsabtv.com/pm-tarek-rahman-spends-time-with-children-after-jummah-prayer",
     "https://utsabtv.com/osman-hadi-murder-trial-inkilab-mancha-deadline-december-18",
-    "https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science"
+    "https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science",
+    "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide"
   ],
   "date": "2026-12-12",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science"
+    "960": "https://utsabtv.com/australia-research-funding-cuts-myefo-800-million-academy-science",
+    "1200": "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide"
   },
   "failedAt": 1796659266719
 }
