@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-13T08:44:05.535Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3084076025279699\"}"
-  },
-  {
-    "at": "2026-12-13T08:44:10.212Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134016871459930 ()"
-  },
-  {
-    "at": "2026-12-13T08:44:16.647Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1850597142758398\"}"
-  },
-  {
-    "at": "2026-12-13T08:49:12.258Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-13T08:53:54.021Z",
     "text": "mirror: 872606492607357_122153415255140193 (video) -> Digital 2094904091209967"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-13T10:14:04.837Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2253595459365969\"}"
+  },
+  {
+    "at": "2026-12-13T10:19:42.407Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153423331140193 (https://utsabtv.com/bus-service-khulna-dhaka-via-padma-bridge-resumes)"
+  },
+  {
+    "at": "2026-12-13T10:19:49.031Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3031286460553611\"}"
+  },
+  {
+    "at": "2026-12-13T10:19:55.880Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134036269459930 (https://utsabtv.com/bus-service-khulna-dhaka-via-padma-bridge-resumes)"
+  },
+  {
+    "at": "2026-12-13T10:20:03.825Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1172671695346111\"}"
   }
 ]
