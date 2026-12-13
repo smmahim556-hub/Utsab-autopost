@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-13T17:42:04.981Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1559186256269411\"}"
-  },
-  {
     "at": "2026-12-13T17:44:37.077Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153476017140193 (https://utsabtv.com/west-bengal-coal-mine-blast-one-dead-60-workers-trapped-chinakuri)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-13T18:20:05.012Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1687094966125367\"}"
+  },
+  {
+    "at": "2026-12-13T18:46:12.154Z",
+    "text": "missing FAILED: fetch failed"
   }
 ]
