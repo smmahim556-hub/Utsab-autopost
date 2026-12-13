@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-13T05:04:44.287Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:06:16.838Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:06:58.514Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:07:56.336Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:08:59.043Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:09:23.112Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153395233140193 (https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum)"
-  },
-  {
-    "at": "2026-12-13T05:09:29.264Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2141018319880880\"}"
-  },
-  {
     "at": "2026-12-13T05:09:36.488Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122133986355459930 (https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum)"
   },
@@ -157,6 +129,34 @@
   },
   {
     "at": "2026-12-13T05:33:56.429Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-13T05:35:24.629Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153398053140193 ()"
+  },
+  {
+    "at": "2026-12-13T05:35:31.682Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1201640969091490\"}"
+  },
+  {
+    "at": "2026-12-13T05:35:36.751Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133988755459930 ()"
+  },
+  {
+    "at": "2026-12-13T05:35:44.227Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2215692899316848\"}"
+  },
+  {
+    "at": "2026-12-13T05:35:48.537Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122046493533116 ()"
+  },
+  {
+    "at": "2026-12-13T05:35:55.083Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1803122407431302\"}"
+  },
+  {
+    "at": "2026-12-13T05:35:55.222Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
