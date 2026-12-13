@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-13T10:09:48.993Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29329186473389827\"}"
-  },
-  {
-    "at": "2026-12-13T10:12:33.795Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153422161140193 ()"
-  },
-  {
-    "at": "2026-12-13T10:12:39.745Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2418483698961813\"}"
-  },
-  {
-    "at": "2026-12-13T10:12:43.606Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134034769459930 ()"
-  },
-  {
     "at": "2026-12-13T10:12:49.836Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2287566201804725\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-13T11:26:31.195Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-13T11:30:10.704Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153429523140193 (https://utsabtv.com/shariatpur-jazira-clashes-cocktail-explosions-bnp-office-arson)"
+  },
+  {
+    "at": "2026-12-13T11:30:18.633Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1876488713696435\"}"
+  },
+  {
+    "at": "2026-12-13T11:30:27.183Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134047171459930 (https://utsabtv.com/shariatpur-jazira-clashes-cocktail-explosions-bnp-office-arson)"
+  },
+  {
+    "at": "2026-12-13T11:30:34.119Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1734055094798611\"}"
   }
 ]
