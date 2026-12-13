@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-13T04:33:24.554Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T04:34:24.165Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T04:35:11.259Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T04:36:18.806Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T04:37:30.636Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-13T04:38:14.276Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-13T05:07:56.336Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-13T05:08:59.043Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-13T05:09:23.112Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153395233140193 (https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum)"
+  },
+  {
+    "at": "2026-12-13T05:09:29.264Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2141018319880880\"}"
+  },
+  {
+    "at": "2026-12-13T05:09:36.488Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133986355459930 (https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum)"
+  },
+  {
+    "at": "2026-12-13T05:09:42.382Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1897099884781260\"}"
   }
 ]
