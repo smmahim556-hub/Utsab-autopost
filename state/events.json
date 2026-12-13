@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-13T09:08:23.767Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1210672461301836\"}"
-  },
-  {
-    "at": "2026-12-13T09:08:29.127Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1050029521477919\"}"
-  },
-  {
-    "at": "2026-12-13T09:20:21.960Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-13T09:36:31.119Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-13T09:41:38.994Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153418867140193 ()"
-  },
-  {
     "at": "2026-12-13T09:41:44.843Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1183388530847053\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-13T10:30:46.249Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1729182228565141\"}"
+  },
+  {
+    "at": "2026-12-13T10:39:59.110Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-13T10:40:22.598Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153425107140193 (https://utsabtv.com/dhaka-barishal-highway-pickup-petrol-bomb-attack-driver-helper-burnt)"
+  },
+  {
+    "at": "2026-12-13T10:40:29.077Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1149718321156420\"}"
+  },
+  {
+    "at": "2026-12-13T10:40:34.311Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134039617459930 (https://utsabtv.com/dhaka-barishal-highway-pickup-petrol-bomb-attack-driver-helper-burnt)"
+  },
+  {
+    "at": "2026-12-13T10:40:40.664Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1740763818060023\"}"
   }
 ]
