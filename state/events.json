@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-13T10:06:20.395Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1723635225837193\"}"
-  },
-  {
-    "at": "2026-12-13T10:06:27.888Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134033293459930 (https://utsabtv.com/fishing-boat-sinks-trawler-collision-bay-of-bengal-kutubdia-one-dead-eight-missing)"
-  },
-  {
-    "at": "2026-12-13T10:06:36.419Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1880378166293950\"}"
-  },
-  {
-    "at": "2026-12-13T10:08:37.721Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-13T10:09:29.620Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153421597140193 (https://utsabtv.com/cocktail-explosion-outside-home-ministry-gate-secretariat)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-13T10:45:06.314Z",
     "text": "mirror: 872606492607357_122153425809140193 (video) -> Digital 1833101822150855"
+  },
+  {
+    "at": "2026-12-13T10:46:18.574Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153426217140193 (https://utsabtv.com/tel-aviv-violent-protests-netanyahu-supporters-block-ayalon-highway-30-arrested)"
+  },
+  {
+    "at": "2026-12-13T10:46:25.553Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1158000903694221\"}"
+  },
+  {
+    "at": "2026-12-13T10:46:32.439Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134041015459930 (https://utsabtv.com/tel-aviv-violent-protests-netanyahu-supporters-block-ayalon-highway-30-arrested)"
+  },
+  {
+    "at": "2026-12-13T10:46:39.495Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1638398048084277\"}"
   }
 ]
