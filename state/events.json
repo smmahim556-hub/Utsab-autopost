@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-13T05:43:52.845Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:44:47.505Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:49:09.078Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:49:53.208Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-13T05:50:52.645Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-13T08:03:26.762Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-13T08:10:56.863Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153411565140193 ()"
+  },
+  {
+    "at": "2026-12-13T08:11:02.753Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4799284656968981\"}"
+  },
+  {
+    "at": "2026-12-13T08:11:06.266Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134010307459930 ()"
+  },
+  {
+    "at": "2026-12-13T08:11:11.937Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1036611848789432\"}"
   }
 ]
