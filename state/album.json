@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/bsf-personnel-beaten-tripura-ashabari-vehicle-vandalised",
     "https://utsabtv.com/prime-minister-tarek-rahman-visit-turkey-cop31-climate-conference",
     "https://utsabtv.com/prime-minister-attends-bangladesh-solar-expo-2026-inauguration",
     "https://utsabtv.com/gazipur-highway-blockade-police-teargas-sound-grenades-garment-workers",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide",
     "https://utsabtv.com/bhola-rice-harvest-clash-six-shot-farmer-wrist-severed",
     "https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum",
-    "https://utsabtv.com/putin-sarmat-icbm-deployed-35000-km-range-claim"
+    "https://utsabtv.com/putin-sarmat-icbm-deployed-35000-km-range-claim",
+    "https://utsabtv.com/former-deputy-press-secretary-sakhawat-mun-sent-jail"
   ],
   "date": "2026-12-13",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum",
-    "1200": "https://utsabtv.com/putin-sarmat-icbm-deployed-35000-km-range-claim"
+    "1200": "https://utsabtv.com/putin-sarmat-icbm-deployed-35000-km-range-claim",
+    "1320": "https://utsabtv.com/former-deputy-press-secretary-sakhawat-mun-sent-jail"
   },
   "failedAt": 1796659266719
 }
