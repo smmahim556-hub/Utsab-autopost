@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-13T10:46:39.495Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1638398048084277\"}"
-  },
-  {
-    "at": "2026-12-13T10:55:31.102Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-13T11:10:39.262Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-13T11:26:31.195Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-13T11:30:10.704Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153429523140193 (https://utsabtv.com/shariatpur-jazira-clashes-cocktail-explosions-bnp-office-arson)"
-  },
-  {
-    "at": "2026-12-13T11:30:18.633Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1876488713696435\"}"
-  },
-  {
     "at": "2026-12-13T11:30:27.183Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134047171459930 (https://utsabtv.com/shariatpur-jazira-clashes-cocktail-explosions-bnp-office-arson)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-13T12:13:51.924Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1003865725696651\"}"
+  },
+  {
+    "at": "2026-12-13T12:46:25.894Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153438565140193 ()"
+  },
+  {
+    "at": "2026-12-13T12:46:35.575Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1921917002274721\"}"
+  },
+  {
+    "at": "2026-12-13T12:46:41.600Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134059027459930 ()"
+  },
+  {
+    "at": "2026-12-13T12:46:51.662Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1111060398647753\"}"
+  },
+  {
+    "at": "2026-12-13T12:46:56.528Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122125633533116 ()"
+  },
+  {
+    "at": "2026-12-13T12:47:04.297Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2115126685788084\"}"
   }
 ]
