@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-13T08:11:02.753Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4799284656968981\"}"
-  },
-  {
-    "at": "2026-12-13T08:11:06.266Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134010307459930 ()"
-  },
-  {
-    "at": "2026-12-13T08:11:11.937Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1036611848789432\"}"
-  },
-  {
-    "at": "2026-12-13T08:18:52.302Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-13T08:34:06.966Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-13T08:38:56.288Z",
     "text": "mirror: 872606492607357_122153413251140193 (video) -> Digital 1192899779906464"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-13T10:06:36.419Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1880378166293950\"}"
+  },
+  {
+    "at": "2026-12-13T10:08:37.721Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-13T10:09:29.620Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153421597140193 (https://utsabtv.com/cocktail-explosion-outside-home-ministry-gate-secretariat)"
+  },
+  {
+    "at": "2026-12-13T10:09:36.095Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"27373136119050646\"}"
+  },
+  {
+    "at": "2026-12-13T10:09:42.170Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134034163459930 (https://utsabtv.com/cocktail-explosion-outside-home-ministry-gate-secretariat)"
+  },
+  {
+    "at": "2026-12-13T10:09:48.993Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29329186473389827\"}"
   }
 ]
