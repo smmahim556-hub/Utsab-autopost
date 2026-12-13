@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-13T11:54:23.481Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3400702220113166\"}"
-  },
-  {
-    "at": "2026-12-13T11:54:26.634Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134051617459930 ()"
-  },
-  {
-    "at": "2026-12-13T11:54:32.988Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1983379423036706\"}"
-  },
-  {
-    "at": "2026-12-13T11:57:24.339Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-13T11:59:04.159Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153433345140193 (https://utsabtv.com/geminid-meteor-shower-today-green-fireballs-december-2026)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-13T14:02:59.165Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1526007539424111\"}"
+  },
+  {
+    "at": "2026-12-13T14:16:31.912Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153459511140193 ()"
+  },
+  {
+    "at": "2026-12-13T14:16:38.655Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1148535011406579\"}"
+  },
+  {
+    "at": "2026-12-13T14:16:42.494Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134071999459930 ()"
+  },
+  {
+    "at": "2026-12-13T14:16:48.328Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1513203497407860\"}"
   }
 ]
