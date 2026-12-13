@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-13T10:09:42.170Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134034163459930 (https://utsabtv.com/cocktail-explosion-outside-home-ministry-gate-secretariat)"
-  },
-  {
     "at": "2026-12-13T10:09:48.993Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29329186473389827\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-13T11:10:39.262Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-13T11:26:31.195Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
