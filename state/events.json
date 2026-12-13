@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-13T14:02:52.784Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134070307459930 ()"
+  },
+  {
+    "at": "2026-12-13T14:02:59.165Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1526007539424111\"}"
+  },
+  {
     "at": "2026-12-13T14:16:31.912Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153459511140193 ()"
   },
@@ -144,19 +152,11 @@
     "text": "album on Page 1276101408920358: 1276101408920358_122134087917459930 https://utsabtv.com/former-deputy-press-secretary-sakhawat-mun-sent-jail"
   },
   {
-    "at": "2026-12-13T16:02:41.150Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153469321140193 ()"
+    "at": "2026-12-13T16:06:04.866Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153469615140193\"}"
   },
   {
-    "at": "2026-12-13T16:02:46.713Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1204794085541901\"}"
-  },
-  {
-    "at": "2026-12-13T16:02:50.087Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134088511459930 ()"
-  },
-  {
-    "at": "2026-12-13T16:02:56.366Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2354092448523060\"}"
+    "at": "2026-12-13T16:06:13.291Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134089129459930\"}"
   }
 ]
