@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-13T05:25:59.357Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:26:52.309Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:27:45.684Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-13T05:28:47.721Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-13T05:29:09.723Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153397321140193 (https://utsabtv.com/padma-meghna-launch-collisions-25-injured-dense-fog)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-13T05:58:51.773Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-13T06:07:01.974Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153400399140193 ()"
+  },
+  {
+    "at": "2026-12-13T06:07:09.888Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1477211490548264\"}"
+  },
+  {
+    "at": "2026-12-13T06:07:14.584Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122133992631459930 ()"
+  },
+  {
+    "at": "2026-12-13T06:07:21.981Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1166281292964145\"}"
   }
 ]
