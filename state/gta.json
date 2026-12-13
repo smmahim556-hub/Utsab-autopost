@@ -311,16 +311,22 @@
     "1406430145892267": "1028463233656008"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-13-fact",
+   "at": "2026-12-13T14:53:36.432Z",
+   "kind": "fact",
+   "head": "জিটিএ সিক্সের অদ্ভুত ভিলেন গ্যাংস্টার নয়, বরং স্বাস্থ্যসেবা",
+   "ids": {
+    "872606492607357": "981680951486611",
+    "1276101408920358": "3071528406531157",
+    "1406430145892267": "1303598098633240"
+   },
+   "sources": []
   }
  ],
- "offset": 503.7536340000006,
+ "offset": 836.7536340000006,
  "log": [
-  "2026-12-07T14:52:07.851Z error: no script",
-  "2026-12-08T06:51:04.729Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-08T06:51:04.842Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-08T06:51:04.957Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-08T06:51:13.075Z news: জিটিএ সিক্সের অবিশ্বাস্য আয় / ছাড়িয়ে গেল ৫ বিলিয়ন ডলার (gemini-3-flash-preview)",
-  "2026-12-08T06:52:36.144Z reel 2172264393394277 on 872606492607357",
   "2026-12-08T06:52:46.357Z reel 1152426927425469 on 1276101408920358",
   "2026-12-08T06:52:54.624Z reel 1189761296758776 on 1406430145892267",
   "2026-12-08T14:51:42.714Z fact: জিটিএ সিক্সে চরিত্ররা এত রাগী কেন? / রহস্য উন্মোচন করলেন রকস্টার প্রধান (gemini-3.5-flash)",
@@ -374,6 +380,12 @@
   "2026-12-13T06:52:07.388Z news: জিটিএ সিক্স অনলাইন নিয়ে দুঃসংবাদ / আগে আসছে স্টোরি মোড এক্সপানশন (gemini-3-flash-preview)",
   "2026-12-13T06:53:19.595Z reel 1033590722471140 on 872606492607357",
   "2026-12-13T06:53:28.391Z reel 1170121229162009 on 1276101408920358",
-  "2026-12-13T06:53:36.572Z reel 1028463233656008 on 1406430145892267"
+  "2026-12-13T06:53:36.572Z reel 1028463233656008 on 1406430145892267",
+  "2026-12-13T14:51:53.208Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-13T14:51:53.288Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-13T14:52:01.348Z fact: জিটিএ সিক্সের অদ্ভুত ভিলেন / গ্যাংস্টার নয়, বরং স্বাস্থ্যসেবা (gemini-3-flash-preview)",
+  "2026-12-13T14:53:06.860Z reel 981680951486611 on 872606492607357",
+  "2026-12-13T14:53:20.188Z reel 3071528406531157 on 1276101408920358",
+  "2026-12-13T14:53:36.431Z reel 1303598098633240 on 1406430145892267"
  ]
 }
