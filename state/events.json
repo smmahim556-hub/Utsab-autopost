@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-13T02:02:14.152Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1708772440879128\"}"
-  },
-  {
     "at": "2026-12-13T02:52:08.084Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153367519140193 ()"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-13T03:53:38.638Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-13T03:55:00.896Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
