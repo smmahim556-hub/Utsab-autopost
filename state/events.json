@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:10:59.837Z",
-    "text": "story on Page 872606492607357 FAILED: Graph 872606492607357/photo_stories: {\"message\":\"Service temporarily unavailable\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":2,\"error_subcode\":1363141,\"error_user_title\":\"Story Creation Failed\",\"error_user_msg\":\"Story creation failed, please retry the request\",\"fbtrace_id\":\"AHbnOnztboYA1aj2251HRko\"}"
-  },
-  {
-    "at": "2026-12-14T06:11:26.339Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AzXF0lf1SRZz0i4iJu6PlZe\"}"
-  },
-  {
     "at": "2026-12-14T06:12:07.837Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134183923459930 (https://utsabtv.com/rangpur-businessmen-berobi-students-clash-15-injured-lalbagh)"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-14T06:35:28.649Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:36:34.846Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:36:35.158Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
