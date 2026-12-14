@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-14T17:55:22.262Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1179504311726781\"}"
-  },
-  {
     "at": "2026-12-14T17:55:28.322Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134333779459930 (https://utsabtv.com/moving-bus-set-on-fire-badda-dhaka-no-casualties)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-14T19:23:43.856Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1030221899510334\"}"
+  },
+  {
+    "at": "2026-12-14T19:36:45.588Z",
+    "text": "missing FAILED: fetch failed"
   }
 ]
