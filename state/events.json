@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T09:43:25.785Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1996734548181798\"}"
-  },
-  {
-    "at": "2026-12-14T09:43:32.214Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134222161459930 (https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link)"
-  },
-  {
     "at": "2026-12-14T09:43:38.404Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1704832094641418\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-14T11:30:01.372Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-14T11:32:44.565Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153558217140193\"}"
+  },
+  {
+    "at": "2026-12-14T11:32:51.812Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134242849459930\"}"
   }
 ]
