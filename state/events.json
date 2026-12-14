@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-14T07:08:08.017Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-14T07:08:08.321Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-14T08:29:05.980Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1706912211448278\"}"
+  },
+  {
+    "at": "2026-12-14T08:36:39.814Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
