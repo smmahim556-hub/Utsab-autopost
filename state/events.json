@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-14T16:07:38.053Z",
-    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153587179140193\"}"
-  },
-  {
-    "at": "2026-12-14T16:07:43.176Z",
-    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134305687459930\"}"
-  },
-  {
-    "at": "2026-12-14T16:28:34.182Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153589165140193 ()"
-  },
-  {
-    "at": "2026-12-14T16:28:40.635Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1110172732052035\"}"
-  },
-  {
     "at": "2026-12-14T16:28:44.340Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134311729459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-14T18:04:19.616Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1724952782460660\"}"
+  },
+  {
+    "at": "2026-12-14T18:08:16.373Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153599917140193 ()"
+  },
+  {
+    "at": "2026-12-14T18:08:23.049Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1727869812283701\"}"
+  },
+  {
+    "at": "2026-12-14T18:08:27.367Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134335945459930 ()"
+  },
+  {
+    "at": "2026-12-14T18:08:33.716Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30372676689087439\"}"
   }
 ]
