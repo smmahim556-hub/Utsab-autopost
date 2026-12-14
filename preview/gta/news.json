@@ -1,45 +1,49 @@
 {
- "head1": "জিটিএ সিক্স অনলাইন নিয়ে দুঃসংবাদ",
- "head2": "আগে আসছে স্টোরি মোড এক্সপানশন",
- "caption": "জিটিএ সিক্স অনলাইন খেলার জন্য গেমারদের আরও অন্তত ৬ মাস অপেক্ষা করতে হতে পারে। রকস্টার গেমস আপাতত স্টোরি মোড ডিএলসি-র দিকেই বেশি নজর দিচ্ছে বলে জানা গেছে।",
+ "head1": "জিটিএ সিক্সের নতুন রিলিজ",
+ "head2": "২০২৭ সালের মার্চে ঘোষণা",
+ "caption": "জিটিএ সিক্স নিয়ে এলো বড় এক অফিশিয়াল ঘোষণা। ২০২৭ সালের মার্চ মাসে আসছে গেমটির নতুন সংস্করণ।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমারদের জন্য একটি বড় আপডেট সামনে এসেছে।",
-   "sub": "জিটিএ সিক্স গেমারদের বড় আপডেট"
+   "say": "জিটিএ সিক্স নিয়ে গেমারদের জন্য এলো এক বিশাল খবর।",
+   "sub": "জিটিএ সিক্স নিয়ে বিশাল খবর"
   },
   {
-   "say": "জানা গেছে, জিটিএ সিক্স অনলাইন মোড আসতে আরও অন্তত ছয় মাসের বেশি সময় লাগতে পারে।",
-   "sub": "অনলাইন মোড আসতে দেরি হবে ৬ মাস"
+   "say": "দুই হাজার সাতাশ সালের মার্চ মাসে গেমটির নতুন একটি রিলিজ ডেট অফিশিয়ালি ঘোষণা করা হয়েছে।",
+   "sub": "মার্চ ২০২৭-এ নতুন রিলিজের ঘোষণা"
   },
   {
-   "say": "রকস্টার গেমস এখনই অনলাইন মোড নিয়ে কোনো তাড়াহুড়ো করতে চাইছে না।",
-   "sub": "অনলাইন নিয়ে তাড়াহুড়ো নেই রকস্টারের"
+   "say": "কলিডার-এর প্রতিবেদন অনুযায়ী, এই নতুন সংস্করণ নিয়ে ভক্তদের মাঝে উত্তেজনা এখন তুঙ্গে।",
+   "sub": "নতুন সংস্করণ নিয়ে ভক্তদের উত্তেজনা"
   },
   {
-   "say": "রিপোর্ট অনুযায়ী, অনলাইনের বদলে গেমটির স্টোরি মোড এক্সপানশন বা ডিএলসি আগে আসার সম্ভাবনা রয়েছে।",
-   "sub": "আগে আসবে স্টোরি মোড এক্সপানশন"
+   "say": "তবে পিসি ভার্সন বা অনলাইন মোড নিয়ে এখনো কিছুটা ধোঁয়াশা রয়ে গেছে।",
+   "sub": "পিসি ভার্সন নিয়ে ধোঁয়াশা কাটেনি"
   },
   {
-   "say": "এমনকি গেমের একজন চরিত্রও ইতিমধ্যে স্টোরি ডিএলসি নিয়ে ইতিবাচক ইঙ্গিত দিয়েছেন।",
-   "sub": "স্টোরি ডিএলসি নিয়ে মিলল বড় ইঙ্গিত"
+   "say": "গেমটির ভেতরে থাকা রহস্যময় সিরিয়াল কিলার মিস্ট্রি নিয়েও এখন গেমারদের মাঝে তোলপাড় চলছে।",
+   "sub": "সিরিয়াল কিলার মিস্ট্রি নিয়ে তোলপাড়"
   },
   {
-   "say": "অনলাইন মোডের জন্য এই দীর্ঘ অপেক্ষা নিয়ে আপনার কী মতামত? কমেন্টে জানান।",
-   "sub": "আপনার মতামত কমেন্টে জানান"
+   "say": "জিটিএ সিক্সের এই নতুন রিলিজ নিয়ে আপনার প্রত্যাশা কী?",
+   "sub": "আপনার প্রত্যাশা কী?"
+  },
+  {
+   "say": "কমেন্টে আমাদের দ্রুত জানিয়ে দিন।",
+   "sub": "কমেন্টে আমাদের জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5 - IGN (Sat, 12 Dec 2026)",
-  "- GTA 6’s Boat Chases Do Not Need to Be So Annoying - Polygon.com (Sat, 12 Dec 2026)",
-  "- 5 Best GTA 6 Cars, Ranked - SVG (Sun, 13 Dec 2026)",
-  "- Should You Kill Felipe in GTA 6? Bad Driver Mission Best Choice - VICE (Sat, 12 Dec 2026)",
-  "- GTA 6 Fans Think a Viral Clip Shows Jeffrey Epstein. Others Say It’s Palm Beach Pete - Yahoo Tech (Sat, 12 Dec 2026)",
-  "- GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader - Huntress (Sun, 13 Dec 2026)",
-  "- ‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes (Sat, 12 Dec 2026)",
-  "- The new villain in GTA 6 is health care - STAT (Fri, 11 Dec 2026)",
-  "- GTA 6 Is Just A Cozy Life Sim With Guns - GameSpot (Sat, 12 Dec 2026)",
-  "- GTA 6 Online May Be 6+ Months Away, Expansions First - shattered.io (Sun, 13 Dec 2026)"
+  "- GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In. - Slate (Sun, 13 Dec 2026)",
+  "- GTA 6 Liberty City DLC: 0 Announced, 192 GB Leak - shattered.io (Sun, 13 Dec 2026)",
+  "- ‘GTA 6’ Officially Sets a Brand-New Release for March 2027 - Collider (Mon, 14 Dec 2026)",
+  "- GTA VI Malware: Two Lures, One Backdoor - Huntress (Mon, 14 Dec 2026)",
+  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sun, 13 Dec 2026)",
+  "- Officials warn of dangerous pink cocaine, with eerie similarity to GTA 6’s ‘kitty litter’ - New York Post (Sun, 13 Dec 2026)",
+  "- GTA 6: How To Skim From Your Stash Bags - ScreenRant (Sun, 13 Dec 2026)",
+  "- GTA 6 is hiding a disturbing serial killer mystery in one of its wealthiest neighbourhoods - GAMINGbible (Sun, 13 Dec 2026)",
+  "- Where to Get Scuba Gear in GTA 6 – All Locations and How to Equip It - VICE (Sun, 13 Dec 2026)",
+  "- Players return to GTA 5, with GTA 6 Online and PC port release date uncertain - Notebookcheck (Mon, 14 Dec 2026)"
  ]
 }
