@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:40:17.611Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:40:17.798Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-14T06:41:35.574Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-14T07:01:37.274Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T07:03:08.092Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T07:03:08.234Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
