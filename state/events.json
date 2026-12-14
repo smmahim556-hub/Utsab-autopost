@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T18:25:28.570Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1491915433148489\"}"
-  },
-  {
-    "at": "2026-12-14T18:26:31.841Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-12-14T18:28:21.728Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153601777140193 (https://utsabtv.com/gansu-china-5-8-magnitude-earthquake-62-dead-121-injured-huining)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-14T22:02:50.797Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4070129013297025\"}"
+  },
+  {
+    "at": "2026-12-14T22:08:19.098Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1712343180518646\"}"
+  },
+  {
+    "at": "2026-12-14T22:08:26.701Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"3316348565225435\"}"
   }
 ]
