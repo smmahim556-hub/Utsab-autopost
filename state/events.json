@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-14T07:23:38.962Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1164590119548977\"}"
-  },
-  {
     "at": "2026-12-14T07:23:46.142Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134202397459930 (https://utsabtv.com/bangladeshi-killed-serbias-baric-explosion-factory)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-14T09:02:00.631Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2373055726571105\"}"
+  },
+  {
+    "at": "2026-12-14T09:08:40.790Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
