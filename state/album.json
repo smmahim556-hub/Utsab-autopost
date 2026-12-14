@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/prime-minister-attends-bangladesh-solar-expo-2026-inauguration",
     "https://utsabtv.com/gazipur-highway-blockade-police-teargas-sound-grenades-garment-workers",
     "https://utsabtv.com/ashulia-workers-return-to-work-hemayetpur-highway-blockade-clash",
     "https://utsabtv.com/new-garment-workers-wage-structure-by-december-effective-january",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/italy-protest-cost-of-living-clashes-police-rome-colosseum",
     "https://utsabtv.com/putin-sarmat-icbm-deployed-35000-km-range-claim",
     "https://utsabtv.com/former-deputy-press-secretary-sakhawat-mun-sent-jail",
-    "https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link"
+    "https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link",
+    "https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed"
   ],
   "date": "2026-12-14",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link"
+    "960": "https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link",
+    "1200": "https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed"
   },
   "failedAt": 1796659266719
 }
