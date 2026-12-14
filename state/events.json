@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:54:40.723Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:54:40.864Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:55:29.776Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:55:29.923Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-14T06:56:45.512Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-14T07:20:55.631Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1860950891995164\"}"
+  },
+  {
+    "at": "2026-12-14T07:23:31.894Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153529507140193 (https://utsabtv.com/bangladeshi-killed-serbias-baric-explosion-factory)"
+  },
+  {
+    "at": "2026-12-14T07:23:38.962Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1164590119548977\"}"
+  },
+  {
+    "at": "2026-12-14T07:23:46.142Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134202397459930 (https://utsabtv.com/bangladeshi-killed-serbias-baric-explosion-factory)"
+  },
+  {
+    "at": "2026-12-14T07:23:53.675Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1885906019231355\"}"
   }
 ]
