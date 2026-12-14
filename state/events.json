@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-14T11:54:52.393Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1471358224540807\"}"
-  },
-  {
-    "at": "2026-12-14T12:00:15.767Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-14T12:02:28.938Z",
-    "text": "voice reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153561313140193\"}"
-  },
-  {
-    "at": "2026-12-14T12:02:35.953Z",
-    "text": "voice reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134247271459930\"}"
-  },
-  {
     "at": "2026-12-14T12:05:39.126Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1893560578729099\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-14T14:31:07.697Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1755595199283065\"}"
+  },
+  {
+    "at": "2026-12-14T14:34:56.918Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153577549140193 ()"
+  },
+  {
+    "at": "2026-12-14T14:35:02.951Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1675807050755534\"}"
+  },
+  {
+    "at": "2026-12-14T14:35:06.654Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134277625459930 ()"
+  },
+  {
+    "at": "2026-12-14T14:35:13.008Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1884222719247064\"}"
   }
 ]
