@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-14T07:05:02.928Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-14T07:06:04.431Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-14T08:20:59.373Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-14T08:23:54.697Z",
+    "text": "mirror: 872606492607357_122153537391140193 (video) -> Digital 1662134482263685"
   }
 ]
