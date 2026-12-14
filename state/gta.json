@@ -331,16 +331,22 @@
    "head": "জিটিএ সিক্সের নতুন রিলিজ ২০২৭ সালের মার্চে ঘোষণা",
    "ids": {},
    "sources": []
+  },
+  {
+   "slot": "2026-12-14-fact",
+   "at": "2026-12-14T14:53:17.565Z",
+   "kind": "fact",
+   "head": "জিটিএ সিক্সের অদ্ভুত কৌশল গোবর দিয়ে দোকান ডাকাতি",
+   "ids": {
+    "872606492607357": "2673263619785861",
+    "1276101408920358": "4480011592142921",
+    "1406430145892267": "1880243629829235"
+   },
+   "sources": []
   }
  ],
- "offset": 1169.7536340000006,
+ "offset": 125.2125730000007,
  "log": [
-  "2026-12-08T14:52:53.803Z reel 2551044242088620 on 872606492607357",
-  "2026-12-08T14:53:07.996Z reel 1902368251079880 on 1276101408920358",
-  "2026-12-08T14:53:21.838Z reel 1177472851320321 on 1406430145892267",
-  "2026-12-09T06:59:05.893Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-09T06:59:05.974Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-09T06:59:13.573Z news: কনসোল ছাড়াই খেলুন জিটিএ সিক্স / স্যামসাং স্মার্ট টিভিতে বড় চমক (gemini-3-flash-preview)",
   "2026-12-09T07:00:09.572Z reel 2242820303336025 on 872606492607357",
   "2026-12-09T07:00:17.524Z reel 1799371054504333 on 1276101408920358",
   "2026-12-09T07:00:24.648Z reel 2027350511555820 on 1406430145892267",
@@ -394,6 +400,12 @@
   "2026-12-13T14:53:36.431Z reel 1303598098633240 on 1406430145892267",
   "2026-12-14T06:51:41.704Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-14T06:51:41.802Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-14T06:51:52.425Z news: জিটিএ সিক্সের নতুন রিলিজ / ২০২৭ সালের মার্চে ঘোষণা (gemini-3-flash-preview)"
+  "2026-12-14T06:51:52.425Z news: জিটিএ সিক্সের নতুন রিলিজ / ২০২৭ সালের মার্চে ঘোষণা (gemini-3-flash-preview)",
+  "2026-12-14T14:51:49.190Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-14T14:51:49.277Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-14T14:51:57.855Z fact: জিটিএ সিক্সের অদ্ভুত কৌশল / গোবর দিয়ে দোকান ডাকাতি (gemini-3-flash-preview)",
+  "2026-12-14T14:53:03.664Z reel 2673263619785861 on 872606492607357",
+  "2026-12-14T14:53:10.610Z reel 4480011592142921 on 1276101408920358",
+  "2026-12-14T14:53:17.565Z reel 1880243629829235 on 1406430145892267"
  ]
 }

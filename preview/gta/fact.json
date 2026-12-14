@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের অদ্ভুত ভিলেন",
- "head2": "গ্যাংস্টার নয়, বরং স্বাস্থ্যসেবা",
- "caption": "জিটিএ সিক্সের গল্পে এবার উঠে এসেছে এক অদ্ভুত ভিলেনের নাম। জানলে আপনিও অবাক হবেন!",
+ "head1": "জিটিএ সিক্সের অদ্ভুত কৌশল",
+ "head2": "গোবর দিয়ে দোকান ডাকাতি",
+ "caption": "জিটিএ সিক্সের গেমপ্লেতে যুক্ত হয়েছে এক বিচিত্র ফিচার। পুলিশকে ফাঁকি দিতে গেমাররা ব্যবহার করছেন অদ্ভুত এক উপায়।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমটি মুক্তির পর থেকেই একের পর এক চমক দিচ্ছে।",
-   "sub": "জিটিএ সিক্সের একের পর এক চমক"
+   "say": "জিটিএ সিক্স নিয়ে গেমারদের উন্মাদনার শেষ নেই, তবে এবার এক অদ্ভুত চুরির কৌশল ভাইরাল হয়েছে।",
+   "sub": "জিটিএ সিক্সের অদ্ভুত চুরির কৌশল"
   },
   {
-   "say": "তবে গেমটির সবচেয়ে বড় ভিলেন কোনো ড্রাগ লর্ড বা গ্যাংস্টার নয়।",
-   "sub": "বড় ভিলেন কোনো গ্যাংস্টার নয়"
+   "say": "গেমটিতে জুয়েলারি শপ বা দোকান ডাকাতির সময় পুলিশ এড়াতে গেমাররা ব্যবহার করছেন আসল গোবর।",
+   "sub": "পুলিশ এড়াতে ব্যবহার হচ্ছে গোবর"
   },
   {
-   "say": "রকস্টার গেমসের এই নতুন কিস্তিতে আসল ভিলেন হিসেবে দেখানো হয়েছে আমেরিকার স্বাস্থ্যসেবা ব্যবস্থাকে।",
-   "sub": "আসল ভিলেন আমেরিকার স্বাস্থ্যসেবা ব্যবস্থা"
+   "say": "অবাক করার মতো হলেও সত্যি, এই বিচিত্র কৌশলে পুলিশের নজরদারি ফাঁকি দেওয়া অনেক সহজ হয়ে যাচ্ছে।",
+   "sub": "পুলিশের নজরদারি ফাঁকি দেওয়া সহজ"
   },
   {
-   "say": "গেমের ভেতরে চিকিৎসার খরচ মেটাতে গিয়েই হিমশিম খেতে হচ্ছে প্রধান চরিত্র লুসিয়াকে।",
-   "sub": "চিকিৎসার খরচ মেটাতে হিমশিম লুসিয়া"
+   "say": "রকস্টার গেমসের এই নতুন ফিচারে বাস্তবসম্মত পরিবেশের এমন ব্যবহার দেখে সবাই চমকে গেছেন।",
+   "sub": "রকস্টারের বাস্তবসম্মত নতুন ফিচার"
   },
   {
-   "say": "সামাজিক এই ব্যঙ্গাত্মক দিকটি গেমারদের কাছে এখন আলোচনার কেন্দ্রবিন্দু।",
-   "sub": "গেমের এই সামাজিক ব্যঙ্গ নিয়ে আলোচনা"
+   "say": "গেমের ভেতরে এমন অদ্ভুত আর মজার সব ডিটেইলস আগে কখনো দেখা যায়নি।",
+   "sub": "গেমে এমন ডিটেইলস আগে ছিল না"
   },
   {
-   "say": "গেমের ভেতরে এমন বাস্তবসম্মত সমস্যা আপনার কেমন লেগেছে, তা কমেন্টে জানান।",
+   "say": "জিটিএ সিক্সের এই বিচিত্র কৌশল নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- The Weirdest Part of GTA 6 Might Be What Happens When You Stop Playing - Slate (Sun, 13 Dec 2026)",
-  "- ‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes (Sat, 12 Dec 2026)",
-  "- I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5 - IGN (Sat, 12 Dec 2026)",
-  "- The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List) - Variety (Thu, 10 Dec 2026)",
-  "- F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards - Motorsport.com (Sat, 12 Dec 2026)",
-  "- GTA 6 Eating Up Your PS5's Storage? Try This Affordable Amazon Find - BGR (Sat, 12 Dec 2026)",
-  "- GTA 6 'other woman' sparks love row as men spoil Lucia while ignoring their girlfriends - Daily Star (Sun, 13 Dec 2026)",
-  "- GTA 6 Project Rumba (Brainwashing Experiment) walkthrough - Eurogamer.net (Sat, 12 Dec 2026)",
-  "- GTA 6: Prologue Walkthrough & How to Lose the Police as Lucia - Push Square (Sat, 12 Dec 2026)",
-  "- GTA 6 Blamed for Deadly Mosque Shooting Less Than a Month After Release - OpenCritic (Sat, 12 Dec 2026)"
+  "- Xbox is banning users for dumb reasons again — this time a GTA 6 achievement - Windows Central (Mon, 14 Dec 2026)",
+  "- GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In. - Slate (Sun, 13 Dec 2026)",
+  "- ‘GTA 6’ Players Are Hunting And Killing NPCs For Their Clothing - Forbes (Mon, 14 Dec 2026)",
+  "- 'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot - Mashable (Mon, 14 Dec 2026)",
+  "- GTA 6's star-studded album tops charts, but its original score is just as deserving of praise - Yahoo (Sun, 13 Dec 2026)",
+  "- ‘GTA 6’ Officially Sets a Brand-New Release for March 2027 - Collider (Mon, 14 Dec 2026)",
+  "- Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed - BBC (Fri, 11 Dec 2026)",
+  "- 5 Best GTA 6 Mini-Games, Ranked - SVG (Sun, 13 Dec 2026)",
+  "- The new villain in GTA 6 is health care - STAT (Fri, 11 Dec 2026)",
+  "- Grand Theft Auto 6 Manifests One of Its Best Side Quest by Taking Aim at an Insidious Scam - IGN (Sun, 13 Dec 2026)"
  ]
 }
