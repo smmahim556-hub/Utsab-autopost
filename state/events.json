@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-14T04:33:37.155Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"ABrAqS-5rQ0Szep2W4Y0K6T\"}"
-  },
-  {
-    "at": "2026-12-14T04:34:04.875Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AFKdx7VfVwMGngKe7_2_zIA\"}"
-  },
-  {
-    "at": "2026-12-14T04:34:19.660Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Ax1_dqg4NZG1YDi_dMDrI_u\"}"
-  },
-  {
-    "at": "2026-12-14T04:36:06.345Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A7W_-5dPnUc5XUM2YSqOCKC\"}"
-  },
-  {
-    "at": "2026-12-14T04:36:21.193Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A5wVI8bmAfST8DEnIOgMsZR\"}"
-  },
-  {
-    "at": "2026-12-14T04:36:46.196Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AZBufoCii9xR-xqcQcN51bS\"}"
-  },
-  {
-    "at": "2026-12-14T04:37:17.926Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134177725459930 (https://utsabtv.com/maldives-president-muizzu-pays-tribute-national-martyrs-memorial-savar)"
-  },
-  {
-    "at": "2026-12-14T04:37:22.421Z",
-    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"Service temporarily unavailable\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":2,\"error_subcode\":1363141,\"error_user_title\":\"Story Creation Failed\",\"error_user_msg\":\"Story creation failed, please retry the request\",\"fbtrace_id\":\"AvPVqdI0qYOeG16V6QxcJjK\"}"
-  },
-  {
     "at": "2026-12-14T04:37:45.436Z",
     "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AOx4Mi8LSCYU5Uskv6ms_M9\"}"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-14T04:51:43.276Z",
     "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AMiAAOLYBF7zVp_ncNwsFrA\"}"
+  },
+  {
+    "at": "2026-12-14T04:53:09.147Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AkSpRZHTra-B-ETJQvlYlaW\"}"
+  },
+  {
+    "at": "2026-12-14T04:53:35.147Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Au2htprvnviwANFs48ciZZl\"}"
+  },
+  {
+    "at": "2026-12-14T04:53:49.997Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A0jFn7fBVleVWUIm0LL7FQZ\"}"
+  },
+  {
+    "at": "2026-12-14T04:54:14.106Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AWdh301qvrHC6lu4dDJCRhb\"}"
+  },
+  {
+    "at": "2026-12-14T04:54:28.782Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A6NzTLv0f6RdR6DkdLqpK1b\"}"
+  },
+  {
+    "at": "2026-12-14T04:54:55.478Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AQ9sBSf2tvV0bCuGrBm9osB\"}"
+  },
+  {
+    "at": "2026-12-14T04:55:40.380Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134179933459930 (https://utsabtv.com/china-gansu-earthquake-magnitude-5-8-at-least-39-killed)"
+  },
+  {
+    "at": "2026-12-14T04:55:57.059Z",
+    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Ae0x6Du5b5C565NMCE5mNSM\"}"
   }
 ]
