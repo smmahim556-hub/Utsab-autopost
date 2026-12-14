@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:57:37.711Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:57:37.969Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:58:26.353Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:58:26.677Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:59:12.237Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-14T06:59:12.558Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-14T07:01:36.836Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-14T07:33:03.135Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-14T07:46:12.503Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153534799140193 ()"
+  },
+  {
+    "at": "2026-12-14T07:46:19.659Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1909711766689032\"}"
+  },
+  {
+    "at": "2026-12-14T07:46:23.139Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134205727459930 ()"
+  },
+  {
+    "at": "2026-12-14T07:46:30.303Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1713437760506206\"}"
+  },
+  {
+    "at": "2026-12-14T07:46:34.408Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122358031533116 ()"
+  },
+  {
+    "at": "2026-12-14T07:46:40.369Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1137068798936638\"}"
   }
 ]
