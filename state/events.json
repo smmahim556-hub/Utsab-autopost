@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-14T04:53:49.997Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A0jFn7fBVleVWUIm0LL7FQZ\"}"
-  },
-  {
-    "at": "2026-12-14T04:54:14.106Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AWdh301qvrHC6lu4dDJCRhb\"}"
-  },
-  {
-    "at": "2026-12-14T04:54:28.782Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A6NzTLv0f6RdR6DkdLqpK1b\"}"
-  },
-  {
-    "at": "2026-12-14T04:54:55.478Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AQ9sBSf2tvV0bCuGrBm9osB\"}"
-  },
-  {
-    "at": "2026-12-14T04:55:40.380Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134179933459930 (https://utsabtv.com/china-gansu-earthquake-magnitude-5-8-at-least-39-killed)"
-  },
-  {
     "at": "2026-12-14T04:55:57.059Z",
     "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Ae0x6Du5b5C565NMCE5mNSM\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-14T05:15:21.307Z",
     "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AZ2wFrOmsKZvP6FJmdhnG_T\"}"
+  },
+  {
+    "at": "2026-12-14T05:17:03.184Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"ATbQXRkgw1wAjEc88GxezYj\"}"
+  },
+  {
+    "at": "2026-12-14T05:17:29.857Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AZb8UDMxeMJo1xwo21c5aSM\"}"
+  },
+  {
+    "at": "2026-12-14T05:17:44.618Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A1sopp--QK3v71yA4IpapLG\"}"
+  },
+  {
+    "at": "2026-12-14T05:18:10.519Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A7FAe-cc-vhIkcHaAcb7mKt\"}"
+  },
+  {
+    "at": "2026-12-14T05:18:38.147Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AlSTLxxRQoFWSyHvTxMsLRS\"}"
   }
 ]
