@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-14T09:02:00.631Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2373055726571105\"}"
-  },
-  {
-    "at": "2026-12-14T09:08:40.790Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-14T09:09:40.731Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1529417582391772\"}"
-  },
-  {
-    "at": "2026-12-14T09:09:46.999Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1145808444947134\"}"
-  },
-  {
-    "at": "2026-12-14T09:24:08.713Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-14T09:33:32.643Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153544867140193 (https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed)"
-  },
-  {
     "at": "2026-12-14T09:33:40.161Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4784794561791591\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-14T10:43:22.721Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-14T10:44:28.492Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1170822178642788\"}"
+  },
+  {
+    "at": "2026-12-14T10:44:34.036Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2374640776641987\"}"
+  },
+  {
+    "at": "2026-12-14T10:44:39.594Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153553693140193 ()"
+  },
+  {
+    "at": "2026-12-14T10:44:45.388Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1203282038959013\"}"
+  },
+  {
+    "at": "2026-12-14T10:44:48.232Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134234695459930 ()"
+  },
+  {
+    "at": "2026-12-14T10:44:54.153Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2681945142228559\"}"
   }
 ]
