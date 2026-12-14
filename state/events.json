@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:04:01.442Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Acxr_jrLeYgNjjQwyGPIB4_\"}"
-  },
-  {
-    "at": "2026-12-14T06:04:18.820Z",
-    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AWiYsN0C6JxmCsBvUvj7P57\"}"
-  },
-  {
     "at": "2026-12-14T06:04:44.474Z",
     "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AZqThhu3MV7v5zA2ConZ-oF\"}"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-14T06:30:06.779Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:30:59.334Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:30:59.490Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
