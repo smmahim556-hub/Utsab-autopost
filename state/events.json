@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-14T07:46:30.303Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1713437760506206\"}"
-  },
-  {
-    "at": "2026-12-14T07:46:34.408Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122122358031533116 ()"
-  },
-  {
-    "at": "2026-12-14T07:46:40.369Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1137068798936638\"}"
-  },
-  {
-    "at": "2026-12-14T07:49:24.609Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-14T08:04:54.402Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-14T09:33:56.303Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2203741250178325\"}"
+  },
+  {
+    "at": "2026-12-14T09:37:34.120Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153545371140193 (https://utsabtv.com/banned-awami-league-leader-arrested-dhaka-khilgaon)"
+  },
+  {
+    "at": "2026-12-14T09:37:40.728Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30121953467412488\"}"
+  },
+  {
+    "at": "2026-12-14T09:37:45.783Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134221117459930 (https://utsabtv.com/banned-awami-league-leader-arrested-dhaka-khilgaon)"
+  },
+  {
+    "at": "2026-12-14T09:37:52.322Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1504614581628617\"}"
   }
 ]
