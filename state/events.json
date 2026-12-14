@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-14T07:33:03.135Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-14T07:46:12.503Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153534799140193 ()"
-  },
-  {
-    "at": "2026-12-14T07:46:19.659Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1909711766689032\"}"
-  },
-  {
-    "at": "2026-12-14T07:46:23.139Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134205727459930 ()"
-  },
-  {
     "at": "2026-12-14T07:46:30.303Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1713437760506206\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-14T09:24:08.713Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-14T09:33:32.643Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153544867140193 (https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed)"
+  },
+  {
+    "at": "2026-12-14T09:33:40.161Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4784794561791591\"}"
+  },
+  {
+    "at": "2026-12-14T09:33:49.650Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134220451459930 (https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed)"
+  },
+  {
+    "at": "2026-12-14T09:33:56.303Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2203741250178325\"}"
   }
 ]
