@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-14T10:51:57.801Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1918347586174759\"}"
-  },
-  {
-    "at": "2026-12-14T10:59:30.615Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-14T11:14:38.022Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-14T11:30:01.372Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-14T11:32:44.565Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153558217140193\"}"
-  },
-  {
-    "at": "2026-12-14T11:32:51.812Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134242849459930\"}"
-  },
-  {
     "at": "2026-12-14T11:45:02.533Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-14T13:01:31.574Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2253506052241860\"}"
+  },
+  {
+    "at": "2026-12-14T13:55:56.654Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153573193140193 ()"
+  },
+  {
+    "at": "2026-12-14T13:56:02.297Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1502940648643881\"}"
+  },
+  {
+    "at": "2026-12-14T13:56:10.430Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134262139459930 ()"
+  },
+  {
+    "at": "2026-12-14T13:56:16.395Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29877655951875497\"}"
+  },
+  {
+    "at": "2026-12-14T13:56:19.652Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122439967533116 ()"
+  },
+  {
+    "at": "2026-12-14T13:56:24.771Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1549985140305452\"}"
   }
 ]
