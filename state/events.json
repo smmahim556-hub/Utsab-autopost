@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:08:29.017Z",
-    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AEkV0fsvD_x5L_JaWXey62Q\"}"
-  },
-  {
-    "at": "2026-12-14T06:10:45.455Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153523759140193 (https://utsabtv.com/maldives-president-muizzu-pays-tribute-national-martyrs-memorial-savar)"
-  },
-  {
     "at": "2026-12-14T06:10:59.837Z",
     "text": "story on Page 872606492607357 FAILED: Graph 872606492607357/photo_stories: {\"message\":\"Service temporarily unavailable\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":2,\"error_subcode\":1363141,\"error_user_title\":\"Story Creation Failed\",\"error_user_msg\":\"Story creation failed, please retry the request\",\"fbtrace_id\":\"AHbnOnztboYA1aj2251HRko\"}"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-14T06:34:29.075Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:35:28.520Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:35:28.649Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
