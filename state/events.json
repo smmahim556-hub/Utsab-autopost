@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T08:47:54.115Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153539401140193 ()"
-  },
-  {
-    "at": "2026-12-14T08:48:00.638Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1181085277729101\"}"
-  },
-  {
     "at": "2026-12-14T08:48:03.914Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134212009459930 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-14T09:55:56.855Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-14T10:02:20.986Z",
+    "text": "album on Page 872606492607357: 872606492607357_122153548299140193 https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link"
+  },
+  {
+    "at": "2026-12-14T10:02:29.433Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122134226265459930 https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link"
   }
 ]
