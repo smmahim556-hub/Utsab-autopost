@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T01:05:00.555Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1477016300534337\"}"
-  },
-  {
-    "at": "2026-12-14T01:10:20.076Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1869446310914462\"}"
-  },
-  {
     "at": "2026-12-14T01:10:25.841Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2231439234106355\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-14T03:35:01.530Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1905260233800374\"}"
+  },
+  {
+    "at": "2026-12-14T04:05:34.750Z",
+    "text": "voice reel on Page 872606492607357 FAILED: reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+    "at": "2026-12-14T04:08:00.908Z",
+    "text": "voice reel on Page 1276101408920358 FAILED: reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 ]
