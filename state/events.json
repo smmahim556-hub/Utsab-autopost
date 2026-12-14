@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-14T02:09:15.399Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1043106721397362\"}"
-  },
-  {
-    "at": "2026-12-14T03:00:12.216Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153515029140193 ()"
-  },
-  {
-    "at": "2026-12-14T03:00:19.022Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1944221926740958\"}"
-  },
-  {
-    "at": "2026-12-14T03:00:22.981Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134169901459930 ()"
-  },
-  {
-    "at": "2026-12-14T03:00:29.384Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"998892659619663\"}"
-  },
-  {
-    "at": "2026-12-14T03:31:30.637Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-14T03:32:30.312Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-14T03:33:19.529Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-14T04:34:19.660Z",
     "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"Ax1_dqg4NZG1YDi_dMDrI_u\"}"
+  },
+  {
+    "at": "2026-12-14T04:36:06.345Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A7W_-5dPnUc5XUM2YSqOCKC\"}"
+  },
+  {
+    "at": "2026-12-14T04:36:21.193Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A5wVI8bmAfST8DEnIOgMsZR\"}"
+  },
+  {
+    "at": "2026-12-14T04:36:46.196Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AZBufoCii9xR-xqcQcN51bS\"}"
+  },
+  {
+    "at": "2026-12-14T04:37:17.926Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134177725459930 (https://utsabtv.com/maldives-president-muizzu-pays-tribute-national-martyrs-memorial-savar)"
+  },
+  {
+    "at": "2026-12-14T04:37:22.421Z",
+    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"Service temporarily unavailable\",\"type\":\"OAuthException\",\"is_transient\":false,\"code\":2,\"error_subcode\":1363141,\"error_user_title\":\"Story Creation Failed\",\"error_user_msg\":\"Story creation failed, please retry the request\",\"fbtrace_id\":\"AvPVqdI0qYOeG16V6QxcJjK\"}"
+  },
+  {
+    "at": "2026-12-14T04:37:45.436Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AOx4Mi8LSCYU5Uskv6ms_M9\"}"
+  },
+  {
+    "at": "2026-12-14T04:38:00.197Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AWNYsa4XiTpLFEUSYc0HnX-\"}"
   }
 ]
