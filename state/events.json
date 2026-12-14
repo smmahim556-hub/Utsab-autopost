@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-14T03:33:19.529Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-14T03:34:46.624Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153516631140193 ()"
-  },
-  {
-    "at": "2026-12-14T03:34:52.321Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1170480575472541\"}"
-  },
-  {
-    "at": "2026-12-14T03:34:55.576Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134172847459930 ()"
-  },
-  {
-    "at": "2026-12-14T03:35:01.530Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1905260233800374\"}"
-  },
-  {
     "at": "2026-12-14T04:05:34.750Z",
     "text": "voice reel on Page 872606492607357 FAILED: reel upload: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-14T04:38:00.197Z",
     "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AWNYsa4XiTpLFEUSYc0HnX-\"}"
+  },
+  {
+    "at": "2026-12-14T04:39:20.436Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AnDirvruDoN6CiTa8yOh2dj\"}"
+  },
+  {
+    "at": "2026-12-14T04:39:44.763Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AqlPmqxcYuZ6eWRcX5Y6MZv\"}"
+  },
+  {
+    "at": "2026-12-14T04:39:59.419Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"ADeHB0zEStG-o91wsIraNbt\"}"
+  },
+  {
+    "at": "2026-12-14T04:40:22.672Z",
+    "text": "Page 872606492607357 FAILED: Graph 872606492607357/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AT0O4zgYOmeGIvU0bA8pR5a\"}"
+  },
+  {
+    "at": "2026-12-14T04:40:37.240Z",
+    "text": "Page 1276101408920358 FAILED: Graph 1276101408920358/photos: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AgrHwK91867S4g1zVCo7Jsj\"}"
   }
 ]
