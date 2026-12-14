@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T06:14:33.067Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153523969140193 (https://utsabtv.com/china-gansu-earthquake-magnitude-5-8-at-least-39-killed)"
-  },
-  {
-    "at": "2026-12-14T06:14:59.789Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1673163120958050\"}"
-  },
-  {
     "at": "2026-12-14T06:16:27.077Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153524215140193 ()"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-14T06:38:30.634Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:39:17.866Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-14T06:39:18.041Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
