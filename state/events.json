@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-15T08:14:17.781Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29922510890694237\"}"
-  },
-  {
-    "at": "2026-12-15T08:18:58.869Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-15T08:22:13.384Z",
-    "text": "mirror: 872606492607357_122153670441140193 (video) -> Digital 1864380824879599"
-  },
-  {
-    "at": "2026-12-15T08:34:41.604Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-15T08:39:55.951Z",
     "text": "mirror: 872606492607357_122153671677140193 (video) -> Digital 1532005165497066"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-15T09:55:30.066Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2065621374136161\"}"
+  },
+  {
+    "at": "2026-12-15T10:00:29.531Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153679777140193 (https://utsabtv.com/ecnec-approves-27-projects-53000-crore-taka)"
+  },
+  {
+    "at": "2026-12-15T10:00:35.843Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1665405162298768\"}"
+  },
+  {
+    "at": "2026-12-15T10:00:41.908Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134489461459930 (https://utsabtv.com/ecnec-approves-27-projects-53000-crore-taka)"
+  },
+  {
+    "at": "2026-12-15T10:00:48.123Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1664256735181555\"}"
   }
 ]
