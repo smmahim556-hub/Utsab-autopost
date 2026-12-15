@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-15T09:55:16.421Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1162702376162384\"}"
-  },
-  {
     "at": "2026-12-15T09:55:23.116Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134488573459930 (https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-15T11:21:32.177Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1194964763052268\"}"
+  },
+  {
+    "at": "2026-12-15T11:24:49.498Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
