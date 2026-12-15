@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-14T19:57:59.701Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-14T19:59:01.937Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-12-14T20:03:01.016Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-15T01:05:39.117Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2079691260124864\"}"
+  },
+  {
+    "at": "2026-12-15T01:10:51.623Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1003605585758165\"}"
+  },
+  {
+    "at": "2026-12-15T01:10:58.996Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1862343874779164\"}"
   }
 ]
