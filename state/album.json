@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/gazipur-garment-workers-return-work-administration-on-alert",
     "https://utsabtv.com/china-building-floating-science-island-ocean-research-platform",
     "https://utsabtv.com/ucl-dubai-health-management-education-center-plans",
     "https://utsabtv.com/kishoreganj-bhairab-clash-over-facebook-post-15-injured",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed",
     "https://utsabtv.com/president-fakhrul-hopes-strengthened-bangladesh-maldives-ties-muizzu-visit",
     "https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder",
-    "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live"
+    "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live",
+    "https://utsabtv.com/chhattisgarh-assembly-vandalised-protest-chief-minister-speaker-room"
   ],
   "date": "2026-12-15",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder",
-    "1200": "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live"
+    "1200": "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live",
+    "1320": "https://utsabtv.com/chhattisgarh-assembly-vandalised-protest-chief-minister-speaker-room"
   },
   "failedAt": 1796659266719
 }
