@@ -13,7 +13,7 @@ Happy Victory Day, Bangladesh.
 const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: e.message }));
 (async () => {
   const acc = await j(`${G}/me/accounts?fields=id,access_token&limit=100&access_token=${encodeURIComponent(T)}`);
-  const img = fs.readFileSync(path.join(__dirname, '..', 'preview', 'bijoy-B.png'));
+  const img = fs.readFileSync(path.join(__dirname, '..', 'preview', process.env.IMG || 'bijoy-D.png'));
   const out = { at: new Date(AT * 1000).toISOString() };
   for (const id of PAGES) {
     const tok = (acc.data || []).find(a => a.id === id)?.access_token;
