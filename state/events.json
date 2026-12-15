@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-15T07:04:27.379Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153665575140193\"}"
-  },
-  {
-    "at": "2026-12-15T07:04:33.816Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134461939459930\"}"
-  },
-  {
-    "at": "2026-12-15T07:14:32.933Z",
-    "text": "mirror: 872606492607357_122153666115140193 (video) -> Digital 1037394182054299"
-  },
-  {
     "at": "2026-12-15T07:16:26.541Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-15T09:06:11.227Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-15T09:08:08.314Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1163945703091307\"}"
+  },
+  {
+    "at": "2026-12-15T09:08:14.723Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1812755459836777\"}"
+  },
+  {
+    "at": "2026-12-15T09:08:22.731Z",
+    "text": "mirror: 872606492607357_122153675253140193 (video) -> Digital 1842650563682742"
   }
 ]
