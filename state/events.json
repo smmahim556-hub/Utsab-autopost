@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-15T11:21:24.093Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122122640301533116 ()"
-  },
-  {
-    "at": "2026-12-15T11:21:32.177Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1194964763052268\"}"
-  },
-  {
-    "at": "2026-12-15T11:24:49.498Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-15T11:32:44.274Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153688633140193\"}"
-  },
-  {
-    "at": "2026-12-15T11:32:52.882Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134540353459930\"}"
-  },
-  {
-    "at": "2026-12-15T11:40:45.238Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-15T11:55:54.847Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-15T14:02:45.393Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122134558089459930 https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live"
+  },
+  {
+    "at": "2026-12-15T14:28:45.598Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153707971140193 ()"
+  },
+  {
+    "at": "2026-12-15T14:28:52.494Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2317510912982647\"}"
+  },
+  {
+    "at": "2026-12-15T14:28:57.113Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134562649459930 ()"
+  },
+  {
+    "at": "2026-12-15T14:29:03.770Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1729019018648868\"}"
+  },
+  {
+    "at": "2026-12-15T14:29:07.396Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122675731533116 ()"
+  },
+  {
+    "at": "2026-12-15T14:29:13.577Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2450343649105541\"}"
   }
 ]
