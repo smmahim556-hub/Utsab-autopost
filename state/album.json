@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/new-garment-workers-wage-structure-by-december-effective-january",
     "https://utsabtv.com/gazipur-garment-workers-return-work-administration-on-alert",
     "https://utsabtv.com/china-building-floating-science-island-ocean-research-platform",
     "https://utsabtv.com/ucl-dubai-health-management-education-center-plans",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link",
     "https://utsabtv.com/china-gansu-earthquake-death-toll-61-over-6000-houses-destroyed",
     "https://utsabtv.com/president-fakhrul-hopes-strengthened-bangladesh-maldives-ties-muizzu-visit",
-    "https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder"
+    "https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder",
+    "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live"
   ],
   "date": "2026-12-15",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder"
+    "960": "https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder",
+    "1200": "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live"
   },
   "failedAt": 1796659266719
 }
