@@ -355,16 +355,22 @@
     "1406430145892267": "29239475352410536"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-15-fact",
+   "at": "2026-12-15T14:53:45.421Z",
+   "kind": "fact",
+   "head": "জিটিএ সিক্সের ভেতরেই খেলা যাবে ভাইস সিটি",
+   "ids": {
+    "872606492607357": "1176962081934323",
+    "1276101408920358": "1799690094430899",
+    "1406430145892267": "4069263920036087"
+   },
+   "sources": []
   }
  ],
- "offset": 458.2125730000007,
+ "offset": 791.2125730000007,
  "log": [
-  "2026-12-09T14:53:59.063Z reel 1185038520533971 on 872606492607357",
-  "2026-12-09T14:54:07.568Z reel 983960584532032 on 1276101408920358",
-  "2026-12-09T14:54:16.030Z reel 2414763879260593 on 1406430145892267",
-  "2026-12-10T14:52:16.121Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-10T14:52:28.650Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-10T14:52:28.733Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-10T14:52:28.801Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-10T14:52:29.646Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "2026-12-10T14:52:29.834Z script retry gemini-3.1-flash-lite: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -418,6 +424,12 @@
   "2026-12-15T06:52:23.007Z news: জিটিএ সিক্সের দামে বড় ছাড় / বড়দিনের আগেই বিশেষ সুযোগ (gemini-3-flash-preview)",
   "2026-12-15T06:53:26.651Z reel 1841903183540680 on 872606492607357",
   "2026-12-15T06:53:36.206Z reel 1909996476854766 on 1276101408920358",
-  "2026-12-15T06:53:44.507Z reel 29239475352410536 on 1406430145892267"
+  "2026-12-15T06:53:44.507Z reel 29239475352410536 on 1406430145892267",
+  "2026-12-15T14:51:38.299Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-15T14:51:40.457Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "2026-12-15T14:51:48.742Z fact: জিটিএ সিক্সের ভেতরেই / খেলা যাবে ভাইস সিটি (gemini-3-flash-preview)",
+  "2026-12-15T14:53:12.363Z reel 1176962081934323 on 872606492607357",
+  "2026-12-15T14:53:29.112Z reel 1799690094430899 on 1276101408920358",
+  "2026-12-15T14:53:45.421Z reel 4069263920036087 on 1406430145892267"
  ]
 }

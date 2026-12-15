@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের অদ্ভুত কৌশল",
- "head2": "গোবর দিয়ে দোকান ডাকাতি",
- "caption": "জিটিএ সিক্সের গেমপ্লেতে যুক্ত হয়েছে এক বিচিত্র ফিচার। পুলিশকে ফাঁকি দিতে গেমাররা ব্যবহার করছেন অদ্ভুত এক উপায়।",
+ "head1": "জিটিএ সিক্সের ভেতরেই",
+ "head2": "খেলা যাবে ভাইস সিটি",
+ "caption": "জিটিএ সিক্সের ভেতরে এবার পুরনো দিনের স্বাদ! জেসনের টিভিতেই চলবে পিএস টু এমুলেটর।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স নিয়ে গেমারদের উন্মাদনার শেষ নেই, তবে এবার এক অদ্ভুত চুরির কৌশল ভাইরাল হয়েছে।",
-   "sub": "জিটিএ সিক্সের অদ্ভুত চুরির কৌশল"
+   "say": "জিটিএ সিক্সের ভেতরেই এখন খেলা যাবে পুরনো সব জনপ্রিয় গেম।",
+   "sub": "জিটিএ সিক্সের ভেতরেই পুরনো গেম!"
   },
   {
-   "say": "গেমটিতে জুয়েলারি শপ বা দোকান ডাকাতির সময় পুলিশ এড়াতে গেমাররা ব্যবহার করছেন আসল গোবর।",
-   "sub": "পুলিশ এড়াতে ব্যবহার হচ্ছে গোবর"
+   "say": "একজন মডার গেমের ভেতরে জেসনের টিভিতে একটি পিএস টু এমুলেটর তৈরি করেছেন।",
+   "sub": "জেসনের টিভিতে পিএস ২ এমুলেটর"
   },
   {
-   "say": "অবাক করার মতো হলেও সত্যি, এই বিচিত্র কৌশলে পুলিশের নজরদারি ফাঁকি দেওয়া অনেক সহজ হয়ে যাচ্ছে।",
-   "sub": "পুলিশের নজরদারি ফাঁকি দেওয়া সহজ"
+   "say": "এর ফলে গেমের ভেতরে বসেই আপনি ভাইস সিটি স্টোরিজের মতো ক্লাসিক গেমগুলো খেলতে পারবেন।",
+   "sub": "খেলা যাবে ভাইস সিটি স্টোরিজ"
   },
   {
-   "say": "রকস্টার গেমসের এই নতুন ফিচারে বাস্তবসম্মত পরিবেশের এমন ব্যবহার দেখে সবাই চমকে গেছেন।",
-   "sub": "রকস্টারের বাস্তবসম্মত নতুন ফিচার"
+   "say": "এটি জিটিএ সিক্সের গ্রাফিক্স আর ফিচারের এক অবিশ্বাস্য মেলবন্ধন।",
+   "sub": "গ্রাফিক্স ও ফিচারের দারুণ মেলবন্ধন"
   },
   {
-   "say": "গেমের ভেতরে এমন অদ্ভুত আর মজার সব ডিটেইলস আগে কখনো দেখা যায়নি।",
-   "sub": "গেমে এমন ডিটেইলস আগে ছিল না"
+   "say": "গেমের ভেতরে গেম খেলার এই অদ্ভুত অভিজ্ঞতা গেমারদের দারুণ চমকে দিয়েছে।",
+   "sub": "গেমের ভেতরে গেম খেলার অভিজ্ঞতা"
   },
   {
-   "say": "জিটিএ সিক্সের এই বিচিত্র কৌশল নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
-   "sub": "আপনার মতামত কমেন্টে জানান"
+   "say": "আপনি কি জিটিএ সিক্সের ভেতরে পুরনো ভাইস সিটি খেলতে চান? কমেন্টে জানান।",
+   "sub": "আপনি কি ভাইস সিটি খেলবেন?"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
+  "- Xbox's AI mod banned 'GTA 6' players who earned an achievement - Mashable (Tue, 15 Dec 2026)",
+  "- Xbox lifts bans triggered by profane GTA VI achievement - The Verge (Mon, 14 Dec 2026)",
   "- Xbox is banning users for dumb reasons again — this time a GTA 6 achievement - Windows Central (Mon, 14 Dec 2026)",
+  "- Epic Games Exec Believes AI Could Make GTA 6 in 'a Few Months' - Polygon.com (Tue, 15 Dec 2026)",
+  "- Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’ - Kotaku (Mon, 14 Dec 2026)",
+  "- Epic Exec Says No ‘GTA 6’ Features Are ‘Out Of Reach Of AI’ - Forbes (Tue, 15 Dec 2026)",
+  "- Is GTA 6 Getting More Chapters? What Rockstar Has Said About DLC - VICE (Tue, 15 Dec 2026)",
+  "- GTA 6 Player Finds Easiest Way to Make Money Without an Exploit - Yahoo Tech (Tue, 15 Dec 2026)",
   "- GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In. - Slate (Sun, 13 Dec 2026)",
-  "- ‘GTA 6’ Players Are Hunting And Killing NPCs For Their Clothing - Forbes (Mon, 14 Dec 2026)",
-  "- 'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot - Mashable (Mon, 14 Dec 2026)",
-  "- GTA 6's star-studded album tops charts, but its original score is just as deserving of praise - Yahoo (Sun, 13 Dec 2026)",
-  "- ‘GTA 6’ Officially Sets a Brand-New Release for March 2027 - Collider (Mon, 14 Dec 2026)",
-  "- Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed - BBC (Fri, 11 Dec 2026)",
-  "- 5 Best GTA 6 Mini-Games, Ranked - SVG (Sun, 13 Dec 2026)",
-  "- The new villain in GTA 6 is health care - STAT (Fri, 11 Dec 2026)",
-  "- Grand Theft Auto 6 Manifests One of Its Best Side Quest by Taking Aim at an Insidious Scam - IGN (Sun, 13 Dec 2026)"
+  "- Modder builds functioning PS2 emulator inside GTA 6's in-game console — GTA: Vice City Stories is among the games you can play on Jason’s TV - Tom's Hardware (Mon, 14 Dec 2026)"
  ]
 }
