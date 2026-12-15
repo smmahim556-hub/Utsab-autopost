@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-15T10:00:35.843Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1665405162298768\"}"
-  },
-  {
     "at": "2026-12-15T10:00:41.908Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134489461459930 (https://utsabtv.com/ecnec-approves-27-projects-53000-crore-taka)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-15T11:40:45.238Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-15T11:55:54.847Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
