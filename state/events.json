@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-15T11:55:54.847Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-15T12:01:51.535Z",
-    "text": "voice reel skipped: ElevenLabs credits left 382, need 431"
-  },
-  {
-    "at": "2026-12-15T12:05:26.911Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1706771577898120\"}"
-  },
-  {
-    "at": "2026-12-15T12:05:33.720Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1199570279395740\"}"
-  },
-  {
     "at": "2026-12-15T12:26:06.871Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153695497140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-15T14:29:13.577Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2450343649105541\"}"
+  },
+  {
+    "at": "2026-12-15T14:31:44.443Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153708427140193 (https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live)"
+  },
+  {
+    "at": "2026-12-15T14:31:50.543Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1433192668613113\"}"
+  },
+  {
+    "at": "2026-12-15T14:31:57.900Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134563255459930 (https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live)"
+  },
+  {
+    "at": "2026-12-15T14:32:04.278Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1519653230098892\"}"
   }
 ]
