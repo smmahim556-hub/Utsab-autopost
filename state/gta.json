@@ -343,16 +343,22 @@
     "1406430145892267": "1880243629829235"
    },
    "sources": []
+  },
+  {
+   "slot": "2026-12-15-news",
+   "at": "2026-12-15T06:53:44.508Z",
+   "kind": "news",
+   "head": "জিটিএ সিক্সের দামে বড় ছাড় বড়দিনের আগেই বিশেষ সুযোগ",
+   "ids": {
+    "872606492607357": "1841903183540680",
+    "1276101408920358": "1909996476854766",
+    "1406430145892267": "29239475352410536"
+   },
+   "sources": []
   }
  ],
- "offset": 125.2125730000007,
+ "offset": 458.2125730000007,
  "log": [
-  "2026-12-09T07:00:09.572Z reel 2242820303336025 on 872606492607357",
-  "2026-12-09T07:00:17.524Z reel 1799371054504333 on 1276101408920358",
-  "2026-12-09T07:00:24.648Z reel 2027350511555820 on 1406430145892267",
-  "2026-12-09T14:52:49.252Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-09T14:52:49.327Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-09T14:52:59.549Z fact: জিটিএ সিক্সে ভাগ্য গণনা / জ্যোতিষী রিটার রহস্যময় উপস্থিতি (gemini-3-flash-preview)",
   "2026-12-09T14:53:59.063Z reel 1185038520533971 on 872606492607357",
   "2026-12-09T14:54:07.568Z reel 983960584532032 on 1276101408920358",
   "2026-12-09T14:54:16.030Z reel 2414763879260593 on 1406430145892267",
@@ -406,6 +412,12 @@
   "2026-12-14T14:51:57.855Z fact: জিটিএ সিক্সের অদ্ভুত কৌশল / গোবর দিয়ে দোকান ডাকাতি (gemini-3-flash-preview)",
   "2026-12-14T14:53:03.664Z reel 2673263619785861 on 872606492607357",
   "2026-12-14T14:53:10.610Z reel 4480011592142921 on 1276101408920358",
-  "2026-12-14T14:53:17.565Z reel 1880243629829235 on 1406430145892267"
+  "2026-12-14T14:53:17.565Z reel 1880243629829235 on 1406430145892267",
+  "2026-12-15T06:52:15.571Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-15T06:52:15.652Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-15T06:52:23.007Z news: জিটিএ সিক্সের দামে বড় ছাড় / বড়দিনের আগেই বিশেষ সুযোগ (gemini-3-flash-preview)",
+  "2026-12-15T06:53:26.651Z reel 1841903183540680 on 872606492607357",
+  "2026-12-15T06:53:36.206Z reel 1909996476854766 on 1276101408920358",
+  "2026-12-15T06:53:44.507Z reel 29239475352410536 on 1406430145892267"
  ]
 }

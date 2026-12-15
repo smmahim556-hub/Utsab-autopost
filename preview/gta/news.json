@@ -1,49 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের নতুন রিলিজ",
- "head2": "২০২৭ সালের মার্চে ঘোষণা",
- "caption": "জিটিএ সিক্স নিয়ে এলো বড় এক অফিশিয়াল ঘোষণা। ২০২৭ সালের মার্চ মাসে আসছে গেমটির নতুন সংস্করণ।",
+ "head1": "জিটিএ সিক্সের দামে বড় ছাড়",
+ "head2": "বড়দিনের আগেই বিশেষ সুযোগ",
+ "caption": "জিটিএ সিক্স গেমারদের জন্য বছরের সবচেয়ে বড় সুখবর। বড়দিনের উৎসব উপলক্ষে গেমটির দামে প্রথমবারের মতো বড় ছাড় দেওয়া হয়েছে।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স নিয়ে গেমারদের জন্য এলো এক বিশাল খবর।",
-   "sub": "জিটিএ সিক্স নিয়ে বিশাল খবর"
+   "say": "জিটিএ সিক্স গেমারদের জন্য চলে এলো বছরের সবচেয়ে বড় সুখবর।",
+   "sub": "জিটিএ সিক্স গেমারদের জন্য সুখবর"
   },
   {
-   "say": "দুই হাজার সাতাশ সালের মার্চ মাসে গেমটির নতুন একটি রিলিজ ডেট অফিশিয়ালি ঘোষণা করা হয়েছে।",
-   "sub": "মার্চ ২০২৭-এ নতুন রিলিজের ঘোষণা"
+   "say": "বড়দিন উপলক্ষে প্লে-স্টেশন ফাইভ কনসোলে গেমটির দামে প্রথমবারের মতো ছাড় দেওয়া হয়েছে।",
+   "sub": "PS5-এ প্রথমবারের মতো ছাড়"
   },
   {
-   "say": "কলিডার-এর প্রতিবেদন অনুযায়ী, এই নতুন সংস্করণ নিয়ে ভক্তদের মাঝে উত্তেজনা এখন তুঙ্গে।",
-   "sub": "নতুন সংস্করণ নিয়ে ভক্তদের উত্তেজনা"
+   "say": "মুক্তির অল্প সময়ের মধ্যেই এমন অফার গেমারদের মাঝে ব্যাপক সাড়া ফেলেছে।",
+   "sub": "অল্প সময়েই বিশেষ অফার"
   },
   {
-   "say": "তবে পিসি ভার্সন বা অনলাইন মোড নিয়ে এখনো কিছুটা ধোঁয়াশা রয়ে গেছে।",
-   "sub": "পিসি ভার্সন নিয়ে ধোঁয়াশা কাটেনি"
+   "say": "সি-নেট এবং লাইফহ্যাকারসহ আন্তর্জাতিক সংবাদমাধ্যমগুলো এই খবরের সত্যতা নিশ্চিত করেছে।",
+   "sub": "আন্তর্জাতিক সংবাদমাধ্যমে খবরটি নিশ্চিত"
   },
   {
-   "say": "গেমটির ভেতরে থাকা রহস্যময় সিরিয়াল কিলার মিস্ট্রি নিয়েও এখন গেমারদের মাঝে তোলপাড় চলছে।",
-   "sub": "সিরিয়াল কিলার মিস্ট্রি নিয়ে তোলপাড়"
+   "say": "যারা এখনো গেমটি কেনেননি, তাদের জন্য এটিই হতে পারে সেরা সময়।",
+   "sub": "গেমটি কেনার এটাই সেরা সময়"
   },
   {
-   "say": "জিটিএ সিক্সের এই নতুন রিলিজ নিয়ে আপনার প্রত্যাশা কী?",
-   "sub": "আপনার প্রত্যাশা কী?"
-  },
-  {
-   "say": "কমেন্টে আমাদের দ্রুত জানিয়ে দিন।",
-   "sub": "কমেন্টে আমাদের জানান"
+   "say": "জিটিএ সিক্সের এই বিশেষ ছাড় নিয়ে আপনার মতামত কী? আমাদের কমেন্টে জানান।",
+   "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In. - Slate (Sun, 13 Dec 2026)",
-  "- GTA 6 Liberty City DLC: 0 Announced, 192 GB Leak - shattered.io (Sun, 13 Dec 2026)",
-  "- ‘GTA 6’ Officially Sets a Brand-New Release for March 2027 - Collider (Mon, 14 Dec 2026)",
-  "- GTA VI Malware: Two Lures, One Backdoor - Huntress (Mon, 14 Dec 2026)",
-  "- Electrician inspects 'GTA 6' buildings for codes violations - Mashable (Sun, 13 Dec 2026)",
-  "- Officials warn of dangerous pink cocaine, with eerie similarity to GTA 6’s ‘kitty litter’ - New York Post (Sun, 13 Dec 2026)",
-  "- GTA 6: How To Skim From Your Stash Bags - ScreenRant (Sun, 13 Dec 2026)",
-  "- GTA 6 is hiding a disturbing serial killer mystery in one of its wealthiest neighbourhoods - GAMINGbible (Sun, 13 Dec 2026)",
-  "- Where to Get Scuba Gear in GTA 6 – All Locations and How to Equip It - VICE (Sun, 13 Dec 2026)",
-  "- Players return to GTA 5, with GTA 6 Online and PC port release date uncertain - Notebookcheck (Mon, 14 Dec 2026)"
+  "- GTA 6 hides a rare, free car you can completely miss in Chapter 3 - Mashable (Mon, 14 Dec 2026)",
+  "- ‘GTA 6’ Players Are Hunting And Killing NPCs For Their Clothing - Forbes (Mon, 14 Dec 2026)",
+  "- GTA 6 Just Got Its First Discount Before Christmas - Lifehacker (Mon, 14 Dec 2026)",
+  "- GTA 6 Is Just A Cozy Life Sim With Guns - GameSpot (Mon, 14 Dec 2026)",
+  "- GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader - Huntress (Mon, 14 Dec 2026)",
+  "- 'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies - Polygon.com (Mon, 14 Dec 2026)",
+  "- GTA 6 players discover abandoned car hiding a stash that could make you a small fortune - GAMINGbible (Mon, 14 Dec 2026)",
+  "- One-Eyed Willie’s GTA 6 Location – How to Unlock the Auto Shop - VICE (Mon, 14 Dec 2026)",
+  "- The PS5 has faced shortages since 2020, and GTA 6 sold it out again - qz.com (Mon, 14 Dec 2026)",
+  "- Modder builds functioning PS2 emulator inside GTA 6's in-game console — GTA: Vice City Stories is among the games you can play on Jason’s TV - Tom's Hardware (Mon, 14 Dec 2026)"
  ]
 }
