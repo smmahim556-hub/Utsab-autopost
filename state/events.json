@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-15T09:17:51.258Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1063496713449107\"}"
-  },
-  {
-    "at": "2026-12-15T09:21:34.373Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-15T09:36:46.652Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-15T09:52:21.435Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-15T09:52:27.325Z",
     "text": "mirror: 872606492607357_122153678451140193 (video) -> Digital 1766814558419945"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-15T11:09:41.722Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-15T11:15:01.799Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153686887140193 (https://utsabtv.com/noakhali-bnp-leader-abducted-gunpoint-one-injured-subarnachar)"
+  },
+  {
+    "at": "2026-12-15T11:15:08.812Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2620026491805464\"}"
+  },
+  {
+    "at": "2026-12-15T11:15:14.951Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134533987459930 (https://utsabtv.com/noakhali-bnp-leader-abducted-gunpoint-one-injured-subarnachar)"
+  },
+  {
+    "at": "2026-12-15T11:15:21.153Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1157088253805667\"}"
   }
 ]
