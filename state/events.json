@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-15T08:12:25.213Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153669769140193 ()"
-  },
-  {
-    "at": "2026-12-15T08:12:31.385Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1821041079156275\"}"
-  },
-  {
-    "at": "2026-12-15T08:12:35.979Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134470201459930 ()"
-  },
-  {
-    "at": "2026-12-15T08:12:41.601Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1839847960624999\"}"
-  },
-  {
-    "at": "2026-12-15T08:12:45.725Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122122612647533116 ()"
-  },
-  {
-    "at": "2026-12-15T08:12:51.132Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1057215184066939\"}"
-  },
-  {
     "at": "2026-12-15T08:12:59.876Z",
     "text": "mirror: 872606492607357_122153669541140193 (video) -> Digital 1685513033018720"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-15T09:36:46.652Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-15T09:52:21.435Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-15T09:52:27.325Z",
+    "text": "mirror: 872606492607357_122153678451140193 (video) -> Digital 1766814558419945"
+  },
+  {
+    "at": "2026-12-15T09:53:14.160Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153678967140193 (https://utsabtv.com/pm-tarique-rahman-unveils-souvenir-postage-stamp-victory-day-2026)"
+  },
+  {
+    "at": "2026-12-15T09:53:20.376Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2162188087774600\"}"
+  },
+  {
+    "at": "2026-12-15T09:53:27.278Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134488093459930 (https://utsabtv.com/pm-tarique-rahman-unveils-souvenir-postage-stamp-victory-day-2026)"
+  },
+  {
+    "at": "2026-12-15T09:53:33.668Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1165019079843447\"}"
   }
 ]
