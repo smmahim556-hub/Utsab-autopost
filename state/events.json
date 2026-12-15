@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-15T09:55:23.116Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134488573459930 (https://utsabtv.com/sarjis-alam-house-fire-cctv-footage-chhatra-league-petrol-gunpowder)"
-  },
-  {
-    "at": "2026-12-15T09:55:30.066Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2065621374136161\"}"
-  },
-  {
     "at": "2026-12-15T10:00:29.531Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153679777140193 (https://utsabtv.com/ecnec-approves-27-projects-53000-crore-taka)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-15T11:24:49.498Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-15T11:32:44.274Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153688633140193\"}"
+  },
+  {
+    "at": "2026-12-15T11:32:52.882Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134540353459930\"}"
   }
 ]
