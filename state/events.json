@@ -1,33 +1,5 @@
 [
   {
-    "at": "2026-12-15T04:40:55.129Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134443333459930 (https://utsabtv.com/awami-league-trying-provoke-civil-war-police-united-igp-razarbagh)"
-  },
-  {
-    "at": "2026-12-15T04:41:02.418Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1534770248717150\"}"
-  },
-  {
-    "at": "2026-12-15T04:43:38.189Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153656011140193 (https://utsabtv.com/iran-orders-armed-forces-break-us-naval-blockade)"
-  },
-  {
-    "at": "2026-12-15T04:43:45.135Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1156505387206224\"}"
-  },
-  {
-    "at": "2026-12-15T04:43:52.727Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134443789459930 (https://utsabtv.com/iran-orders-armed-forces-break-us-naval-blockade)"
-  },
-  {
-    "at": "2026-12-15T04:43:59.116Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1080201865090845\"}"
-  },
-  {
-    "at": "2026-12-15T04:47:03.058Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153656431140193 ()"
-  },
-  {
     "at": "2026-12-15T04:47:10.544Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1508691254478452\"}"
   },
@@ -158,5 +130,33 @@
   {
     "at": "2026-12-15T06:55:57.796Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2258172602246644\"}"
+  },
+  {
+    "at": "2026-12-15T06:59:48.617Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153665041140193 ()"
+  },
+  {
+    "at": "2026-12-15T06:59:54.159Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1830001824919246\"}"
+  },
+  {
+    "at": "2026-12-15T06:59:57.517Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134461399459930 ()"
+  },
+  {
+    "at": "2026-12-15T07:00:03.493Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1441124411436857\"}"
+  },
+  {
+    "at": "2026-12-15T07:00:07.024Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122602189533116 ()"
+  },
+  {
+    "at": "2026-12-15T07:00:12.569Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1492313149700781\"}"
+  },
+  {
+    "at": "2026-12-15T07:01:18.082Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
