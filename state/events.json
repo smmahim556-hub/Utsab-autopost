@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T06:41:31.988Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2946860032394917\"}"
-  },
-  {
-    "at": "2026-12-16T06:41:39.496Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134678059459930 (https://utsabtv.com/bgb-firm-position-prevent-infiltration-borders-mujibnagar-benapole)"
-  },
-  {
-    "at": "2026-12-16T06:41:46.576Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2253283485249854\"}"
-  },
-  {
-    "at": "2026-12-16T06:48:16.017Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153782887140193 (https://utsabtv.com/west-bengal-chinakuri-3-coal-mine-explosion-death-toll-18)"
-  },
-  {
     "at": "2026-12-16T06:48:22.114Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1042362185591279\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T08:03:04.591Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T08:12:56.809Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153789463140193 ()"
+  },
+  {
+    "at": "2026-12-16T08:13:03.149Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4133813073590832\"}"
+  },
+  {
+    "at": "2026-12-16T08:13:07.071Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134697979459930 ()"
+  },
+  {
+    "at": "2026-12-16T08:13:13.423Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1682090360067081\"}"
   }
 ]
