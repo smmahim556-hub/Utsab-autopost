@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T06:54:58.745Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153783919140193 (https://utsabtv.com/jamaat-ameer-urges-move-forward-not-dwell-past)"
-  },
-  {
-    "at": "2026-12-16T06:55:04.927Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1165333896106460\"}"
-  },
-  {
-    "at": "2026-12-16T06:55:10.310Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134684527459930 (https://utsabtv.com/jamaat-ameer-urges-move-forward-not-dwell-past)"
-  },
-  {
-    "at": "2026-12-16T06:55:16.378Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1548947980466590\"}"
-  },
-  {
     "at": "2026-12-16T06:58:07.518Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153784363140193 (https://utsabtv.com/bus-fire-gazipur-kaliakair-chandra-bus-stand-savar-paribahan)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T08:18:18.338Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T08:20:14.498Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153790357140193 ()"
+  },
+  {
+    "at": "2026-12-16T08:20:21.895Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2856523721415919\"}"
+  },
+  {
+    "at": "2026-12-16T08:20:27.107Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134699209459930 ()"
+  },
+  {
+    "at": "2026-12-16T08:20:33.316Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1491622776429803\"}"
   }
 ]
