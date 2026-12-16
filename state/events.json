@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-16T09:57:15.247Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134715733459930 ()"
-  },
-  {
-    "at": "2026-12-16T09:57:20.763Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1680290843800312\"}"
-  },
-  {
-    "at": "2026-12-16T09:57:41.449Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153798097140193 (https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo)"
-  },
-  {
-    "at": "2026-12-16T09:57:47.048Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1157204587299219\"}"
-  },
-  {
-    "at": "2026-12-16T09:57:51.687Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134716069459930 (https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo)"
-  },
-  {
-    "at": "2026-12-16T09:57:57.280Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1072226612565281\"}"
-  },
-  {
     "at": "2026-12-16T10:03:50.455Z",
     "text": "album on Page 872606492607357: 872606492607357_122153799267140193 https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-16T11:26:48.702Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T11:28:00.926Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153807685140193 ()"
+  },
+  {
+    "at": "2026-12-16T11:28:06.770Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1167565106189601\"}"
+  },
+  {
+    "at": "2026-12-16T11:28:10.200Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134731039459930 ()"
+  },
+  {
+    "at": "2026-12-16T11:28:16.153Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2333261364130835\"}"
+  },
+  {
+    "at": "2026-12-16T11:28:20.190Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122122897161533116 ()"
+  },
+  {
+    "at": "2026-12-16T11:28:25.400Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2642044326307468\"}"
   }
 ]
