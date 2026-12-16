@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-16T10:06:24.585Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153799789140193 (https://utsabtv.com/knf-shifting-hostages-location-conditions-surrender-colonel-vapual)"
-  },
-  {
     "at": "2026-12-16T10:06:31.992Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1690477742805303\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-16T11:42:09.972Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T11:58:28.330Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
