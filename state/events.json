@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T10:24:45.790Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-16T10:25:10.108Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153802135140193 (https://utsabtv.com/three-el-salvador-soldiers-killed-haiti-gang-clashes)"
-  },
-  {
-    "at": "2026-12-16T10:25:16.545Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2896320147420599\"}"
-  },
-  {
-    "at": "2026-12-16T10:25:24.896Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134720653459930 (https://utsabtv.com/three-el-salvador-soldiers-killed-haiti-gang-clashes)"
-  },
-  {
     "at": "2026-12-16T10:25:32.044Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29608380898815056\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T12:20:54.333Z",
     "text": "mirror: 872606492607357_122153811999140193 (video) -> Digital 1692587485845551"
+  },
+  {
+    "at": "2026-12-16T12:26:04.567Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153812773140193 ()"
+  },
+  {
+    "at": "2026-12-16T12:26:10.802Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2138318433544080\"}"
+  },
+  {
+    "at": "2026-12-16T12:26:14.922Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134751211459930 ()"
+  },
+  {
+    "at": "2026-12-16T12:26:21.702Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1708836337642730\"}"
   }
 ]
