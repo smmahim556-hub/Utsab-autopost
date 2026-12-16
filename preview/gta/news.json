@@ -1,45 +1,45 @@
 {
- "head1": "জিটিএ সিক্সের দামে বড় ছাড়",
- "head2": "বড়দিনের আগেই বিশেষ সুযোগ",
- "caption": "জিটিএ সিক্স গেমারদের জন্য বছরের সবচেয়ে বড় সুখবর। বড়দিনের উৎসব উপলক্ষে গেমটির দামে প্রথমবারের মতো বড় ছাড় দেওয়া হয়েছে।",
+ "head1": "জিটিএ সিক্স নিয়ে",
+ "head2": "এপিক গেমসের বড় দাবি",
+ "caption": "জিটিএ সিক্সের মতো বিশাল গেম কি এআই দিয়ে বানানো সম্ভব? এপিক গেমসের নির্বাহীর এক বিস্ফোরক মন্তব্য নিয়ে তোলপাড় গেমিং দুনিয়া।",
  "lines": [
   {
-   "say": "জিটিএ সিক্স গেমারদের জন্য চলে এলো বছরের সবচেয়ে বড় সুখবর।",
-   "sub": "জিটিএ সিক্স গেমারদের জন্য সুখবর"
+   "say": "জিটিএ সিক্স নিয়ে এক বিস্ফোরক মন্তব্য করেছেন এপিক গেমসের একজন নির্বাহী।",
+   "sub": "জিটিএ 6 নিয়ে এপিক গেমসের মন্তব্য"
   },
   {
-   "say": "বড়দিন উপলক্ষে প্লে-স্টেশন ফাইভ কনসোলে গেমটির দামে প্রথমবারের মতো ছাড় দেওয়া হয়েছে।",
-   "sub": "PS5-এ প্রথমবারের মতো ছাড়"
+   "say": "তার মতে, জিটিএ সিক্সের মতো বিশাল গেম এখন কৃত্রিম বুদ্ধিমত্তা বা এআই-এর নাগালের বাইরে নয়।",
+   "sub": "এআই-এর নাগালের মধ্যেই জিটিএ 6"
   },
   {
-   "say": "মুক্তির অল্প সময়ের মধ্যেই এমন অফার গেমারদের মাঝে ব্যাপক সাড়া ফেলেছে।",
-   "sub": "অল্প সময়েই বিশেষ অফার"
+   "say": "তিনি বিশ্বাস করেন, এআই ব্যবহার করে মাত্র কয়েক মাসেই এমন গেম তৈরি করা সম্ভব।",
+   "sub": "কয়েক মাসেই তৈরি সম্ভব এমন গেম"
   },
   {
-   "say": "সি-নেট এবং লাইফহ্যাকারসহ আন্তর্জাতিক সংবাদমাধ্যমগুলো এই খবরের সত্যতা নিশ্চিত করেছে।",
-   "sub": "আন্তর্জাতিক সংবাদমাধ্যমে খবরটি নিশ্চিত"
+   "say": "তবে মানুষের প্রয়োজন হবে শুধুমাত্র গেমটি কতটা আনন্দদায়ক তা যাচাই করার জন্য।",
+   "sub": "মানুষের কাজ শুধু গেম যাচাই করা"
   },
   {
-   "say": "যারা এখনো গেমটি কেনেননি, তাদের জন্য এটিই হতে পারে সেরা সময়।",
-   "sub": "গেমটি কেনার এটাই সেরা সময়"
+   "say": "এই যাচাইকরণ প্রক্রিয়া সম্পন্ন করতে বড়জোর কয়েক মাস সময় লাগতে পারে।",
+   "sub": "যাচাই করতে লাগবে মাত্র কয়েক মাস"
   },
   {
-   "say": "জিটিএ সিক্সের এই বিশেষ ছাড় নিয়ে আপনার মতামত কী? আমাদের কমেন্টে জানান।",
+   "say": "এআই-এর এই সক্ষমতা নিয়ে আপনার মতামত কী? কমেন্টে জানান।",
    "sub": "আপনার মতামত কমেন্টে জানান"
   }
  ],
  "model": "gemini-3-flash-preview",
  "sources": [],
  "context": [
-  "- GTA 6 hides a rare, free car you can completely miss in Chapter 3 - Mashable (Mon, 14 Dec 2026)",
-  "- ‘GTA 6’ Players Are Hunting And Killing NPCs For Their Clothing - Forbes (Mon, 14 Dec 2026)",
-  "- GTA 6 Just Got Its First Discount Before Christmas - Lifehacker (Mon, 14 Dec 2026)",
-  "- GTA 6 Is Just A Cozy Life Sim With Guns - GameSpot (Mon, 14 Dec 2026)",
-  "- GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader - Huntress (Mon, 14 Dec 2026)",
-  "- 'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies - Polygon.com (Mon, 14 Dec 2026)",
-  "- GTA 6 players discover abandoned car hiding a stash that could make you a small fortune - GAMINGbible (Mon, 14 Dec 2026)",
-  "- One-Eyed Willie’s GTA 6 Location – How to Unlock the Auto Shop - VICE (Mon, 14 Dec 2026)",
-  "- The PS5 has faced shortages since 2020, and GTA 6 sold it out again - qz.com (Mon, 14 Dec 2026)",
-  "- Modder builds functioning PS2 emulator inside GTA 6's in-game console — GTA: Vice City Stories is among the games you can play on Jason’s TV - Tom's Hardware (Mon, 14 Dec 2026)"
+  "- After 60 Hours in GTA 6, I Hit a Wall. These 6 Settings Rekindled the Spark - PCMag (Tue, 15 Dec 2026)",
+  "- Where To Find The Secret ‘GTA 6’ DSLR Camera, A Permanent Item - Forbes (Tue, 15 Dec 2026)",
+  "- Is GTA 6 Getting More Chapters? What Rockstar Has Said About DLC - VICE (Tue, 15 Dec 2026)",
+  "- GTA 6 unofficial VODKA PC port gains up to 20% performance and exceeds 40 FPS with ray tracing on RTX 5080 - TweakTown (Tue, 15 Dec 2026)",
+  "- Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months - PC Gamer (Tue, 15 Dec 2026)",
+  "- My Best GTA 6 Driving Tips, From Stealing Cars to Flipping Off Other Drivers - Lifehacker (Tue, 15 Dec 2026)",
+  "- Rutgers Alumni Part of GTA 6 Phenomenon - Rutgers University (Tue, 15 Dec 2026)",
+  "- GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader - Huntress (Wed, 16 Dec 2026)",
+  "- GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be Saved - HotCars (Tue, 15 Dec 2026)",
+  "- Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop - IGN (Tue, 15 Dec 2026)"
  ]
 }
