@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-16T09:45:12.997Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"956436350771054\"}"
-  },
-  {
     "at": "2026-12-16T09:45:18.471Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134713951459930 (https://utsabtv.com/india-jaishankar-victory-day-message-future-oriented-constructive-ties-bangladesh)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-16T10:29:36.334Z",
     "text": "mirror: 872606492607357_122153802813140193 (video) -> Digital 1645762017567434"
+  },
+  {
+    "at": "2026-12-16T10:40:09.832Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
