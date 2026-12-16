@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-15T22:37:38.702Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1164236316494886\"}"
-  },
-  {
-    "at": "2026-12-15T22:45:14.929Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2085692246152450\"}"
-  },
-  {
-    "at": "2026-12-15T22:45:21.107Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1716354659875361\"}"
-  },
-  {
-    "at": "2026-12-15T22:52:58.456Z",
-    "text": "prayer reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153750007140193\"}"
-  },
-  {
     "at": "2026-12-15T22:53:07.462Z",
     "text": "prayer reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134627821459930\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T04:02:41.003Z",
     "text": "voice reel skipped: ElevenLabs credits left 143, need 422"
+  },
+  {
+    "at": "2026-12-16T04:13:37.189Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153771979140193 ()"
+  },
+  {
+    "at": "2026-12-16T04:13:43.660Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1031461316684134\"}"
+  },
+  {
+    "at": "2026-12-16T04:13:47.618Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134655325459930 ()"
+  },
+  {
+    "at": "2026-12-16T04:13:53.226Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1165876039769513\"}"
   }
 ]
