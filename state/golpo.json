@@ -118,7 +118,6 @@
     "2026-12-15-eve"
   ],
   "log": [
-    "2026-12-11T13:32:52.006Z thumb set 1195009529719889",
     "2026-12-11T13:32:53.733Z thumb set 1156646316970133",
     "2026-12-11T13:32:55.278Z thumb set 1251422750881566",
     "2026-12-12T08:59:42.674Z rendered ep50-ford-horseless 51.8s",
@@ -177,7 +176,8 @@
     "2026-12-15T13:33:16.330Z thumb set 1173374741944158",
     "2026-12-15T13:33:17.817Z thumb set 1004430092315829",
     "2026-12-15T13:33:20.122Z thumb set 1491732083102620",
-    "2026-12-16T08:56:28.641Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 15 credits remaining, while 16 credits"
+    "2026-12-16T08:56:28.641Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 15 credits remaining, while 16 credits",
+    "2026-12-16T13:27:23.146Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 15 credits remaining, while 24 credits"
   ],
   "reels": {
     "ep01-archimedes": {
