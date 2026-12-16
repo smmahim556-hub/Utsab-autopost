@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T10:06:31.992Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1690477742805303\"}"
-  },
-  {
-    "at": "2026-12-16T10:06:41.381Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134717659459930 (https://utsabtv.com/knf-shifting-hostages-location-conditions-surrender-colonel-vapual)"
-  },
-  {
-    "at": "2026-12-16T10:06:49.495Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1118496671189416\"}"
-  },
-  {
-    "at": "2026-12-16T10:09:20.844Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-16T10:13:59.742Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153800413140193 (https://utsabtv.com/pm-attends-bangabandhu-victory-day-programme)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T11:58:28.330Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T12:01:03.419Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153810253140193 ()"
+  },
+  {
+    "at": "2026-12-16T12:01:12.832Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1644815936765482\"}"
+  },
+  {
+    "at": "2026-12-16T12:01:16.923Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134741899459930 ()"
+  },
+  {
+    "at": "2026-12-16T12:01:24.253Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1221415550851938\"}"
   }
 ]
