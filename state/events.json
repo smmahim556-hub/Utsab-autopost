@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-16T10:04:12.939Z",
-    "text": "mirror: 872606492607357_122153798523140193 (video) -> Digital 1591068853067836"
-  },
-  {
     "at": "2026-12-16T10:06:24.585Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153799789140193 (https://utsabtv.com/knf-shifting-hostages-location-conditions-surrender-colonel-vapual)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-16T11:34:02.729Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134731723459930\"}"
+  },
+  {
+    "at": "2026-12-16T11:42:09.972Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
