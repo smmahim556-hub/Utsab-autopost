@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T09:00:24.478Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134703697459930 ()"
-  },
-  {
-    "at": "2026-12-16T09:00:29.527Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1029320779671396\"}"
-  },
-  {
-    "at": "2026-12-16T09:05:12.098Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-16T09:09:46.884Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1689966625858722\"}"
-  },
-  {
     "at": "2026-12-16T09:09:53.250Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1206527491946627\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T10:09:20.844Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T10:13:59.742Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153800413140193 (https://utsabtv.com/pm-attends-bangabandhu-victory-day-programme)"
+  },
+  {
+    "at": "2026-12-16T10:14:05.770Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2316856565828405\"}"
+  },
+  {
+    "at": "2026-12-16T10:14:13.929Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134718487459930 (https://utsabtv.com/pm-attends-bangabandhu-victory-day-programme)"
+  },
+  {
+    "at": "2026-12-16T10:14:20.544Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1541744511207008\"}"
   }
 ]
