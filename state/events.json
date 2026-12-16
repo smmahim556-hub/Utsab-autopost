@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T10:27:15.041Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1154297604320567\"}"
-  },
-  {
-    "at": "2026-12-16T10:29:36.334Z",
-    "text": "mirror: 872606492607357_122153802813140193 (video) -> Digital 1645762017567434"
-  },
-  {
-    "at": "2026-12-16T10:40:09.832Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-16T10:45:35.015Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2682578312183070\"}"
-  },
-  {
     "at": "2026-12-16T10:45:40.621Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1537007015157707\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T12:30:37.564Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1864657024549996\"}"
+  },
+  {
+    "at": "2026-12-16T12:39:24.625Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153814195140193 (https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing)"
+  },
+  {
+    "at": "2026-12-16T12:39:30.683Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1477580970549535\"}"
+  },
+  {
+    "at": "2026-12-16T12:39:36.984Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134764765459930 (https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing)"
+  },
+  {
+    "at": "2026-12-16T12:39:43.213Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1566796095500549\"}"
   }
 ]
