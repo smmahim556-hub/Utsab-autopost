@@ -12,13 +12,18 @@
     "TOP5": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
     "https://utsabtv.com/jairo-president-meets-prime-minister-calls-increased-japanese-investment-bangladesh",
@@ -65,7 +70,8 @@
     "https://utsabtv.com/government-establish-503-technical-schools-colleges-countrywide",
     "https://utsabtv.com/geminid-meteor-shower-today-green-fireballs-december-2026",
     "https://utsabtv.com/g20-summit-begins-today-miami-world-leaders-putin-video-link",
-    "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live"
+    "https://utsabtv.com/awami-league-leaders-wife-vandalises-hospital-building-facebook-live",
+    "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing"
   ],
   "quiz": {
     "q": "বাংলাদেশের একমাত্র পাহাড়ি দ্বীপ কোনটি?",
