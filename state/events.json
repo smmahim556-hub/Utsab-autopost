@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-16T08:43:27.118Z",
-    "text": "mirror: 872606492607357_122153791689140193 (video) -> Digital 1054563887675943"
-  },
-  {
-    "at": "2026-12-16T08:43:32.389Z",
-    "text": "mirror: 872606492607357_122153792073140193 (video) -> Digital 1483827393219746"
-  },
-  {
-    "at": "2026-12-16T08:49:35.583Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-16T09:00:16.504Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153793111140193 ()"
-  },
-  {
     "at": "2026-12-16T09:00:21.737Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1177466168209674\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-16T10:04:12.939Z",
     "text": "mirror: 872606492607357_122153798523140193 (video) -> Digital 1591068853067836"
+  },
+  {
+    "at": "2026-12-16T10:06:24.585Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153799789140193 (https://utsabtv.com/knf-shifting-hostages-location-conditions-surrender-colonel-vapual)"
+  },
+  {
+    "at": "2026-12-16T10:06:31.992Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1690477742805303\"}"
+  },
+  {
+    "at": "2026-12-16T10:06:41.381Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134717659459930 (https://utsabtv.com/knf-shifting-hostages-location-conditions-surrender-colonel-vapual)"
+  },
+  {
+    "at": "2026-12-16T10:06:49.495Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1118496671189416\"}"
   }
 ]
