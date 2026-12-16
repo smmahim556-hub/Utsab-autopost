@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-16T05:26:45.223Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134669623459930 (https://utsabtv.com/video-of-teen-girl-paraded-with-chain-around-waist-in-sylhet-spreads-online)"
-  },
-  {
     "at": "2026-12-16T05:26:50.947Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1258819363750277\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-16T06:58:25.826Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1026791847165837\"}"
+  },
+  {
+    "at": "2026-12-16T07:01:24.769Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
