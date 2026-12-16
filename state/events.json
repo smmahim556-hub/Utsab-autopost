@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-16T11:33:55.879Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153808213140193\"}"
-  },
-  {
-    "at": "2026-12-16T11:34:02.729Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134731723459930\"}"
-  },
-  {
-    "at": "2026-12-16T11:42:09.972Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-16T11:58:28.330Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-16T13:33:02.997Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1465563669076262\"}"
+  },
+  {
+    "at": "2026-12-16T14:01:53.231Z",
+    "text": "album on Page 872606492607357: 872606492607357_122153820723140193 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing"
+  },
+  {
+    "at": "2026-12-16T14:02:04.896Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122134777251459930 https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing"
+  },
+  {
+    "at": "2026-12-16T14:02:11.234Z",
+    "text": "mirror: 872606492607357_122153820375140193 (video) -> Digital 4470559266494247"
   }
 ]
