@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-16T06:15:07.689Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1566131808667094\"}"
-  },
-  {
     "at": "2026-12-16T06:35:22.975Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153781555140193 (https://utsabtv.com/sovereignty-needs-skilled-science-minded-patriotic-citizens-alongside-military-pm)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-16T07:32:13.118Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T07:47:17.388Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
