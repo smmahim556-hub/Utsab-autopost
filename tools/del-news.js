@@ -2,7 +2,7 @@
 // Writes state/del-news-probe.json (no tokens).
 const fs = require('fs'), path = require('path');
 const G = 'https://graph.facebook.com/v26.0', T = process.env.FB_USER_TOKEN;
-const MATCH = new RegExp(process.env.MATCH || '^(সর্বশেষ সংবাদ|আজকের শীর্ষ ৫)[\s\S]*বঙ্গবন্ধু');
+const MATCH = new RegExp(process.env.MATCH || '^(সর্বশেষ সংবাদ|আজকের শীর্ষ ৫)[^]*বঙ্গবন্ধু');
 const PAGES = ['872606492607357', '1276101408920358', '1406430145892267', '1417588244778601'];
 const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: e.message }));
 (async () => {
