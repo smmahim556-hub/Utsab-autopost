@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-16T08:29:50.720Z",
-    "text": "mirror: 872606492607357_122153790705140193 (video) -> Digital 1214931511059374"
-  },
-  {
-    "at": "2026-12-16T08:33:37.732Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-16T08:35:01.277Z",
-    "text": "mirror: 872606492607357_122153791251140193 (video) -> Digital 1832401548024920"
-  },
-  {
     "at": "2026-12-16T08:43:27.118Z",
     "text": "mirror: 872606492607357_122153791689140193 (video) -> Digital 1054563887675943"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-16T09:57:57.280Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1072226612565281\"}"
+  },
+  {
+    "at": "2026-12-16T10:03:50.455Z",
+    "text": "album on Page 872606492607357: 872606492607357_122153799267140193 https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo"
+  },
+  {
+    "at": "2026-12-16T10:04:06.911Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122134716903459930 https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo"
+  },
+  {
+    "at": "2026-12-16T10:04:12.939Z",
+    "text": "mirror: 872606492607357_122153798523140193 (video) -> Digital 1591068853067836"
   }
 ]
