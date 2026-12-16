@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-16T07:55:13.784Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1607312494758016\"}"
-  },
-  {
-    "at": "2026-12-16T07:55:16.717Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134696335459930 ()"
-  },
-  {
-    "at": "2026-12-16T07:55:23.380Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1475396164766343\"}"
-  },
-  {
-    "at": "2026-12-16T08:03:04.591Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-16T08:12:56.809Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153789463140193 ()"
-  },
-  {
     "at": "2026-12-16T08:13:03.149Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4133813073590832\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-16T09:37:21.280Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-16T09:39:37.622Z",
+    "text": "mirror: 872606492607357_122153795793140193 (video) -> Digital 1470163024745115"
+  },
+  {
+    "at": "2026-12-16T09:40:29.829Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153796159140193 (https://utsabtv.com/terminal-3-flight-operations-change-today-flight-schedule)"
+  },
+  {
+    "at": "2026-12-16T09:40:36.120Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1158348636980742\"}"
+  },
+  {
+    "at": "2026-12-16T09:40:43.051Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134712895459930 (https://utsabtv.com/terminal-3-flight-operations-change-today-flight-schedule)"
+  },
+  {
+    "at": "2026-12-16T09:40:50.230Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2337052926857229\"}"
   }
 ]
