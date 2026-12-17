@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-17T06:45:13.219Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153888967140193 (https://utsabtv.com/shariatpur-banned-awami-league-attack-additional-sp-three-injured-jazira)"
-  },
-  {
-    "at": "2026-12-17T06:45:19.367Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1202330808853450\"}"
-  },
-  {
-    "at": "2026-12-17T06:45:24.251Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134901295459930 (https://utsabtv.com/shariatpur-banned-awami-league-attack-additional-sp-three-injured-jazira)"
-  },
-  {
-    "at": "2026-12-17T06:45:30.088Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1459289729699778\"}"
-  },
-  {
-    "at": "2026-12-17T06:47:56.800Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153889423140193 (https://utsabtv.com/sustainable-development-not-possible-leaving-villages-behind-president)"
-  },
-  {
-    "at": "2026-12-17T06:48:02.724Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2612241599201315\"}"
-  },
-  {
     "at": "2026-12-17T06:48:08.618Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134901997459930 (https://utsabtv.com/sustainable-development-not-possible-leaving-villages-behind-president)"
   },
@@ -156,7 +132,31 @@
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1639658773984598\"}"
   },
   {
-    "at": "2026-12-17T08:02:09.701Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 466"
+    "at": "2026-12-17T08:02:37.075Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153895777140193 ()"
+  },
+  {
+    "at": "2026-12-17T08:02:43.373Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1498892035684326\"}"
+  },
+  {
+    "at": "2026-12-17T08:02:46.296Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134913709459930 ()"
+  },
+  {
+    "at": "2026-12-17T08:02:51.571Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1482564344048203\"}"
+  },
+  {
+    "at": "2026-12-17T08:02:55.133Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122123117211533116 ()"
+  },
+  {
+    "at": "2026-12-17T08:03:00.638Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1166706366328616\"}"
+  },
+  {
+    "at": "2026-12-17T08:04:08.071Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
