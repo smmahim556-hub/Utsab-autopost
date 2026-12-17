@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-17T11:10:49.173Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-17T11:26:40.700Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-17T11:32:38.873Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122153912859140193\"}"
-  },
-  {
-    "at": "2026-12-17T11:32:50.566Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134947033459930\"}"
-  },
-  {
-    "at": "2026-12-17T11:41:55.554Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-17T11:57:05.012Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-17T12:03:09.285Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 504"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-17T14:08:57.327Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1436475031614372\"}"
+  },
+  {
+    "at": "2026-12-17T14:13:14.869Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153927415140193 ()"
+  },
+  {
+    "at": "2026-12-17T14:13:20.208Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1384999133619523\"}"
+  },
+  {
+    "at": "2026-12-17T14:13:23.847Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134968171459930 ()"
+  },
+  {
+    "at": "2026-12-17T14:13:29.760Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2765326580569370\"}"
+  },
+  {
+    "at": "2026-12-17T14:13:32.765Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122123202741533116 ()"
+  },
+  {
+    "at": "2026-12-17T14:13:38.033Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"4503789663207196\"}"
   }
 ]
