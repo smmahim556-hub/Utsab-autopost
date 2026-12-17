@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-17T05:57:29.076Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153885337140193 ()"
-  },
-  {
-    "at": "2026-12-17T05:57:35.297Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1468711564909646\"}"
-  },
-  {
-    "at": "2026-12-17T05:57:38.402Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134895841459930 ()"
-  },
-  {
-    "at": "2026-12-17T05:57:45.046Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1745545137302079\"}"
-  },
-  {
     "at": "2026-12-17T05:57:48.673Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122123092611533116 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-17T07:48:31.318Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-17T07:52:27.115Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153893689140193 (https://utsabtv.com/gopalganj-temperature-9-8-degree-cold-wave-hits-low-income-people)"
+  },
+  {
+    "at": "2026-12-17T07:52:34.491Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1160425066836418\"}"
+  },
+  {
+    "at": "2026-12-17T07:52:42.679Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134911429459930 (https://utsabtv.com/gopalganj-temperature-9-8-degree-cold-wave-hits-low-income-people)"
+  },
+  {
+    "at": "2026-12-17T07:52:49.938Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1698980561961762\"}"
   }
 ]
