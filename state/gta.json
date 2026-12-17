@@ -383,11 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-12T06:51:40.246Z news: জিটিএ সিক্সে ডিএসএলআর ক্যামেরা / গেমের ভেতরেই প্রফেশনাল ফটোগ্রাফি (gemini-3-flash-preview)",
-  "2026-12-12T06:52:52.615Z reel 1169599045619414 on 872606492607357",
-  "2026-12-12T06:53:02.078Z reel 4495095713968281 on 1276101408920358",
-  "2026-12-12T06:53:11.430Z reel 4912304722388991 on 1406430145892267",
-  "2026-12-12T14:51:47.250Z fact: একটিমাত্র রিভিউতেই ধস! / জিটিএ সিক্সের রেকর্ড হাতছাড়া (gemini-3.5-flash)",
   "2026-12-12T14:52:51.181Z reel 1195849172781427 on 872606492607357",
   "2026-12-12T14:53:03.256Z reel 1454014619773902 on 1276101408920358",
   "2026-12-12T14:53:15.192Z reel 1198788393104543 on 1406430145892267",
@@ -442,6 +437,11 @@
   "2026-12-17T06:51:14.057Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-17T06:51:14.164Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-17T06:51:14.221Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-17T06:51:14.222Z error: ElevenLabs failed"
+  "2026-12-17T06:51:14.222Z error: ElevenLabs failed",
+  "2026-12-17T14:52:45.622Z fact: জিটিএ সিক্সে নিজের গান / চমকে গেলেন বিখ্যাত গায়ক (gemini-3.5-flash)",
+  "2026-12-17T14:52:46.008Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-17T14:52:46.135Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-17T14:52:46.294Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-17T14:52:46.295Z error: ElevenLabs failed"
  ]
 }
