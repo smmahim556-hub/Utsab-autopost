@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-17T03:32:06.291Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-17T03:33:06.925Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-17T03:33:57.202Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-17T03:35:19.082Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-17T03:36:17.322Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-17T06:16:02.390Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1663509882183300\"}"
+  },
+  {
+    "at": "2026-12-17T06:36:42.973Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153887827140193 (https://utsabtv.com/west-bengal-chinakuri-coal-mine-explosion-death-toll-33)"
+  },
+  {
+    "at": "2026-12-17T06:36:49.417Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2449019158966628\"}"
+  },
+  {
+    "at": "2026-12-17T06:36:58.147Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134900215459930 (https://utsabtv.com/west-bengal-chinakuri-coal-mine-explosion-death-toll-33)"
+  },
+  {
+    "at": "2026-12-17T06:37:04.843Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2140569810165866\"}"
   }
 ]
