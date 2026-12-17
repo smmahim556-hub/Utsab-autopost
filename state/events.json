@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-17T08:34:57.989Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-17T08:50:37.002Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-17T09:00:13.650Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153899059140193 ()"
-  },
-  {
-    "at": "2026-12-17T09:00:19.533Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1067907856361854\"}"
-  },
-  {
     "at": "2026-12-17T09:00:23.648Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134922103459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-17T10:23:32.649Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-17T10:28:49.318Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153907885140193 (https://utsabtv.com/israeli-strike-kills-four-nepali-peacekeepers-nepal-pm-demands-action)"
+  },
+  {
+    "at": "2026-12-17T10:28:55.487Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1875021350192426\"}"
+  },
+  {
+    "at": "2026-12-17T10:29:01.106Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134939581459930 (https://utsabtv.com/israeli-strike-kills-four-nepali-peacekeepers-nepal-pm-demands-action)"
+  },
+  {
+    "at": "2026-12-17T10:29:07.029Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1237701265585442\"}"
   }
 ]
