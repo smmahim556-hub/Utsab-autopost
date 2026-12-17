@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-17T01:06:13.591Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1560510959236968\"}"
-  },
-  {
     "at": "2026-12-17T01:10:56.708Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1666490018086113\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-17T03:31:12.246Z",
     "text": "otd FAILED: Cannot read properties of undefined (reading 'wikitext')"
+  },
+  {
+    "at": "2026-12-17T03:32:06.291Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
