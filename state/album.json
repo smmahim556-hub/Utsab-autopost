@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/bangladesh-bowl-second-day-sylhet-test-west-indies",
     "https://utsabtv.com/prime-minister-tarique-rahman-pays-tribute-ziaur-rahman-khaleda-zia-graves",
     "https://utsabtv.com/prime-minister-joins-parade-national-revolution-solidarity-day",
     "https://utsabtv.com/india-situation-could-be-worse-than-bangladesh-nepal-jharkhand-minister-irfan-ansari",
@@ -99,27 +98,18 @@
     "https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo",
     "https://utsabtv.com/pm-attends-bangabandhu-victory-day-programme",
     "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing",
-    "https://utsabtv.com/three-el-salvador-soldiers-killed-haiti-gang-clashes"
+    "https://utsabtv.com/three-el-salvador-soldiers-killed-haiti-gang-clashes",
+    "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman"
   ],
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/victory-day-celebrated-bangladesh-embassy-tokyo",
-    "1200": "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing",
-    "1320": "https://utsabtv.com/three-el-salvador-soldiers-killed-haiti-gang-clashes"
+    "960": "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman"
   },
   "failedAt": 1796659266719
 }
