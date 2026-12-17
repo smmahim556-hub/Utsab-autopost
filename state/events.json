@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-17T05:25:56.875Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2608289976334170\"}"
-  },
-  {
     "at": "2026-12-17T05:55:06.168Z",
     "text": "posted to Page 872606492607357: 872606492607357_122153884929140193 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-17T07:04:02.001Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122134904061459930\"}"
+  },
+  {
+    "at": "2026-12-17T07:15:14.477Z",
+    "text": "mirror: 872606492607357_122153891625140193 (video) -> Digital 1194377736864449"
   }
 ]
