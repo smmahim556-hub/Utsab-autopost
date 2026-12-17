@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-17T07:57:02.749Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1638103327601992\"}"
-  },
-  {
     "at": "2026-12-17T07:57:11.529Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134912737459930 (https://utsabtv.com/rangamati-protest-indian-products-burnt-airspace-violation-border-killing)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-17T09:39:14.035Z",
     "text": "mirror: 872606492607357_122153902653140193 (video) -> Digital 1687993582792443"
+  },
+  {
+    "at": "2026-12-17T09:51:43.120Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
