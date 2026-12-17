@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-17T06:48:08.618Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122134901997459930 (https://utsabtv.com/sustainable-development-not-possible-leaving-villages-behind-president)"
-  },
-  {
-    "at": "2026-12-17T06:48:14.666Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2194994544737829\"}"
-  },
-  {
-    "at": "2026-12-17T06:59:54.101Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122153890833140193 ()"
-  },
-  {
-    "at": "2026-12-17T07:00:00.426Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"5003457019901877\"}"
-  },
-  {
     "at": "2026-12-17T07:00:03.778Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122134903437459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-17T08:04:08.071Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-17T08:17:04.436Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122153896845140193 ()"
+  },
+  {
+    "at": "2026-12-17T08:17:10.819Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1703249024718661\"}"
+  },
+  {
+    "at": "2026-12-17T08:17:14.151Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122134915185459930 ()"
+  },
+  {
+    "at": "2026-12-17T08:17:20.836Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1952165528879780\"}"
   }
 ]
