@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/prime-minister-tarique-rahman-pays-tribute-ziaur-rahman-khaleda-zia-graves",
     "https://utsabtv.com/prime-minister-joins-parade-national-revolution-solidarity-day",
     "https://utsabtv.com/india-situation-could-be-worse-than-bangladesh-nepal-jharkhand-minister-irfan-ansari",
     "https://utsabtv.com/gadi-eisenkot-mandate-form-government-israel-netanyahu",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/pm-attends-bangabandhu-victory-day-programme",
     "https://utsabtv.com/nvidia-ceo-jensen-huang-admits-more-foreign-affairs-congress-hearing",
     "https://utsabtv.com/three-el-salvador-soldiers-killed-haiti-gang-clashes",
-    "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman"
+    "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman",
+    "https://utsabtv.com/hsia-third-terminal-24-million-passengers-reduce-sufferings"
   ],
   "date": "2026-12-17",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman"
+    "960": "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman",
+    "1200": "https://utsabtv.com/hsia-third-terminal-24-million-passengers-reduce-sufferings"
   },
   "failedAt": 1796659266719
 }
