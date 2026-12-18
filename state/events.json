@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-18T03:37:18.316Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1720636526081491\"}"
-  },
-  {
     "at": "2026-12-18T03:37:22.304Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135069613459930 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-18T07:15:21.485Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1381772293970627\"}"
+  },
+  {
+    "at": "2026-12-18T07:17:24.446Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
