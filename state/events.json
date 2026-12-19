@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-19T12:01:38.948Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 409"
-  },
-  {
     "at": "2026-12-19T12:07:49.258Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1237510228845050\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-19T14:34:11.942Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2050440122285713\"}"
+  },
+  {
+    "at": "2026-12-19T15:02:24.774Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 395"
   }
 ]
