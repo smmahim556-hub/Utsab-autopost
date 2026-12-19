@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-19T10:58:30.256Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135321331459930 (https://utsabtv.com/govt-stipend-one-crore-students-inauguration-december-30)"
-  },
-  {
-    "at": "2026-12-19T10:58:35.576Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1772112211066652\"}"
-  },
-  {
-    "at": "2026-12-19T11:02:48.494Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154124323140193 (https://utsabtv.com/chinakuri-coal-mine-11-more-bodies-recovered-death-toll-42)"
-  },
-  {
     "at": "2026-12-19T11:02:54.011Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1848120746435406\"}"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-19T11:30:49.308Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-19T11:31:32.533Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-19T11:31:32.888Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-19T11:31:33.137Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
