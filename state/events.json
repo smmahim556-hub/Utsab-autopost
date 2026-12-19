@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-19T10:58:35.576Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1772112211066652\"}"
-  },
-  {
     "at": "2026-12-19T11:02:48.494Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154124323140193 (https://utsabtv.com/chinakuri-coal-mine-11-more-bodies-recovered-death-toll-42)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-19T11:42:21.827Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-19T11:57:24.414Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
