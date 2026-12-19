@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-19T03:38:44.191Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-19T03:39:40.171Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-19T03:40:57.998Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-19T03:41:51.798Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-19T03:43:18.974Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-19T05:26:32.317Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2042063903129807\"}"
+  },
+  {
+    "at": "2026-12-19T05:31:32.926Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154097929140193 (https://utsabtv.com/four-local-spies-arrested-foreign-intelligence-links-db)"
+  },
+  {
+    "at": "2026-12-19T05:31:39.345Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1486334533712979\"}"
+  },
+  {
+    "at": "2026-12-19T05:31:45.590Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135266713459930 (https://utsabtv.com/four-local-spies-arrested-foreign-intelligence-links-db)"
+  },
+  {
+    "at": "2026-12-19T05:31:52.313Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1169401326017837\"}"
   }
 ]
