@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-19T13:29:48.128Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135341977459930 ()"
-  },
-  {
-    "at": "2026-12-19T13:29:54.090Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1653406989802896\"}"
-  },
-  {
     "at": "2026-12-19T13:29:57.802Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122123667861533116 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-19T16:02:18.752Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122135371437459930 https://utsabtv.com/three-ships-attacked-black-sea-romania-f16-black-hawk-drones"
+  },
+  {
+    "at": "2026-12-19T16:06:07.556Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154154365140193\"}"
+  },
+  {
+    "at": "2026-12-19T16:06:12.524Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135372319459930\"}"
   }
 ]
