@@ -156,7 +156,7 @@
     "text": "mirror: 872606492607357_122154107919140193 (video) -> Digital 1169542692665112"
   },
   {
-    "at": "2026-12-19T08:02:06.598Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 440"
+    "at": "2026-12-19T08:02:33.857Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
