@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/gadi-eisenkot-mandate-form-government-israel-netanyahu",
     "https://utsabtv.com/33-platoon-bgb-deployed-industrial-areas-dhaka-gazipur-narayanganj",
     "https://utsabtv.com/bnp-factions-clash-fatickhari-two-injured-road-blockade",
     "https://utsabtv.com/eisenkot-open-to-netanyahu-in-new-government",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/buet-alumni-delegation-courtesy-call-prime-minister-tarique-rahman",
     "https://utsabtv.com/hsia-third-terminal-24-million-passengers-reduce-sufferings",
     "https://utsabtv.com/awami-league-chapter-closed-josna-will-not-return-hasnat-abdullah",
-    "https://utsabtv.com/knf-drone-border-airspace-security-editorial"
+    "https://utsabtv.com/knf-drone-border-airspace-security-editorial",
+    "https://utsabtv.com/cumilla-police-special-raids-161-arrested"
   ],
   "date": "2026-12-19",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/knf-drone-border-airspace-security-editorial"
+    "960": "https://utsabtv.com/knf-drone-border-airspace-security-editorial",
+    "1200": "https://utsabtv.com/cumilla-police-special-raids-161-arrested"
   },
   "failedAt": 1796659266719
 }
