@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-19T10:07:28.432Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-19T10:22:54.954Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-19T10:23:59.364Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154119967140193 ()"
-  },
-  {
-    "at": "2026-12-19T10:24:05.188Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2262408721324265\"}"
-  },
-  {
     "at": "2026-12-19T10:24:08.708Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135313375459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-19T10:58:35.576Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1772112211066652\"}"
+  },
+  {
+    "at": "2026-12-19T11:02:48.494Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154124323140193 (https://utsabtv.com/chinakuri-coal-mine-11-more-bodies-recovered-death-toll-42)"
+  },
+  {
+    "at": "2026-12-19T11:02:54.011Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1848120746435406\"}"
+  },
+  {
+    "at": "2026-12-19T11:02:58.979Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135322111459930 (https://utsabtv.com/chinakuri-coal-mine-11-more-bodies-recovered-death-toll-42)"
+  },
+  {
+    "at": "2026-12-19T11:03:03.997Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1720472629635708\"}"
   }
 ]
