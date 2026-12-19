@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-19T10:27:50.756Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154120573140193 (https://utsabtv.com/madaripur-banned-awami-league-joint-forces-clash-one-killed)"
-  },
-  {
     "at": "2026-12-19T10:27:58.887Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2099266194125902\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-19T11:08:47.238Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1910541133696226\"}"
+  },
+  {
+    "at": "2026-12-19T11:10:36.979Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
