@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-19T06:43:28.241Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1181169448225589\"}"
-  },
-  {
     "at": "2026-12-19T06:43:36.016Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135284125459930 (https://utsabtv.com/knf-drone-border-airspace-security-editorial)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-19T09:01:48.529Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1473667651594286\"}"
+  },
+  {
+    "at": "2026-12-19T09:05:21.780Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
