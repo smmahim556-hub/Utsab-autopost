@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-19T11:29:54.793Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135327685459930 ()"
-  },
-  {
-    "at": "2026-12-19T11:30:01.002Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2267648704186403\"}"
-  },
-  {
-    "at": "2026-12-19T11:32:36.672Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154128697140193\"}"
-  },
-  {
-    "at": "2026-12-19T11:32:45.577Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135328141459930\"}"
-  },
-  {
-    "at": "2026-12-19T11:42:21.827Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-19T11:57:24.414Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-19T12:01:38.948Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 409"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-19T14:32:27.873Z",
     "text": "mirror: 872606492607357_122154144585140193 (video) -> Digital 1877655986603441"
+  },
+  {
+    "at": "2026-12-19T14:33:44.596Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154145977140193 ()"
+  },
+  {
+    "at": "2026-12-19T14:33:51.447Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2211098922830901\"}"
+  },
+  {
+    "at": "2026-12-19T14:33:55.883Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135354769459930 ()"
+  },
+  {
+    "at": "2026-12-19T14:34:02.842Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1178632221580252\"}"
+  },
+  {
+    "at": "2026-12-19T14:34:06.159Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122123681235533116 ()"
+  },
+  {
+    "at": "2026-12-19T14:34:11.942Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2050440122285713\"}"
   }
 ]
