@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-19T08:49:14.059Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-19T09:01:33.323Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154112725140193 ()"
-  },
-  {
-    "at": "2026-12-19T09:01:39.222Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2093020701415782\"}"
-  },
-  {
-    "at": "2026-12-19T09:01:42.653Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135300949459930 ()"
-  },
-  {
     "at": "2026-12-19T09:01:48.529Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1473667651594286\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-19T10:24:24.236Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1521349463203381\"}"
+  },
+  {
+    "at": "2026-12-19T10:27:50.756Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154120573140193 (https://utsabtv.com/madaripur-banned-awami-league-joint-forces-clash-one-killed)"
+  },
+  {
+    "at": "2026-12-19T10:27:58.887Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2099266194125902\"}"
+  },
+  {
+    "at": "2026-12-19T10:28:06.036Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135314809459930 (https://utsabtv.com/madaripur-banned-awami-league-joint-forces-clash-one-killed)"
+  },
+  {
+    "at": "2026-12-19T10:28:13.694Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1955773552089281\"}"
   }
 ]
