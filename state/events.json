@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-19T11:02:54.011Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1848120746435406\"}"
-  },
-  {
-    "at": "2026-12-19T11:02:58.979Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135322111459930 (https://utsabtv.com/chinakuri-coal-mine-11-more-bodies-recovered-death-toll-42)"
-  },
-  {
     "at": "2026-12-19T11:03:03.997Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1720472629635708\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-19T12:01:38.948Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 409"
+  },
+  {
+    "at": "2026-12-19T12:07:49.258Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1237510228845050\"}"
+  },
+  {
+    "at": "2026-12-19T12:07:56.026Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1522186233171885\"}"
   }
 ]
