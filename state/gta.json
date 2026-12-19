@@ -383,11 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-14T14:51:49.277Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-14T14:51:57.855Z fact: জিটিএ সিক্সের অদ্ভুত কৌশল / গোবর দিয়ে দোকান ডাকাতি (gemini-3-flash-preview)",
-  "2026-12-14T14:53:03.664Z reel 2673263619785861 on 872606492607357",
-  "2026-12-14T14:53:10.610Z reel 4480011592142921 on 1276101408920358",
-  "2026-12-14T14:53:17.565Z reel 1880243629829235 on 1406430145892267",
   "2026-12-15T06:52:15.571Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-15T06:52:15.652Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-15T06:52:23.007Z news: জিটিএ সিক্সের দামে বড় ছাড় / বড়দিনের আগেই বিশেষ সুযোগ (gemini-3-flash-preview)",
@@ -442,6 +437,11 @@
   "2026-12-19T06:52:28.829Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-19T06:52:28.997Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-19T06:52:29.155Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-19T06:52:29.156Z error: ElevenLabs failed"
+  "2026-12-19T06:52:29.156Z error: ElevenLabs failed",
+  "2026-12-19T14:52:43.936Z fact: একটিমাত্র ভিডিও গেমের শক্তিতে / লাফিয়ে বাড়ল গোটা দেশের অর্থনীতি! (gemini-3.5-flash)",
+  "2026-12-19T14:52:44.119Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-19T14:52:44.240Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-19T14:52:44.304Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-19T14:52:44.305Z error: ElevenLabs failed"
  ]
 }
