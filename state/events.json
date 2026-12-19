@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-19T04:14:10.008Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1603273398224239\"}"
-  },
-  {
-    "at": "2026-12-19T04:14:14.234Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135257749459930 ()"
-  },
-  {
     "at": "2026-12-19T04:14:22.480Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1691242622542666\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-19T07:01:15.872Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-19T07:04:01.811Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154104595140193\"}"
+  },
+  {
+    "at": "2026-12-19T07:04:10.283Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135286891459930\"}"
   }
 ]
