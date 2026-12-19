@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-19T11:03:03.997Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1720472629635708\"}"
-  },
-  {
-    "at": "2026-12-19T11:08:28.693Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154125127140193 (https://utsabtv.com/chatgpt-voice-live-video-feature-gpt-live-1-2-openai)"
-  },
-  {
-    "at": "2026-12-19T11:08:35.405Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30024072730522183\"}"
-  },
-  {
-    "at": "2026-12-19T11:08:41.153Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135323461459930 (https://utsabtv.com/chatgpt-voice-live-video-feature-gpt-live-1-2-openai)"
-  },
-  {
-    "at": "2026-12-19T11:08:47.238Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1910541133696226\"}"
-  },
-  {
-    "at": "2026-12-19T11:10:36.979Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-19T11:12:36.878Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154125637140193 ()"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-19T12:07:56.026Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1522186233171885\"}"
+  },
+  {
+    "at": "2026-12-19T12:27:34.739Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154132525140193 ()"
+  },
+  {
+    "at": "2026-12-19T12:27:41.604Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3818136161675271\"}"
+  },
+  {
+    "at": "2026-12-19T12:27:46.370Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135334507459930 ()"
+  },
+  {
+    "at": "2026-12-19T12:27:52.890Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2257544671834475\"}"
+  },
+  {
+    "at": "2026-12-19T12:27:57.357Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122123658915533116 ()"
+  },
+  {
+    "at": "2026-12-19T12:28:04.147Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1481963747396152\"}"
   }
 ]
