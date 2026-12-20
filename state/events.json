@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-20T05:26:56.260Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2846625485732780\"}"
-  },
-  {
     "at": "2026-12-20T06:03:08.950Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154213093140193 (https://utsabtv.com/shahjalal-airport-two-passengers-gold-paste-rectum-recovered-2-41-crore)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-20T07:15:21.023Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1371885908318246\"}"
+  },
+  {
+    "at": "2026-12-20T07:17:37.437Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
