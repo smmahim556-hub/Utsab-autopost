@@ -1,15 +1,10 @@
 {
  "drive": "fb:1026079236731533",
  "steps": {
-  "download_bytes": 1572050265,
   "duration_s": 25055,
-  "songs5_error": "no result",
-  "songs10_error": "Gemini gave no clip plan",
-  "songs12_error": "Gemini gave no clip plan",
-  "songs_found": 82,
-  "songs": 71,
-  "reels": 18
+  "songs": 37,
+  "reels": 85
  },
  "posts": {},
- "at": "2026-12-20T17:17:19.687Z"
+ "at": "2026-12-20T19:23:17.353Z"
 }
