@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-20T06:03:25.626Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1515172520731986\"}"
-  },
-  {
     "at": "2026-12-20T06:07:14.805Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154213579140193 (https://utsabtv.com/israel-anti-government-protests-violence-netanyahu-calls-government-fall)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-20T08:02:40.514Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 502"
+  },
+  {
+    "at": "2026-12-20T08:05:12.498Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
