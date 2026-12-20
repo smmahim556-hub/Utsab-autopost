@@ -54,7 +54,7 @@ async function logo(browser) {
       const r = await (await fetch(`${GRAPH}/${main.id}/videos?fields=id,title,description,length,source,created_time,permalink_url,format{width,height}&limit=30&access_token=${encodeURIComponent(main.token)}`)).json();
       if (r.error) throw new Error(`videos: ${r.error.message}`);
       const wide = x => { const f = (x.format || []).slice(-1)[0] || {}; return f.width > f.height; };
-      const pk = (r.data || []).filter(x => wide(x) && x.length >= Number(process.env.CLIP_MIN_LEN || 90) && x.source);
+      const pk = (r.data || []).filter(x => wide(x) && x.length >= Number(process.env.CLIP_MIN_LEN || 90) && x.length <= Number(process.env.CLIP_MAX_LEN || 900) && x.source);
       if (!st.seen) { st.seen = pk.map(x => x.id); log(`first run: ${pk.length} packages marked seen`); return save(); }
       const v = pk.find(x => !st.seen.includes(x.id) && Date.now() - Date.parse(x.created_time) < 48 * 3600e3);
       if (!v) return save();
