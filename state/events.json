@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-20T11:12:54.887Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-20T11:14:22.049Z",
-    "text": "mirror: 872606492607357_122154247479140193 (video) -> Digital 1202210359176348"
-  },
-  {
-    "at": "2026-12-20T11:16:16.460Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154248547140193 (https://utsabtv.com/surat-furniture-warehouse-fire-nine-workers-die-suffocation)"
-  },
-  {
-    "at": "2026-12-20T11:16:22.967Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1738668941023261\"}"
-  },
-  {
     "at": "2026-12-20T11:16:28.585Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135514399459930 (https://utsabtv.com/surat-furniture-warehouse-fire-nine-workers-die-suffocation)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-20T12:10:17.816Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1890841265590913\"}"
+  },
+  {
+    "at": "2026-12-20T12:17:50.088Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154262695140193 ()"
+  },
+  {
+    "at": "2026-12-20T12:17:56.776Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1179406034579856\"}"
+  },
+  {
+    "at": "2026-12-20T12:18:00.364Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135524875459930 ()"
+  },
+  {
+    "at": "2026-12-20T12:18:06.705Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1733392981836001\"}"
   }
 ]
