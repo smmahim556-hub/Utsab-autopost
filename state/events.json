@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-12-20T07:05:04.695Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154218169140193\"}"
-  },
-  {
-    "at": "2026-12-20T07:05:10.160Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135484489459930\"}"
-  },
-  {
-    "at": "2026-12-20T07:14:56.843Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154218781140193 ()"
-  },
-  {
-    "at": "2026-12-20T07:15:02.760Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1853291925789375\"}"
-  },
-  {
-    "at": "2026-12-20T07:15:05.863Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135485749459930 ()"
-  },
-  {
-    "at": "2026-12-20T07:15:11.906Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1514767264141123\"}"
-  },
-  {
-    "at": "2026-12-20T07:15:15.061Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122123849019533116 ()"
-  },
-  {
-    "at": "2026-12-20T07:15:21.023Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1371885908318246\"}"
-  },
-  {
-    "at": "2026-12-20T07:17:37.437Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-20T07:33:19.081Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-20T07:49:15.469Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +118,45 @@
   {
     "at": "2026-12-20T09:14:06.605Z",
     "text": "mirror: skip live 872606492607357_1026079236731533"
+  },
+  {
+    "at": "2026-12-20T09:18:32.831Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154228051140193 ()"
+  },
+  {
+    "at": "2026-12-20T09:18:39.468Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1873416386995002\"}"
+  },
+  {
+    "at": "2026-12-20T09:18:43.423Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135499117459930 ()"
+  },
+  {
+    "at": "2026-12-20T09:18:49.173Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4675591019350120\"}"
+  },
+  {
+    "at": "2026-12-20T09:18:52.207Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122123867559533116 ()"
+  },
+  {
+    "at": "2026-12-20T09:18:57.718Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1224721040088897\"}"
+  },
+  {
+    "at": "2026-12-20T09:19:40.646Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154228537140193 (https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased)"
+  },
+  {
+    "at": "2026-12-20T09:19:47.343Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1186324020550502\"}"
+  },
+  {
+    "at": "2026-12-20T09:19:53.070Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135499531459930 (https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased)"
+  },
+  {
+    "at": "2026-12-20T09:19:59.546Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1426964862618475\"}"
   }
 ]
