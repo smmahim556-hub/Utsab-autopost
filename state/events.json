@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-20T08:50:56.410Z",
-    "text": "mirror: 872606492607357_122154224961140193 (video) -> Digital 1138499702334358"
-  },
-  {
-    "at": "2026-12-20T08:53:12.601Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-20T09:00:18.518Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154225465140193 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-20T10:41:35.082Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-20T10:46:40.791Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1743185614007665\"}"
+  },
+  {
+    "at": "2026-12-20T10:46:46.265Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1816061256116843\"}"
   }
 ]
