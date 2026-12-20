@@ -150,7 +150,7 @@ function cutSong(src, s, file) {
   const src = `${B}/src.mp4`, audio = `${B}/all.mp3`;
   // Drive allows only a few downloads of a 12.8 GB file a day (2026-11-15: 'Quota exceeded' after 3), so the show's audio is
   // kept in the Actions cache: re-planning needs no download; only posting (the video itself) downloads again.
-  const needVideo = process.env.REHOOK === '1' ? process.env.REHOOK_VIDEO === '1' : (!DRY || !fs.existsSync(audio));
+  const needVideo = process.env.REREEL === '1' ? !fs.existsSync(audio) : process.env.REHOOK === '1' ? process.env.REHOOK_VIDEO === '1' : (!DRY || !fs.existsSync(audio));
   if (needVideo && !fs.existsSync(src)) {
     let url = `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`;
     if (id.startsWith('fb:')) {
@@ -213,6 +213,46 @@ ${ranges || '(কোনো রিল নেই)'}
       finally { await browser.close(); }
     }
     console.log(fs.readFileSync(path.join(PV, 'list.md'), 'utf8'));
+    return;
+  }
+  // REREEL=1 (owner 2026-12-20, Bogura concert): keep only full songs of MIN_SONG+ seconds, find 2-4 reels in each again
+  // (the first pass left most songs without reels), re-time everything in SLOTS and rewrite the list. No posting.
+  if (process.env.REREEL === '1') {
+    const plan = JSON.parse(fs.readFileSync(PLAN, 'utf8'));
+    if (plan.drive !== id) throw new Error('no saved plan for this drive id');
+    const minLen = Number(process.env.MIN_SONG || 120);
+    plan.songs = plan.songs.filter(x => x.end - x.start >= minLen);
+    const norm = h => h.replace(/[\s,।'"‘’-]/g, '');
+    const seen = new Set(plan.songs.map(x => norm(x.hook)));
+    for (const [i, s] of plan.songs.entries()) {
+      const want = Math.max(2, Math.min(4, Math.floor((s.end - s.start) / 60)));
+      if ((s.reels || []).length >= want) { s.reels.forEach(r => seen.add(norm(r.hook))); continue; }
+      const a = `${B}/song${i}.mp3`;
+      ff(['-ss', String(s.start), '-t', String(s.end - s.start), '-i', audio, '-vn', '-ac', '1', '-ar', '16000', '-b:a', '16k', a]);
+      let got = [];
+      for (let t = 0; t < 4 && got.length < 2; t++) {
+        const r = await findReels(a, want, [s.hook]).catch(() => []);
+        if (r.length > got.length && r.every(x => BN.test(x.hook))) got = r;
+      }
+      s.reels = got.filter(r => { const k = norm(r.hook); if (!k || seen.has(k)) return false; seen.add(k); return true; });
+      delete s.reels_error;
+      console.log(`song ${i + 1}: reels ${s.reels.length}`);
+    }
+    let after = Date.now() + 60 * 60e3;
+    if (process.env.START_AFTER) after = Math.max(after, Date.parse(`${process.env.START_AFTER}:00+06:00`));
+    const items = plan.songs.flatMap(s => [s, ...s.reels]);
+    const times = slotTimes(items.length, after);
+    items.forEach((x, k) => { x.at = times[k]; });
+    plan.rereel = new Date().toISOString();
+    fs.writeFileSync(PLAN, JSON.stringify(plan, null, 1));
+    const lines = [`# ${NOBLE ? 'Noble Man concert' : NAME}: ${plan.songs.length} full songs, ${plan.songs.reduce((x, s) => x + s.reels.length, 0)} reels (${SLOTS.join(', ')} Dhaka)\n`];
+    for (const [i, s] of plan.songs.entries()) {
+      lines.push(`\n## গান ${i + 1} (${mmss(s.start)}-${mmss(s.end)}, ${mmss(s.end - s.start)}) | ${fmt(s.at)}\n${s.hook}\n`);
+      for (const [j, r] of s.reels.entries()) lines.push(`- রিল ${j + 1} | ${fmt(r.at)} | গানের ${mmss(r.start)}-${mmss(r.end)} | ${r.hook}`);
+    }
+    fs.writeFileSync(path.join(PV, 'list.md'), lines.join('\n') + '\n');
+    out.steps.songs = plan.songs.length; out.steps.reels = plan.songs.reduce((x, s) => x + s.reels.length, 0); save();
+    console.log(lines.join('\n'));
     return;
   }
   let plan;
