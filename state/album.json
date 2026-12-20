@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/bnp-factions-clash-fatickhari-two-injured-road-blockade",
     "https://utsabtv.com/eisenkot-open-to-netanyahu-in-new-government",
     "https://utsabtv.com/sylhet-test-day-five-begins-bangladesh-need-record-chase",
     "https://utsabtv.com/drone-attack-khor-mor-gas-field-kurdistan-production-halted",
@@ -99,27 +98,18 @@
     "https://utsabtv.com/awami-league-chapter-closed-josna-will-not-return-hasnat-abdullah",
     "https://utsabtv.com/knf-drone-border-airspace-security-editorial",
     "https://utsabtv.com/cumilla-police-special-raids-161-arrested",
-    "https://utsabtv.com/three-ships-attacked-black-sea-romania-f16-black-hawk-drones"
+    "https://utsabtv.com/three-ships-attacked-black-sea-romania-f16-black-hawk-drones",
+    "https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased"
   ],
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/knf-drone-border-airspace-security-editorial",
-    "1200": "https://utsabtv.com/cumilla-police-special-raids-161-arrested",
-    "1320": "https://utsabtv.com/three-ships-attacked-black-sea-romania-f16-black-hawk-drones"
+    "960": "https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased"
   },
   "failedAt": 1796659266719
 }
