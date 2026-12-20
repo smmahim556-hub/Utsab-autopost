@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-20T06:21:16.489Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154215595140193 (https://utsabtv.com/russia-volgograd-military-hospital-fire-seven-soldiers-killed)"
-  },
-  {
     "at": "2026-12-20T06:21:23.763Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1197563526274210\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-20T08:50:56.410Z",
     "text": "mirror: 872606492607357_122154224961140193 (video) -> Digital 1138499702334358"
+  },
+  {
+    "at": "2026-12-20T08:53:12.601Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
