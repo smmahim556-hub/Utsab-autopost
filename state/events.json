@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-20T06:07:14.805Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154213579140193 (https://utsabtv.com/israel-anti-government-protests-violence-netanyahu-calls-government-fall)"
-  },
-  {
-    "at": "2026-12-20T06:07:21.302Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1867722464351785\"}"
-  },
-  {
-    "at": "2026-12-20T06:07:29.034Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135477463459930 (https://utsabtv.com/israel-anti-government-protests-violence-netanyahu-calls-government-fall)"
-  },
-  {
-    "at": "2026-12-20T06:07:35.457Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1772676787610161\"}"
-  },
-  {
     "at": "2026-12-20T06:12:23.484Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154214173140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-20T08:05:12.498Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-20T08:13:24.636Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154221955140193 ()"
+  },
+  {
+    "at": "2026-12-20T08:13:31.827Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1526894256014951\"}"
+  },
+  {
+    "at": "2026-12-20T08:13:36.692Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135491743459930 ()"
+  },
+  {
+    "at": "2026-12-20T08:13:43.669Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"27936543249377295\"}"
   }
 ]
