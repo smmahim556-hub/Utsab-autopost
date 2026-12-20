@@ -24,10 +24,15 @@ const save = () => { fs.mkdirSync(path.dirname(OUT), { recursive: true }); fs.wr
 // Captions for search and reach (owner 2026-11-25: research SEO so the concert reels go viral). Facebook indexes caption text, so
 // the first line carries the hook plus the searchable words (artist + live concert), then one line in English for English search,
 // a question that invites comments, and 5 focused hashtags.
-const TAGS = '#নোবেল #Noble #LiveConcert #BanglaSong #utsabtv';
-const ASK = 'নোবেলের কোন গানটা আপনার সবচেয়ে প্রিয়? কমেন্টে লিখুন।';
-const songDesc = hook => `${hook} | নোবেলের লাইভ কনসার্ট\n\nউৎসব টিভির মঞ্চে নোবেলের কণ্ঠে পুরো গান।\nNoble live in concert, full song.\n\n${ASK}\n\n${TAGS}`;
-const reelDesc = hook => `${hook} | নোবেল লাইভ\n\nউৎসব টিভির কনসার্টে নোবেলের কণ্ঠে। পুরো গানটি আমাদের পেজে।\nNoble live in concert.\n\n${ASK}\n\n${TAGS}`;
+// Other concerts (owner 2026-12-20: the Bogura Victory Day concert live, DRIVE_ID=fb:<video id>): CB_NAME/CB_EN/CB_TAGS/CB_ASK.
+const NOBLE = !process.env.CB_NAME;
+const NAME = process.env.CB_NAME || 'নোবেলের লাইভ কনসার্ট', EN = process.env.CB_EN || 'Noble live in concert';
+const TAGS = process.env.CB_TAGS || '#নোবেল #Noble #LiveConcert #BanglaSong #utsabtv';
+const ASK = process.env.CB_ASK || 'নোবেলের কোন গানটা আপনার সবচেয়ে প্রিয়? কমেন্টে লিখুন।';
+const songDesc = hook => NOBLE ? `${hook} | নোবেলের লাইভ কনসার্ট\n\nউৎসব টিভির মঞ্চে নোবেলের কণ্ঠে পুরো গান।\nNoble live in concert, full song.\n\n${ASK}\n\n${TAGS}`
+  : `${hook} | ${NAME}\n\nউৎসব টিভির সরাসরি সম্প্রচার থেকে পুরো গান।\n${EN}, full song.\n\n${ASK}\n\n${TAGS}`;
+const reelDesc = hook => NOBLE ? `${hook} | নোবেল লাইভ\n\nউৎসব টিভির কনসার্টে নোবেলের কণ্ঠে। পুরো গানটি আমাদের পেজে।\nNoble live in concert.\n\n${ASK}\n\n${TAGS}`
+  : `${hook} | ${NAME}\n\nপুরো গানটি আমাদের পেজে।\n${EN}.\n\n${ASK}\n\n${TAGS}`;
 const fmt = t => new Date(t).toLocaleString('en-GB', { timeZone: 'Asia/Dhaka', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
 const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;
 
@@ -147,7 +152,17 @@ function cutSong(src, s, file) {
   // kept in the Actions cache: re-planning needs no download; only posting (the video itself) downloads again.
   const needVideo = process.env.REHOOK === '1' ? process.env.REHOOK_VIDEO === '1' : (!DRY || !fs.existsSync(audio));
   if (needVideo && !fs.existsSync(src)) {
-    execFileSync('curl', ['-sSL', '--retry', '3', '-o', src, `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`], { stdio: 'inherit' });
+    let url = `https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t`;
+    if (id.startsWith('fb:')) {
+      // A finished live on the main Page: its Graph 'source' is the downloadable file.
+      const T = process.env.FB_USER_TOKEN, main = process.env.FB_PAGE_ID || '872606492607357';
+      const acc = await (await fetch(`${G}/me/accounts?fields=id,access_token&limit=100&access_token=${encodeURIComponent(T)}`)).json();
+      const tok = (acc.data || []).find(a => a.id === main)?.access_token;
+      const v = await (await fetch(`${G}/${id.slice(3)}?fields=source,length&access_token=${tok}`)).json();
+      if (!v.source) throw new Error(`no source for ${id}: ${JSON.stringify(v.error || v).slice(0, 200)}`);
+      url = v.source;
+    }
+    execFileSync('curl', ['-sSL', '--retry', '3', '-o', src, url], { stdio: 'inherit' });
     out.steps.download_bytes = fs.statSync(src).size; save();
     if (out.steps.download_bytes < 1e8) { const t = fs.readFileSync(src, 'utf8').slice(0, 300); fs.unlinkSync(src); throw new Error(`download failed (${out.steps.download_bytes} bytes)${/Quota exceeded/.test(t) ? ': Drive download quota exceeded, try again later' : ': ' + t.slice(0, 200)}`); }
   }
@@ -183,7 +198,7 @@ ${ranges || '(কোনো রিল নেই)'}
       console.log(`song ${i + 1}: ${s.hook}`);
     }
     fs.writeFileSync(PLAN, JSON.stringify(plan, null, 1));
-    const lines = [`# Noble Man concert: ${plan.songs.length} full songs, ${plan.songs.reduce((x, s) => x + s.reels.length, 0)} reels (headlines from the lyrics)\n`];
+    const lines = [`# ${NOBLE ? 'Noble Man concert' : NAME}: ${plan.songs.length} full songs, ${plan.songs.reduce((x, s) => x + s.reels.length, 0)} reels (headlines from the lyrics)\n`];
     for (const [i, s] of plan.songs.entries()) {
       lines.push(`\n## গান ${i + 1} (${mmss(s.start)}-${mmss(s.end)}, ${mmss(s.end - s.start)}) | ${fmt(s.at)}\n${s.hook}${s.rehook_error ? ' (পুরোনো, নতুন হয়নি)' : ''}\n`);
       for (const [j, r] of s.reels.entries()) lines.push(`- রিল ${j + 1} | ${fmt(r.at)} | গানের ${mmss(r.start)}-${mmss(r.end)} | ${r.hook}`);
@@ -255,7 +270,7 @@ ${ranges || '(কোনো রিল নেই)'}
     for (const s of full) { s.at = times[k++]; for (const r of s.reels) r.at = times[k++]; }
     fs.writeFileSync(PLAN, JSON.stringify(plan, null, 1));
     // Preview: a still per song, the list, and one sample reel.
-    const lines = [`# Noble Man concert: ${full.length} full songs, ${full.reduce((a, s) => a + s.reels.length, 0)} reels\n`];
+    const lines = [`# ${NOBLE ? 'Noble Man concert' : NAME}: ${full.length} full songs, ${full.reduce((a, s) => a + s.reels.length, 0)} reels\n`];
     for (const [i, s] of full.entries()) {
       const n = String(i + 1).padStart(2, '0');
       if (!hasVideo) { try { fs.unlinkSync(path.join(PV, `song${n}.jpg`)); } catch {} }
@@ -312,7 +327,7 @@ ${ranges || '(কোনো রিল নেই)'}
         // song file starts 1 s before the song
         // Reels come from the clean source, not songFile: songFile already carries the logo, which the reel crop cut in half (owner 2026-11-24).
         const o = Math.max(0, s.start - 1); // songFile second t = source second o + t
-        await renderClip(browser, src, { start: r.start + 1 + o, end: r.end + 1 + o, hook: r.hook, subs: r.subs, tag: 'বিনোদন', foot: 'পুরো গানটি দেখুন উৎসব টিভির পেজে', cut: 0, focus: 'the lead singer' }, '', rf, B, rk);
+        await renderClip(browser, src, { start: r.start + 1 + o, end: r.end + 1 + o, hook: r.hook, subs: NOBLE ? r.subs : [], tag: 'বিনোদন', foot: 'পুরো গানটি দেখুন উৎসব টিভির পেজে', cut: 0, focus: 'the lead singer' }, '', rf, B, rk);
         ff(['-ss', String(Math.max(2, (r.end - r.start) * .4)), '-i', rf, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '3', rj]);
         await require('./concert-thumb').makeConcertThumb({ frame: rj, hook: r.hook, crop: require('./concert-thumb').REEL_CROP }, rj, browser).catch(e => console.log('cover', e.message));
         await post(rk, r.at, r.hook, rf, rj, 'reel');

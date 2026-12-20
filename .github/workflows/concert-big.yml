@@ -6,6 +6,8 @@ on:
       start_after: { type: string, description: 'Schedule after this Dhaka time (YYYY-MM-DDTHH:MM); empty = after the concert queue', default: '' }
       dry: { type: string, description: '1 = plan only (song list + sample reel), do not post', default: '' }
       rehook: { type: string, description: '1 = rewrite the saved plan headlines from the lyrics (no posting); 2 = same, with the video for a new sample', default: '' }
+      cb_name: { type: string, description: 'Concert name for captions (not Noble), e.g. বিজয় কনসার্ট, বগুড়া', default: '' }
+      cb_tags: { type: string, description: 'Hashtags for that concert', default: '' }
       sample: { type: string, description: '1 = sample reels: ElevenLabs lyric headline vs topic headline; 2 = rewrite all plan headlines that way (no posting)', default: '' }
 concurrency: concert-big
 permissions:
@@ -38,6 +40,10 @@ jobs:
           DRIVE_ID: ${{ inputs.drive_id }}
           START_AFTER: ${{ inputs.start_after }}
           DRY: ${{ inputs.dry }}
+          CB_NAME: ${{ inputs.cb_name }}
+          CB_TAGS: ${{ inputs.cb_tags }}
+          CB_EN: ${{ inputs.cb_name != '' && 'Live concert on Utsab TV' || '' }}
+          CB_ASK: ${{ inputs.cb_name != '' && 'কনসার্টের কোন গানটা আপনার সবচেয়ে প্রিয়? কমেন্টে লিখুন।' || '' }}
           REHOOK: ${{ inputs.rehook != '' && '1' || '' }}
           REHOOK_VIDEO: ${{ inputs.rehook == '2' && '1' || '' }}
       - if: always()
