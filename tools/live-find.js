@@ -6,7 +6,7 @@ const G = 'https://graph.facebook.com/v26.0';
   const T = process.env.FB_USER_TOKEN;
   const acc = await (await fetch(`${G}/me/accounts?fields=id,name,access_token&limit=100&access_token=${T}`)).json();
   const out = { at: new Date().toISOString(), pages: {} };
-  for (const id of [process.env.FB_PAGE_ID || '872606492607357', process.env.FB_PAGE_ID_2 || '1276101408920358']) {
+  for (const id of [process.env.FB_PAGE_ID || '872606492607357', process.env.FB_PAGE_ID_2 || '1276101408920358', '1406430145892267']) {
     const p = (acc.data || []).find(a => a.id === id);
     if (!p) { out.pages[id] = { error: 'no token' }; continue; }
     const v = await (await fetch(`${G}/${id}/videos?fields=id,title,description,created_time,length,live_status,permalink_url&limit=40&access_token=${p.access_token}`)).json();
