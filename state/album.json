@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/eisenkot-open-to-netanyahu-in-new-government",
     "https://utsabtv.com/sylhet-test-day-five-begins-bangladesh-need-record-chase",
     "https://utsabtv.com/drone-attack-khor-mor-gas-field-kurdistan-production-halted",
     "https://utsabtv.com/kishoreganj-housewife-jyotsna-murder-seven-life-term-four-acquitted",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/knf-drone-border-airspace-security-editorial",
     "https://utsabtv.com/cumilla-police-special-raids-161-arrested",
     "https://utsabtv.com/three-ships-attacked-black-sea-romania-f16-black-hawk-drones",
-    "https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased"
+    "https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased",
+    "https://utsabtv.com/netanyahu-calls-government-fall-tel-aviv-protest-turns-violent"
   ],
   "date": "2026-12-20",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased"
+    "960": "https://utsabtv.com/padma-bridge-traffic-normal-army-soldiers-security-increased",
+    "1200": "https://utsabtv.com/netanyahu-calls-government-fall-tel-aviv-protest-turns-violent"
   },
   "failedAt": 1796659266719
 }
