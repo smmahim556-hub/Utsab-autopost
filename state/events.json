@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-21T07:15:20.451Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154363939140193 (https://utsabtv.com/madaripur-34-platoon-bgb-deployed-law-order)"
-  },
-  {
-    "at": "2026-12-21T07:15:25.812Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1727855232068469\"}"
-  },
-  {
-    "at": "2026-12-21T07:15:32.795Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135654085459930 (https://utsabtv.com/madaripur-34-platoon-bgb-deployed-law-order)"
-  },
-  {
-    "at": "2026-12-21T07:15:38.089Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1140879192280418\"}"
-  },
-  {
     "at": "2026-12-21T07:17:35.074Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-21T08:59:17.319Z",
     "text": "mirror: 872606492607357_122154372195140193 (video) -> Digital 1417782093570694"
+  },
+  {
+    "at": "2026-12-21T09:02:59.300Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154372807140193 ()"
+  },
+  {
+    "at": "2026-12-21T09:03:04.550Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1509091908952598\"}"
+  },
+  {
+    "at": "2026-12-21T09:03:07.605Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135672085459930 ()"
+  },
+  {
+    "at": "2026-12-21T09:03:13.427Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1519725976922437\"}"
   }
 ]
