@@ -367,7 +367,7 @@ ${ranges || '(কোনো রিল নেই)'}
         // song file starts 1 s before the song
         // Reels come from the clean source, not songFile: songFile already carries the logo, which the reel crop cut in half (owner 2026-11-24).
         const o = Math.max(0, s.start - 1); // songFile second t = source second o + t
-        await renderClip(browser, src, { start: r.start + 1 + o, end: r.end + 1 + o, hook: r.hook, subs: NOBLE ? r.subs : [], tag: 'বিনোদন', foot: 'পুরো গানটি দেখুন উৎসব টিভির পেজে', cut: 0, focus: 'the lead singer' }, '', rf, B, rk);
+        await renderClip(browser, src, { start: r.start + 1 + o, end: r.end + 1 + o, hook: r.hook, subs: NOBLE ? r.subs : [], top: Number(process.env.CB_TOP || 0), tag: 'বিনোদন', foot: 'পুরো গানটি দেখুন উৎসব টিভির পেজে', cut: 0, focus: 'the lead singer' }, '', rf, B, rk);
         ff(['-ss', String(Math.max(2, (r.end - r.start) * .4)), '-i', rf, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '3', rj]);
         await require('./concert-thumb').makeConcertThumb({ frame: rj, hook: r.hook, crop: require('./concert-thumb').REEL_CROP }, rj, browser).catch(e => console.log('cover', e.message));
         await post(rk, r.at, r.hook, rf, rj, 'reel');

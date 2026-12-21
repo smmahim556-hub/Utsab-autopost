@@ -191,6 +191,8 @@ async function renderClip(browser, video, clip, logo, outFile, work, tag) {
   const W = 1080, H = 1920, S = 1080, TOP = 470, len = clip.end - clip.start;
   const [vw, vh] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', video]).toString().trim().split(',').map(Number);
   const cut = vh > vw ? 0 : clip.cut ?? Number(process.env.CLIP_CROP_BOTTOM || 0.27); // the package's strap band
+  // clip.top: share of the picture cut from the top (owner 2026-12-20: the live's own LIVE badge and channel logo must not show).
+  const top = vh > vw ? 0 : Number(clip.top || 0), y0 = Math.round(vh * top / 2) * 2;
   const frame = await overlay(browser, `<div style="position:absolute;inset:0;background:linear-gradient(180deg,#0b5e2a 0%,#12873d 40%,#0b5e2a 100%)">
 <div style="position:absolute;left:0;right:0;top:0;height:${TOP}px;background:linear-gradient(135deg,#12873d,#0b5e2a);border-bottom:10px solid #c8202f"></div>
 ${logo && !fs.existsSync(LOGO_VIDEO) ? `<img src="${logo}" style="position:absolute;right:44px;top:50px;height:110px;border-radius:14px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.3)">` : ''}
@@ -206,7 +208,7 @@ ${logo && !fs.existsSync(LOGO_VIDEO) ? `<img src="${logo}" style="position:absol
   // frame). The square keeps one size; only its left/right position changes, and only at a real picture cut.
   const trackSq = async () => {
     const shots = await shotPlan(video, clip.start, len, work, tag, clip.focus || 'the main speaker');
-    const SQ0 = Math.min(vw, Math.round(vh * (1 - cut) / 2) * 2);
+    const SQ0 = Math.min(vw, Math.round(vh * (1 - cut - top) / 2) * 2);
     const fps = (([a, b]) => a / (b || 1))(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=r_frame_rate', '-of', 'csv=p=0', video]).toString().trim().split('/').map(Number));
     // Owner 2026-11-12: the eased slide at each cut looked worse than an instant move, so cuts are instant (K = 0 steps).
     // Set K to 7 to bring the slide back (runner ffmpeg has no per-frame crop expressions, hence the steps).
@@ -226,13 +228,13 @@ ${logo && !fs.existsSync(LOGO_VIDEO) ? `<img src="${logo}" style="position:absol
       }
       if (fa < f1) parts.push({ fa, fb: f1, x: xb });
     });
-    const pieces = parts.map((q, j) => `[sv${j}]trim=start_frame=${q.fa}:end_frame=${q.fb},setpts=PTS-STARTPTS,crop=${SQ0}:${SQ0}:${q.x}:0,scale=${S}:${S}:flags=lanczos,setsar=1[p${j}]`);
+    const pieces = parts.map((q, j) => `[sv${j}]trim=start_frame=${q.fa}:end_frame=${q.fb},setpts=PTS-STARTPTS,crop=${SQ0}:${SQ0}:${q.x}:${y0},scale=${S}:${S}:flags=lanczos,setsar=1[p${j}]`);
     const sqGraph = `[0:v]split=${parts.length}${parts.map((_, j) => `[sv${j}]`).join('')};${pieces.join(';')};${parts.map((_, j) => `[p${j}]`).join('')}concat=n=${parts.length}:v=1:a=0[sq];`;
     return sqGraph;
   };
   const tracked = !clip.wide && vh <= vw && process.env.NEWS_TRACK !== "0" ? await trackSq() : null;
   const f = (tracked ? tracked : clip.wide ? `[0:v]split[a0][b0];[a0]scale=${S}:${S}:force_original_aspect_ratio=increase,crop=${S}:${S},boxblur=24:2,eq=brightness=-0.12[bg];[b0]scale=${S}:-2[fg];[bg][fg]overlay=0:(H-h)/2[sq];`
-    : `[0:v]crop=iw:ih*${(1 - cut).toFixed(3)}:0:0,scale=${S}:${S}:force_original_aspect_ratio=increase,crop=${S}:${S}[sq];`) +
+    : `[0:v]crop=iw:ih*${(1 - cut - top).toFixed(3)}:0:${y0},scale=${S}:${S}:force_original_aspect_ratio=increase,crop=${S}:${S}[sq];`) +
     `[1:v][sq]overlay=0:${TOP}${anim ? '[b];[2:v]setpts=PTS-STARTPTS[lg];[b][lg]overlay=W-w-40:36:shortest=0' : ''}[v]`;
   ff(['-ss', String(clip.start), '-t', String(len), '-i', video, '-loop', '1', '-i', frame,
     ...(anim ? ['-stream_loop', '-1', '-c:v', 'libvpx-vp9', '-i', LOGO_VIDEO] : []), '-filter_complex', f, '-map', '[v]', '-map', '0:a?',
