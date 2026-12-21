@@ -46,6 +46,7 @@ jobs:
           SLOTS: ${{ inputs.slots || '13:00,17:00,22:00' }}
           CB_NAME: ${{ inputs.cb_name }}
           CB_TAGS: ${{ inputs.cb_tags }}
+          CB_TOP: ${{ inputs.cb_name != '' && '0.21' || '' }}
           CB_EN: ${{ inputs.cb_name != '' && 'Live concert on Utsab TV' || '' }}
           CB_ASK: ${{ inputs.cb_name != '' && 'কনসার্টের কোন গানটা আপনার সবচেয়ে প্রিয়? কমেন্টে লিখুন।' || '' }}
           REHOOK: ${{ inputs.rehook != '' && '1' || '' }}
