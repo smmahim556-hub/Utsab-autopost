@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-21T06:19:40.078Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135647671459930 ()"
-  },
-  {
     "at": "2026-12-21T06:19:45.632Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1180083891670151\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-21T07:48:57.692Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-21T08:02:10.717Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 339"
   }
 ]
