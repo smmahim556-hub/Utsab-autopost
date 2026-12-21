@@ -1,8 +1,8 @@
-// Owner 2026-12-20 23:11 Dhaka: delete the auto clip reel cut from the 20 Dec Bogura concert live (title 'live').
+// Deletes page:post ids in IDS. 2026-12-22: one duplicate scheduled Bogura reel on Entertainment (cancelled run re-posted it).
 // Deletes the video ids in IDS (page:video). Writes state/del-videos-probe.json.
 const fs = require('fs'), path = require('path');
 const G = 'https://graph.facebook.com/v26.0', T = process.env.FB_USER_TOKEN;
-const IDS = (process.env.IDS || '872606492607357:1715503116629162,1276101408920358:1528313259220706').split(',');
+const IDS = (process.env.IDS || '1406430145892267:1406430145892267_122124320853533116').split(',');
 const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: e.message }));
 (async () => {
   const acc = await j(`${G}/me/accounts?fields=id,access_token&limit=100&access_token=${encodeURIComponent(T)}`);
