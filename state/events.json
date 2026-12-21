@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-21T11:45:25.458Z",
-    "text": "mirror: 872606492607357_122154385473140193 (video) -> Digital 1843759920185524"
-  },
-  {
-    "at": "2026-12-21T11:59:55.802Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T12:01:47.692Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 351"
-  },
-  {
-    "at": "2026-12-21T12:09:05.780Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"42116654344588179\"}"
-  },
-  {
-    "at": "2026-12-21T12:09:11.076Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2273968406862850\"}"
-  },
-  {
-    "at": "2026-12-21T12:28:08.629Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154388173140193 ()"
-  },
-  {
-    "at": "2026-12-21T12:28:14.458Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1223978810026596\"}"
-  },
-  {
-    "at": "2026-12-21T12:28:18.340Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135723091459930 ()"
-  },
-  {
     "at": "2026-12-21T12:28:24.660Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1699805801778612\"}"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-21T14:02:49.178Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122135753679459930 https://utsabtv.com/former-secretary-abu-alam-shahid-three-day-remand"
+  },
+  {
+    "at": "2026-12-21T14:30:07.857Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154398961140193 ()"
+  },
+  {
+    "at": "2026-12-21T14:30:14.376Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1931624254915021\"}"
+  },
+  {
+    "at": "2026-12-21T14:30:18.437Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135758767459930 ()"
+  },
+  {
+    "at": "2026-12-21T14:30:24.797Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1833331574449685\"}"
+  },
+  {
+    "at": "2026-12-21T14:31:28.133Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154399393140193 (https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two)"
+  },
+  {
+    "at": "2026-12-21T14:31:34.437Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1828480898430635\"}"
+  },
+  {
+    "at": "2026-12-21T14:31:41.947Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135759169459930 (https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two)"
+  },
+  {
+    "at": "2026-12-21T14:31:48.092Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1525818622771294\"}"
   }
 ]
