@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-21T08:53:44.430Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T08:59:17.319Z",
-    "text": "mirror: 872606492607357_122154372195140193 (video) -> Digital 1417782093570694"
-  },
-  {
-    "at": "2026-12-21T09:02:59.300Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154372807140193 ()"
-  },
-  {
-    "at": "2026-12-21T09:03:04.550Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1509091908952598\"}"
-  },
-  {
     "at": "2026-12-21T09:03:07.605Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135672085459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-21T10:47:52.657Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1918244672956584\"}"
+  },
+  {
+    "at": "2026-12-21T10:51:06.598Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154380601140193 (https://utsabtv.com/habiganj-baniachong-grameen-bank-branch-office-fire)"
+  },
+  {
+    "at": "2026-12-21T10:51:13.172Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1128221776923010\"}"
+  },
+  {
+    "at": "2026-12-21T10:51:20.024Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135685729459930 (https://utsabtv.com/habiganj-baniachong-grameen-bank-branch-office-fire)"
+  },
+  {
+    "at": "2026-12-21T10:51:26.769Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1528262962509770\"}"
   }
 ]
