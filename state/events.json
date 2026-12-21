@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-21T10:55:07.368Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1045787571176807\"}"
-  },
-  {
-    "at": "2026-12-21T10:58:57.371Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T11:14:12.864Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T11:21:15.579Z",
-    "text": "mirror: 872606492607357_122154382755140193 (video) -> Digital 1697312775742376"
-  },
-  {
     "at": "2026-12-21T11:26:22.369Z",
     "text": "mirror: 872606492607357_122154383445140193 (video) -> Digital 4658854971050837"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-21T13:01:36.556Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1646855626620800\"}"
+  },
+  {
+    "at": "2026-12-21T13:25:33.527Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154392703140193 (https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two)"
+  },
+  {
+    "at": "2026-12-21T13:25:41.746Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1775221964174134\"}"
+  },
+  {
+    "at": "2026-12-21T13:25:50.403Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135749137459930 (https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two)"
+  },
+  {
+    "at": "2026-12-21T13:25:57.720Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1821317102467935\"}"
   }
 ]
