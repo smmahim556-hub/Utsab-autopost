@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-21T05:46:14.722Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1194369079763766\"}"
-  },
-  {
     "at": "2026-12-21T05:46:20.856Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135642553459930 (https://utsabtv.com/135-platoon-bgb-deployed-11-districts-111-southern)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-21T07:15:38.089Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1140879192280418\"}"
+  },
+  {
+    "at": "2026-12-21T07:17:35.074Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
