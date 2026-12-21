@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-21T04:25:35.327Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-21T04:26:59.000Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-21T04:28:11.815Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
-    "at": "2026-12-21T04:29:06.979Z",
-    "text": "missing FAILED: fetch failed"
-  },
-  {
     "at": "2026-12-21T04:30:01.720Z",
     "text": "missing FAILED: fetch failed"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-21T05:28:07.580Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1637912818106678\"}"
+  },
+  {
+    "at": "2026-12-21T05:31:59.633Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154357171140193 (https://utsabtv.com/bus-service-via-padma-bridge-halted-third-day-travelers-suffer)"
+  },
+  {
+    "at": "2026-12-21T05:32:04.796Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2385251835544449\"}"
+  },
+  {
+    "at": "2026-12-21T05:32:10.346Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135640393459930 (https://utsabtv.com/bus-service-via-padma-bridge-halted-third-day-travelers-suffer)"
+  },
+  {
+    "at": "2026-12-21T05:32:15.915Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1457006836417076\"}"
   }
 ]
