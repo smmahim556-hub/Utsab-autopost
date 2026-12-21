@@ -583,10 +583,10 @@
   "1739952204499709": "(#4) Application request limit reached"
  },
  "last": {
-  "at": "2026-12-21T20:06:54.321Z",
-  "posts": 34,
+  "at": "2026-12-21T20:31:10.304Z",
+  "posts": 0,
   "made": 0,
-  "calls": 5,
-  "rateLimited": true
+  "calls": 1,
+  "rateLimited": false
  }
 }
