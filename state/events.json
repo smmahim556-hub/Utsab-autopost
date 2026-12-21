@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-21T10:29:48.246Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1536913458281604\"}"
-  },
-  {
-    "at": "2026-12-21T10:43:18.435Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T10:47:46.093Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1186462187300630\"}"
-  },
-  {
-    "at": "2026-12-21T10:47:52.657Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1918244672956584\"}"
-  },
-  {
-    "at": "2026-12-21T10:51:06.598Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154380601140193 (https://utsabtv.com/habiganj-baniachong-grameen-bank-branch-office-fire)"
-  },
-  {
-    "at": "2026-12-21T10:51:13.172Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1128221776923010\"}"
-  },
-  {
     "at": "2026-12-21T10:51:20.024Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135685729459930 (https://utsabtv.com/habiganj-baniachong-grameen-bank-branch-office-fire)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-21T12:28:24.660Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1699805801778612\"}"
+  },
+  {
+    "at": "2026-12-21T12:32:50.879Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154388791140193 ()"
+  },
+  {
+    "at": "2026-12-21T12:32:56.277Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2099992490717582\"}"
+  },
+  {
+    "at": "2026-12-21T12:32:59.839Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135724039459930 ()"
+  },
+  {
+    "at": "2026-12-21T12:33:05.776Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1493214909600616\"}"
+  },
+  {
+    "at": "2026-12-21T12:33:09.928Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124184065533116 ()"
+  },
+  {
+    "at": "2026-12-21T12:33:15.390Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2082936392383955\"}"
   }
 ]
