@@ -7,7 +7,7 @@ const j = async u => (await fetch(u)).json().catch(e => ({ error: e.message }));
   const out = {};
   for (const id of ['1406430145892267', '872606492607357', '1276101408920358']) {
     const tok = (acc.data || []).find(a => a.id === id)?.access_token; let u = `${G}/${id}/scheduled_posts?fields=id,message,scheduled_publish_time&limit=100&access_token=${tok}`, l = [];
-    for (let i = 0; i < 10 && u; i++) { const r = await j(u); l.push(...(r.data || [])); u = r.paging?.next; }
+    for (let i = 0; i < 10 && u; i++) { const r = await j(u); if (r.error) out[id + ":error"] = r.error.message; l.push(...(r.data || [])); u = r.paging?.next; }
     const m = l.filter(p => M.test(p.message || '')).map(p => p.scheduled_publish_time).sort();
     out[id] = { count: m.length, first: m[0] && new Date(m[0] * 1000).toISOString(), last: m.at(-1) && new Date(m.at(-1) * 1000).toISOString() };
   }
