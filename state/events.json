@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-21T09:03:07.605Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135672085459930 ()"
-  },
-  {
-    "at": "2026-12-21T09:03:13.427Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1519725976922437\"}"
-  },
-  {
-    "at": "2026-12-21T09:08:57.899Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T09:11:14.404Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1553465199935661\"}"
-  },
-  {
-    "at": "2026-12-21T09:11:21.303Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1647154493828297\"}"
-  },
-  {
-    "at": "2026-12-21T09:24:54.408Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-21T09:26:32.321Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154374247140193 ()"
-  },
-  {
-    "at": "2026-12-21T09:26:39.175Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1514656683961011\"}"
-  },
-  {
     "at": "2026-12-21T09:26:43.529Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135674473459930 ()"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-21T10:51:26.769Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1528262962509770\"}"
+  },
+  {
+    "at": "2026-12-21T10:53:59.645Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154380919140193 ()"
+  },
+  {
+    "at": "2026-12-21T10:54:05.890Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1150030464576523\"}"
+  },
+  {
+    "at": "2026-12-21T10:54:09.707Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135686551459930 ()"
+  },
+  {
+    "at": "2026-12-21T10:54:15.588Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1192740159903753\"}"
+  },
+  {
+    "at": "2026-12-21T10:54:49.815Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154381219140193 (https://utsabtv.com/parao-mro-arrested-suspected-knf-member-sent-jail-rangamati)"
+  },
+  {
+    "at": "2026-12-21T10:54:55.483Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1466335251876346\"}"
+  },
+  {
+    "at": "2026-12-21T10:55:01.703Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135686851459930 (https://utsabtv.com/parao-mro-arrested-suspected-knf-member-sent-jail-rangamati)"
+  },
+  {
+    "at": "2026-12-21T10:55:07.368Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1045787571176807\"}"
   }
 ]
