@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-21T07:48:57.692Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-21T08:02:10.717Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 339"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-21T09:40:17.406Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-21T09:56:12.558Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
