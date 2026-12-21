@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-21T14:57:47.672Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1840330067079623\"}"
-  },
-  {
     "at": "2026-12-21T15:01:08.980Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 401"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-21T20:07:10.560Z",
     "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-21T20:09:13.756Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
