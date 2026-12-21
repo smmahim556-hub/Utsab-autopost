@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-21T07:05:15.567Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154363021140193\"}"
-  },
-  {
-    "at": "2026-12-21T07:05:20.968Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135652699459930\"}"
-  },
-  {
-    "at": "2026-12-21T07:11:21.093Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154363447140193 (https://utsabtv.com/joint-forces-operation-rumor-mosque-miking-night)"
-  },
-  {
-    "at": "2026-12-21T07:11:27.891Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1734662444854355\"}"
-  },
-  {
-    "at": "2026-12-21T07:11:35.645Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135653353459930 (https://utsabtv.com/joint-forces-operation-rumor-mosque-miking-night)"
-  },
-  {
     "at": "2026-12-21T07:11:42.270Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4327718894031795\"}"
   },
@@ -157,6 +137,26 @@
   },
   {
     "at": "2026-12-21T08:35:55.486Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-21T08:52:20.922Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154371847140193 ()"
+  },
+  {
+    "at": "2026-12-21T08:52:27.221Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1714513550455618\"}"
+  },
+  {
+    "at": "2026-12-21T08:52:30.475Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135670489459930 ()"
+  },
+  {
+    "at": "2026-12-21T08:52:36.968Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1497473882451826\"}"
+  },
+  {
+    "at": "2026-12-21T08:53:44.430Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
