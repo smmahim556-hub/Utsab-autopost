@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-21T05:28:07.580Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1637912818106678\"}"
-  },
-  {
-    "at": "2026-12-21T05:31:59.633Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154357171140193 (https://utsabtv.com/bus-service-via-padma-bridge-halted-third-day-travelers-suffer)"
-  },
-  {
     "at": "2026-12-21T05:32:04.796Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2385251835544449\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-21T07:02:22.676Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-21T07:05:15.567Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154363021140193\"}"
+  },
+  {
+    "at": "2026-12-21T07:05:20.968Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135652699459930\"}"
   }
 ]
