@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-21T13:25:57.720Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1821317102467935\"}"
-  },
-  {
-    "at": "2026-12-21T13:34:42.114Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154393513140193 ()"
-  },
-  {
     "at": "2026-12-21T13:34:48.660Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1315223820812973\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-21T16:02:47.308Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122135771505459930 https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two"
+  },
+  {
+    "at": "2026-12-21T16:06:56.607Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154408525140193\"}"
+  },
+  {
+    "at": "2026-12-21T16:07:07.583Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122135772573459930\"}"
   }
 ]
