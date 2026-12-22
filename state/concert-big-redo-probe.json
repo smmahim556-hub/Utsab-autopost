@@ -1,11 +1,12 @@
 {
- "at": "2026-12-22T08:41:30.874Z",
+ "at": "2026-12-22T08:58:33.446Z",
  "removed": [],
  "redo": [
-  "s18"
+  "s19",
+  "s20"
  ],
  "errors": {
-  "s19:1276101408920358": "{\"error\":{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AmC3p53wSHdVv_NOYzYCxEN\"}}"
+  "s21:1276101408920358": "{\"error\":{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A25w-vZPuM1H-bFxYxEevQ_\"}}"
  },
  "limited": true
 }

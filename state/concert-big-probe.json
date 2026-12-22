@@ -476,15 +476,6 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Ak2JB4l2DO-_r816VfsyUKJ\"}"
    }
   },
-  "s19": {
-   "at": "2027-01-02T11:00:00.000Z",
-   "hook": "তালের ছন্দে জমজমাট বাংলা সংগীত পরিবেশনা",
-   "kind": "song",
-   "ids": {
-    "1276101408920358": "2002957407751111"
-   },
-   "errors": {}
-  },
   "s19r1": {
    "at": "2027-01-02T14:00:00.000Z",
    "hook": "সুর ও ছন্দের জাদুকরী মেলবন্ধনে দর্শক মাতানো পরিবেশনা",
@@ -528,17 +519,6 @@
     "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A9xYZjBqcn6_kUbnlyW7cZI\"}",
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AXbP-uG0ZIVtVRTHQdeVoHb\"}"
    }
-  },
-  "s20": {
-   "at": "2027-01-03T07:00:00.000Z",
-   "hook": "একটি আবেগঘন বাংলা আধুনিক গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "1860537338325944",
-    "872606492607357": "1790875553037727",
-    "1276101408920358": "2093737958126946"
-   },
-   "errors": {}
   },
   "s20r1": {
    "at": "2027-01-03T11:00:00.000Z",
@@ -588,8 +568,6 @@
    "hook": "একটি প্রাণবন্ত বাংলা লোকসংগীত",
    "kind": "song",
    "ids": {
-    "1406430145892267": "1118726174525961",
-    "872606492607357": "1446859007211401",
     "1276101408920358": "2339776300147015"
    },
    "errors": {}
