@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-22T06:41:40.944Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1545945327592611\"}"
-  },
-  {
-    "at": "2026-12-22T06:41:44.400Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122124387849533116 ()"
-  },
-  {
     "at": "2026-12-22T06:41:50.052Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1896350854830093\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-22T08:04:36.204Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 339"
+  },
+  {
+    "at": "2026-12-22T08:08:14.321Z",
+    "text": "tech FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T08:08:14.511Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
