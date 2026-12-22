@@ -917,17 +917,6 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AVtUtjCKzeAZ0A19YGvbkvB\"}"
    }
   },
-  "s33": {
-   "at": "2027-01-11T14:00:00.000Z",
-   "hook": "আবেগঘন সুরে বাংলা গান",
-   "kind": "song",
-   "ids": {
-    "1276101408920358": "1179711281621945"
-   },
-   "errors": {
-    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A1UIYJeoCySVlVknNf01nP9\"}"
-   }
-  },
   "s33r1": {
    "at": "2027-01-11T16:00:00.000Z",
    "hook": "গানের তালে মেতে ওঠা দর্শকদের উচ্ছ্বাস",
@@ -956,17 +945,6 @@
     "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ApOoPZd7GOAyasIV3nCX4La\"}",
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A-4yzjqxRiP9oEY_CFdyWaF\"}"
    }
-  },
-  "s34": {
-   "at": "2027-01-12T07:00:00.000Z",
-   "hook": "উচ্ছ্বসিত কণ্ঠে গাওয়া দ্রুত লয়ের বাংলা পপ গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "1590935143059906",
-    "872606492607357": "1016933811035985",
-    "1276101408920358": "1839313910659559"
-   },
-   "errors": {}
   },
   "s34r1": {
    "at": "2027-01-12T11:00:00.000Z",
@@ -1024,23 +1002,11 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ATvqu1VSwzjGKnZmw8_LagH\"}"
    }
   },
-  "s35": {
-   "at": "2027-01-13T07:00:00.000Z",
-   "hook": "আবেগঘন সুরে গাওয়া ধীর লয়ের বাংলা আধুনিক গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "4547805622100516",
-    "872606492607357": "992177507083833",
-    "1276101408920358": "2057696038247083"
-   },
-   "errors": {}
-  },
   "s36": {
    "at": "2027-01-13T11:00:00.000Z",
    "hook": "গিটারে সুর তোলা মৃদু লয়ের বাংলা মেলোডি গান",
    "kind": "song",
    "ids": {
-    "1406430145892267": "1482625843427987",
     "872606492607357": "3253461681510821",
     "1276101408920358": "1159393390317295"
    },
