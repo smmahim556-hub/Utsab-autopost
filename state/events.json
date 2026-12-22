@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-22T07:12:03.361Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T07:12:03.500Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-22T07:16:39.569Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-22T08:18:29.271Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T08:19:12.940Z",
+    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T08:19:13.220Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
