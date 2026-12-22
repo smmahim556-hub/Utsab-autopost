@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-22T05:34:06.886Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154476301140193 (https://utsabtv.com/netanyahu-iran-strike-order-before-leaving-office-jerusalem-post)"
-  },
-  {
     "at": "2026-12-22T05:34:12.270Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882208572915834\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-22T07:04:07.689Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T07:04:55.169Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
