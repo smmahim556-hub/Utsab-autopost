@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-22T03:57:08.091Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T03:58:04.948Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T03:58:52.445Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T03:59:42.933Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-22T04:01:44.315Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-22T04:54:00.871Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30491785277089154\"}"
+  },
+  {
+    "at": "2026-12-22T04:59:41.601Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154472851140193 (https://utsabtv.com/uae-sharjah-bus-truck-collision-12-killed-7-expatriate-workers)"
+  },
+  {
+    "at": "2026-12-22T04:59:49.053Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1213185048161842\"}"
+  },
+  {
+    "at": "2026-12-22T04:59:57.141Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135869725459930 (https://utsabtv.com/uae-sharjah-bus-truck-collision-12-killed-7-expatriate-workers)"
+  },
+  {
+    "at": "2026-12-22T05:00:04.999Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1747543463554640\"}"
   }
 ]
