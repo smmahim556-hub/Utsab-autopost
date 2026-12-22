@@ -156,7 +156,7 @@
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1836115550996148\"}"
   },
   {
-    "at": "2026-12-22T08:03:21.013Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+    "at": "2026-12-22T08:04:36.204Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 339"
   }
 ]
