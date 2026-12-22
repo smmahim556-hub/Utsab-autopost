@@ -118,7 +118,6 @@
     "2026-12-15-eve"
   ],
   "log": [
-    "2026-12-12T13:30:13.510Z golpo reel 1663683144604170 ep51-model-t",
     "2026-12-12T13:30:24.318Z reel 1570259551578504 on 872606492607357",
     "2026-12-12T13:30:35.252Z reel 2376884253109403 on 1276101408920358",
     "2026-12-12T13:31:22.754Z thumb set 1663683144604170",
@@ -177,7 +176,8 @@
     "2026-12-20T08:56:59.917Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 2 credits remaining, while 24 credits ",
     "2026-12-20T13:28:08.743Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 2 credits remaining, while 24 credits ",
     "2026-12-21T08:56:56.610Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 2 credits remaining, while 24 credits ",
-    "2026-12-21T13:26:48.955Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 2 credits remaining, while 24 credits "
+    "2026-12-21T13:26:48.955Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 2 credits remaining, while 24 credits ",
+    "2026-12-22T08:57:38.663Z FAILED: ElevenLabs 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You have 2 credits remaining, while 24 credits "
   ],
   "reels": {
     "ep01-archimedes": {
