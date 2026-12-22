@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-22T10:41:26.528Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-22T10:41:26.749Z",
     "text": "album FAILED: me/accounts: (#4) Application request limit reached"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-22T12:12:38.796Z",
     "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ARjrM3sQR2lkml7C3xkiaqu\"}"
+  },
+  {
+    "at": "2026-12-22T12:22:27.846Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
