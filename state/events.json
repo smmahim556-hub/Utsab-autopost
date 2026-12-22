@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-22T09:34:53.436Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T09:37:03.425Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-22T09:46:25.139Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154496263140193 ()"
-  },
-  {
     "at": "2026-12-22T09:46:30.011Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1488834482632530\"}"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-22T10:38:58.528Z",
     "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T10:41:26.528Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-22T10:41:26.749Z",
+    "text": "album FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T10:41:26.919Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
