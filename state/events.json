@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-22T08:35:48.456Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135908587459930 (https://utsabtv.com/bangladesh-bank-12-commercial-banks-cyber-attack-information)"
-  },
-  {
-    "at": "2026-12-22T08:35:51.685Z",
-    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A42JtfoZ9TuG5EMM0_i83SC\"}"
-  },
-  {
     "at": "2026-12-22T08:36:56.241Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154489699140193 (https://utsabtv.com/maharashtra-shirt-offer-rush-second-floor-collapse-30-injured)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-22T09:50:47.605Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T09:53:00.806Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-22T09:53:07.981Z",
+    "text": "mirror: 872606492607357_122154496467140193 (video) -> Digital 3025104541207623"
   }
 ]
