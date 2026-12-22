@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-22T08:20:08.275Z",
-    "text": "comments FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T08:20:08.435Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T08:29:07.936Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T08:31:08.353Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T08:33:37.098Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-22T08:33:37.460Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-22T08:35:33.977Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154489357140193 (https://utsabtv.com/bangladesh-bank-12-commercial-banks-cyber-attack-information)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-22T09:37:03.425Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-22T09:46:25.139Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154496263140193 ()"
+  },
+  {
+    "at": "2026-12-22T09:46:30.011Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1488834482632530\"}"
+  },
+  {
+    "at": "2026-12-22T09:46:32.842Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135920767459930 ()"
+  },
+  {
+    "at": "2026-12-22T09:46:38.518Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29554019874251309\"}"
+  },
+  {
+    "at": "2026-12-22T09:46:43.010Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124419451533116 ()"
+  },
+  {
+    "at": "2026-12-22T09:46:48.276Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2672278803184486\"}"
   }
 ]
