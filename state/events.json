@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-22T12:01:38.979Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135941167459930 ()"
-  },
-  {
-    "at": "2026-12-22T12:01:45.479Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2100482140604872\"}"
-  },
-  {
-    "at": "2026-12-22T12:03:09.722Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 344"
-  },
-  {
-    "at": "2026-12-22T12:08:14.785Z",
-    "text": "story only on Page 872606492607357 FAILED: Graph 872606492607357/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AkEWYHCwRKDq0vvn6InQank\"}"
-  },
-  {
-    "at": "2026-12-22T12:08:18.316Z",
-    "text": "story only on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A7mzY3OT6slRSE2PUfwZ7Sr\"}"
-  },
-  {
-    "at": "2026-12-22T12:12:29.137Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154509955140193 ()"
-  },
-  {
     "at": "2026-12-22T12:12:31.809Z",
     "text": "story on Page 872606492607357 FAILED: Graph 872606492607357/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AaOsvwpJsX3_YMWG5c0_Gu6\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-22T13:33:22.076Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2387986238702554\"}"
+  },
+  {
+    "at": "2026-12-22T13:52:36.597Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154523491140193 ()"
+  },
+  {
+    "at": "2026-12-22T13:52:42.029Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2399621290833426\"}"
+  },
+  {
+    "at": "2026-12-22T13:52:44.570Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135962737459930 ()"
+  },
+  {
+    "at": "2026-12-22T13:52:50.428Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1713522016846459\"}"
+  },
+  {
+    "at": "2026-12-22T13:52:53.394Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124475197533116 ()"
+  },
+  {
+    "at": "2026-12-22T13:52:58.866Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1174148158328352\"}"
   }
 ]
