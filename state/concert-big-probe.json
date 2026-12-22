@@ -362,16 +362,6 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Ao-X_8fK0s8aIP-Ss2ZY0pi\"}"
    }
   },
-  "s15": {
-   "at": "2026-12-31T05:00:00.000Z",
-   "hook": "পপ ঘরানার গান, সিন্থেসাইজার ও ড্রামসের সাথে আধুনিক গায়কী।",
-   "kind": "song",
-   "ids": {
-    "872606492607357": "1680056086906472",
-    "1276101408920358": "1587429440074721"
-   },
-   "errors": {}
-  },
   "s15r1": {
    "at": "2026-12-31T07:00:00.000Z",
    "hook": "ড্রামস ও সিন্থের তালে জমে ওঠা লাইভ মিউজিক",
@@ -400,27 +390,11 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AftDqA91U6kcqJVQq3gWmS9\"}"
    }
   },
-  "s16": {
-   "at": "2026-12-31T14:00:00.000Z",
-   "hook": "মেলোডিয়াস গান, গিটার ও কিবোর্ডের সাথে দরদী গায়কী।",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "1716043316794258",
-    "872606492607357": "1679214400647321",
-    "1276101408920358": "1502793775145893"
-   },
-   "errors": {
-    "thumb_1406430145892267": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Ai3YZqOJ3Gzm68plLgUw4FN\"}",
-    "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ARNQ14wuIroH2hAEGHHgul3\"}",
-    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Alo4I_qzwYDV3B_W8TpOKSZ\"}"
-   }
-  },
   "s17": {
    "at": "2026-12-31T16:00:00.000Z",
    "hook": "দেশাত্মবোধক গান, ড্রামস ও গিটারের সাথে উদ্দীপনামূলক পরিবেশনা।",
    "kind": "song",
    "ids": {
-    "1406430145892267": "1678301583752267",
     "872606492607357": "2299715223908178",
     "1276101408920358": "1423334583009077"
    },
