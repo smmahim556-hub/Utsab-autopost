@@ -703,17 +703,6 @@
    },
    "errors": {}
   },
-  "s26": {
-   "at": "2027-01-07T07:00:00.000Z",
-   "hook": "কোকিলের কুহুতান নিয়ে একটি চমৎকার বাংলা গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "2212311056036743",
-    "872606492607357": "2663703237386643",
-    "1276101408920358": "2363925071123342"
-   },
-   "errors": {}
-  },
   "s26r1": {
    "at": "2027-01-07T11:00:00.000Z",
    "hook": "গ্রামীণ লোকগানের সুরের মূর্ছনায় মুগ্ধ শ্রোতারা",
@@ -753,19 +742,6 @@
     "thumb_1406430145892267": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Amo_3VgKD7qV0iktoRQxI_C\"}",
     "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AEeMn_Lh00r7djgdr1alKC4\"}",
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ADq5A7DBBoSH032z9lZf8iB\"}"
-   }
-  },
-  "s27": {
-   "at": "2027-01-08T05:00:00.000Z",
-   "hook": "মরমী সুরে গাওয়া একটি বাংলা গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "1723654119288980",
-    "872606492607357": "1160727693336389",
-    "1276101408920358": "1922943882464989"
-   },
-   "errors": {
-    "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AX8ila4RLsRd1RQ7lAAOZ7x\"}"
    }
   },
   "s27r1": {
