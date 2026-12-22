@@ -138,6 +138,9 @@ function cutSong(src, s, file) {
   // assets/video-logo.webm is 260x152 with the logo itself at x 2-244, y 4-149.
   const vis = Math.round(Math.min(W, H * 16 / 9) * 0.148), k = vis / 242, lw = Math.round(260 * k / 2) * 2;
   const x = Math.round(W - Math.min(W, H * 16 / 9) * 0.057 - 244 * k), y = Math.round(H * 0.054 - 4 * k);
+  // A live recording already carries its own channel logo (owner 2026-12-22: two logos): no extra logo then.
+  if (!NOBLE) return ff(['-ss', String(Math.max(0, s.start - 1)), '-t', String(s.end - s.start + 2), '-i', src, '-vf', `scale=${W}:${H},fps=30,setsar=1`,
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', file]);
   ff(['-ss', String(Math.max(0, s.start - 1)), '-t', String(s.end - s.start + 2), '-i', src,
     '-stream_loop', '-1', '-c:v', 'libvpx-vp9', '-i', path.join(ROOT, 'assets', 'video-logo.webm'),
     '-filter_complex', `[0:v]scale=${W}:${H},fps=30,setsar=1[v];[1:v]scale=${lw}:-2,format=rgba[l];[v][l]overlay=${x}:${y}:shortest=1[o]`,
