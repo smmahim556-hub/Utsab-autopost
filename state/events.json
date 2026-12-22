@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-22T12:12:31.809Z",
-    "text": "story on Page 872606492607357 FAILED: Graph 872606492607357/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AaOsvwpJsX3_YMWG5c0_Gu6\"}"
-  },
-  {
-    "at": "2026-12-22T12:12:35.842Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135943843459930 ()"
-  },
-  {
-    "at": "2026-12-22T12:12:38.796Z",
-    "text": "story on Page 1276101408920358 FAILED: Graph 1276101408920358/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ARjrM3sQR2lkml7C3xkiaqu\"}"
-  },
-  {
-    "at": "2026-12-22T12:22:27.846Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T12:26:21.960Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154512565140193 (https://utsabtv.com/noakhali-bnp-leader-jalal-ahmed-selim-janaza-held)"
-  },
-  {
-    "at": "2026-12-22T12:26:27.765Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1737358277781267\"}"
-  },
-  {
     "at": "2026-12-22T12:26:32.388Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122135947899459930 (https://utsabtv.com/noakhali-bnp-leader-jalal-ahmed-selim-janaza-held)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-22T13:52:58.866Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1174148158328352\"}"
+  },
+  {
+    "at": "2026-12-22T14:03:39.390Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154524445140193 ()"
+  },
+  {
+    "at": "2026-12-22T14:03:45.006Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2631553817312318\"}"
+  },
+  {
+    "at": "2026-12-22T14:03:48.451Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135963979459930 ()"
+  },
+  {
+    "at": "2026-12-22T14:03:54.519Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1020171800687267\"}"
+  },
+  {
+    "at": "2026-12-22T14:04:44.878Z",
+    "text": "album on Page 872606492607357: 872606492607357_122154524913140193 https://utsabtv.com/bgb-special-drill-darshana-border-apc-dog-squad-drone"
+  },
+  {
+    "at": "2026-12-22T14:04:55.276Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122135964543459930 https://utsabtv.com/bgb-special-drill-darshana-border-apc-dog-squad-drone"
   }
 ]
