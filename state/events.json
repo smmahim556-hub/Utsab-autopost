@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-22T04:03:16.889Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T04:04:25.325Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T04:05:17.116Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T04:06:02.825Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-22T04:07:06.588Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-22T05:23:59.161Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1199061585901473\"}"
+  },
+  {
+    "at": "2026-12-22T05:28:10.787Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154475629140193 (https://utsabtv.com/iraq-drone-strike-civilian-vehicle-four-killed-three-iranians)"
+  },
+  {
+    "at": "2026-12-22T05:28:17.727Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1481864046840508\"}"
+  },
+  {
+    "at": "2026-12-22T05:28:24.199Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135874741459930 (https://utsabtv.com/iraq-drone-strike-civilian-vehicle-four-killed-three-iranians)"
+  },
+  {
+    "at": "2026-12-22T05:28:30.673Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1910341013471630\"}"
   }
 ]
