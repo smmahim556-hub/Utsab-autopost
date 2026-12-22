@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-22T03:53:15.001Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T03:54:08.160Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T03:54:51.087Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T03:56:06.716Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-22T03:57:08.091Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-22T04:49:54.047Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1125698780499095\"}"
+  },
+  {
+    "at": "2026-12-22T04:53:40.938Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154472167140193 (https://utsabtv.com/north-korea-kim-jong-un-nuclear-expansion-new-measures)"
+  },
+  {
+    "at": "2026-12-22T04:53:47.258Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1671702001317272\"}"
+  },
+  {
+    "at": "2026-12-22T04:53:54.078Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135868477459930 (https://utsabtv.com/north-korea-kim-jong-un-nuclear-expansion-new-measures)"
+  },
+  {
+    "at": "2026-12-22T04:54:00.871Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30491785277089154\"}"
   }
 ]
