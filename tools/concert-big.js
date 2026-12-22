@@ -352,7 +352,7 @@ ${ranges || '(কোনো রিল নেই)'}
     }
     save();
   };
-  const doneAll = key => out.posts[key] && pages.every(p => out.posts[key].ids[p.id]);
+  const doneAll = key => out.posts[key] && (out.posts[key].ids.removed || pages.every(p => out.posts[key].ids[p.id]));
   try {
     for (const [i, s] of plan.songs.entries()) {
       const sk = `s${i + 1}`, songFile = `${B}/song-${i + 1}.mp4`;
