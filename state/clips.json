@@ -32,10 +32,10 @@
     "2193471914601579",
     "959843123730189",
     "1469007255219769",
-    "1026079236731533"
+    "1026079236731533",
+    "3396334350562934"
   ],
   "log": [
-    "2026-11-17T11:40:17.660Z clip reel on 1276101408920358: 2506094306890396 from 1674291671001527",
     "2026-11-17T11:40:17.757Z comment 2506094306890396: Graph 2506094306890396/comments: {\"message\":\"Unsupported post request. Object with ID '2506094306890396' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"type\":\"GraphMethodException\",\"code\":100",
     "2026-11-17T15:04:23.960Z clip reel on 872606492607357: 1829363921734748 from 1674291671001527",
     "2026-11-17T15:04:35.971Z clip reel on 1276101408920358: 4701604623442928 from 1674291671001527",
@@ -74,7 +74,8 @@
     "2026-12-19T11:30:40.252Z FAILED: no Pages",
     "2026-12-20T16:43:59.002Z clip reel on 872606492607357: 1715503116629162 from 1026079236731533",
     "2026-12-20T16:44:10.533Z clip reel on 1276101408920358: 1528313259220706 from 1026079236731533",
-    "2026-12-21T20:31:09.044Z FAILED: no Pages"
+    "2026-12-21T20:31:09.044Z FAILED: no Pages",
+    "2026-12-22T05:01:17.726Z FAILED: Gemini gave no clip plan"
   ],
   "pending": []
 }
