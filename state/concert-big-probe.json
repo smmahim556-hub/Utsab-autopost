@@ -1002,16 +1002,6 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"ATvqu1VSwzjGKnZmw8_LagH\"}"
    }
   },
-  "s36": {
-   "at": "2027-01-13T11:00:00.000Z",
-   "hook": "গিটারে সুর তোলা মৃদু লয়ের বাংলা মেলোডি গান",
-   "kind": "song",
-   "ids": {
-    "872606492607357": "3253461681510821",
-    "1276101408920358": "1159393390317295"
-   },
-   "errors": {}
-  },
   "s36r1": {
    "at": "2027-01-13T14:00:00.000Z",
    "hook": "আবেগঘন কণ্ঠে গাওয়া সুরের মূর্ছনা",
@@ -1058,17 +1048,6 @@
     "thumb_1406430145892267": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"As0p4Yirqf9ynNNQVXeLkUC\"}",
     "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AFU7z_rhnHMc0bReEwCghlP\"}"
    }
-  },
-  "s37": {
-   "at": "2027-01-14T11:00:00.000Z",
-   "hook": "তালের ছন্দে গাওয়া প্রাণবন্ত বাংলা পপ গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "1215470360821004",
-    "872606492607357": "1181280024762247",
-    "1276101408920358": "1468216188861015"
-   },
-   "errors": {}
   },
   "s37r1": {
    "at": "2027-01-14T14:00:00.000Z",
