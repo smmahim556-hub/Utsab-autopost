@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-22T09:46:30.011Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1488834482632530\"}"
-  },
-  {
-    "at": "2026-12-22T09:46:32.842Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135920767459930 ()"
-  },
-  {
-    "at": "2026-12-22T09:46:38.518Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29554019874251309\"}"
-  },
-  {
-    "at": "2026-12-22T09:46:43.010Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122124419451533116 ()"
-  },
-  {
-    "at": "2026-12-22T09:46:48.276Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2672278803184486\"}"
-  },
-  {
-    "at": "2026-12-22T09:49:37.475Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T09:50:47.605Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T09:53:00.806Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-22T09:53:07.981Z",
     "text": "mirror: 872606492607357_122154496467140193 (video) -> Digital 3025104541207623"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-22T10:41:26.919Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T10:47:50.654Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1543253514328394\"}"
+  },
+  {
+    "at": "2026-12-22T10:47:56.221Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"4290745227889527\"}"
+  },
+  {
+    "at": "2026-12-22T10:48:13.477Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154501843140193 ()"
+  },
+  {
+    "at": "2026-12-22T10:48:18.690Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2280855242479828\"}"
+  },
+  {
+    "at": "2026-12-22T10:48:21.716Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135930439459930 ()"
+  },
+  {
+    "at": "2026-12-22T10:48:27.622Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1976337106676381\"}"
+  },
+  {
+    "at": "2026-12-22T10:48:31.242Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124430779533116 ()"
+  },
+  {
+    "at": "2026-12-22T10:48:33.975Z",
+    "text": "story on Page 1406430145892267 FAILED: Graph 1406430145892267/photo_stories: {\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A3AaHwwNfGp2EICoGvBhumt\"}"
   }
 ]
