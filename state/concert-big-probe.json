@@ -887,19 +887,6 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A8vNItX8jjORKM2Q93vnRpo\"}"
    }
   },
-  "s32": {
-   "at": "2027-01-11T05:00:00.000Z",
-   "hook": "উচ্ছল ছন্দে বাংলা গান",
-   "kind": "song",
-   "ids": {
-    "1406430145892267": "2275468379684752",
-    "872606492607357": "1704656774713595",
-    "1276101408920358": "1209971755053244"
-   },
-   "errors": {
-    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AS5vXWcLllZxzG9SoKEsB8n\"}"
-   }
-  },
   "s32r1": {
    "at": "2027-01-11T07:00:00.000Z",
    "hook": "দর্শকদের সমবেত কণ্ঠে জনপ্রিয় গানের কলি",
@@ -935,8 +922,6 @@
    "hook": "আবেগঘন সুরে বাংলা গান",
    "kind": "song",
    "ids": {
-    "1406430145892267": "1055937050097981",
-    "872606492607357": "1901430747651220",
     "1276101408920358": "1179711281621945"
    },
    "errors": {
