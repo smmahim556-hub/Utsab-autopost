@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-22T13:52:58.866Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1174148158328352\"}"
+  },
+  {
+    "at": "2026-12-22T14:03:39.390Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154524445140193 ()"
+  },
+  {
     "at": "2026-12-22T14:03:45.006Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2631553817312318\"}"
   },
@@ -144,19 +152,11 @@
     "text": "album on Page 1276101408920358: 1276101408920358_122135980767459930 https://utsabtv.com/kader-siddique-yunus-vs-tarek-rahman-better-governance"
   },
   {
-    "at": "2026-12-22T16:05:49.534Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154535437140193 ()"
+    "at": "2026-12-22T16:15:06.196Z",
+    "text": "reel on Page 872606492607357 FAILED: Graph 872606492607357/video_reels: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aetz9so6ogdkJE6NwnI8tKo7MhRqhjW_Ol6mWNh2uhLkieO2wuKzs0VrdlxfT9o8XWA7MYMbR6CZbnMDaCSXRl4a2yBpeyfFCaKATlCX5Um20dkDCfljvLYptXy_GqQgyZrxECU_VlIZ3Kw_i0Pns46XYjdxbL_sOBSE8NcxakOBzytVVGn2awEy71V9zaP8Y-wqt1IbcX3kAhu-Gg4X0Yi9q-36XuXWi5Ro0fbnPZr3exDdsO5D5q7AsZvIYoXCziEgxAh6d0tm6dGUU"
   },
   {
-    "at": "2026-12-22T16:05:55.287Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1183552380829694\"}"
-  },
-  {
-    "at": "2026-12-22T16:05:58.703Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122135981337459930 ()"
-  },
-  {
-    "at": "2026-12-22T16:06:04.710Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1512066567733442\"}"
+    "at": "2026-12-22T16:15:07.062Z",
+    "text": "reel on Page 1276101408920358 FAILED: Graph 1276101408920358/video_reels: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesspax2LUYmqFRDLdJOl9IGqYOTmvyqpR1DJMuHmSprnfWK6wyi8lWk2lJQGSTp66hX4HNgEaWgZot7SToEcyFHtE8TzTGk8MrFStQZBBIHY6aJSFQhITMtihWstIzy3oC7yk76C5Wyztkf-BCphB5FKC0w_3adNjXOplxY_oU_uXTWQqE7PwdMQ1czsYmmMFb3Y2eyX6FKBurS9tnnuJ4nphe5c3tUPiAaZ8axcVmXaY0g5IGQF6Q1jF3VejJ7UKcgfRHtIUJIzcU"
   }
 ]
