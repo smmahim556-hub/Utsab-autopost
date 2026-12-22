@@ -390,18 +390,6 @@
     "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AftDqA91U6kcqJVQq3gWmS9\"}"
    }
   },
-  "s17": {
-   "at": "2026-12-31T16:00:00.000Z",
-   "hook": "দেশাত্মবোধক গান, ড্রামস ও গিটারের সাথে উদ্দীপনামূলক পরিবেশনা।",
-   "kind": "song",
-   "ids": {
-    "872606492607357": "2299715223908178",
-    "1276101408920358": "1423334583009077"
-   },
-   "errors": {
-    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A4djk13MvokILJ-oGUAc4-_\"}"
-   }
-  },
   "s17r1": {
    "at": "2027-01-01T05:00:00.000Z",
    "hook": "ড্রামসের তালে তালে দর্শকদের সাথে শিল্পীর দারুণ মেলবন্ধন",
