@@ -5,7 +5,19 @@
   "songs": 37,
   "reels": 85,
   "download_bytes": 1572050265,
-  "failed": []
+  "failed": [
+   "s27",
+   "s28",
+   "s29",
+   "s30",
+   "s31",
+   "s32",
+   "s33",
+   "s34",
+   "s35",
+   "s36",
+   "s37"
+  ]
  },
  "posts": {
   "s1": {
@@ -1095,8 +1107,430 @@
     "1276101408920358": "1514457808417889"
    },
    "errors": {}
+  },
+  "s2": {
+   "at": "2026-12-23T05:00:00.000Z",
+   "hook": "দ্রুত তালের হার্ড রক গান ও গিটার সোলো",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1873417283699220",
+    "872606492607357": "1716346893434201",
+    "1276101408920358": "1736144481483659"
+   },
+   "errors": {}
+  },
+  "s3": {
+   "at": "2026-12-23T16:00:00.000Z",
+   "hook": "মেলোডিয়াস রক সুরের সাথে দর্শকদের সমবেত কণ্ঠ",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1191683590271918",
+    "872606492607357": "1456771679774964",
+    "1276101408920358": "1005478545691142"
+   },
+   "errors": {}
+  },
+  "s4": {
+   "at": "2026-12-24T14:00:00.000Z",
+   "hook": "পুরুষ কণ্ঠশিল্পীর দরাজ গলার রক গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "4532188340376638",
+    "872606492607357": "2789480228173707",
+    "1276101408920358": "3572055619642323"
+   },
+   "errors": {}
+  },
+  "s5": {
+   "at": "2026-12-25T07:00:00.000Z",
+   "hook": "রক গানের উন্মাদনা ও গিটারের ঝংকার",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2669759346868295",
+    "872606492607357": "1525459146172780",
+    "1276101408920358": "1161620220116850"
+   },
+   "errors": {}
+  },
+  "s6": {
+   "at": "2026-12-25T16:00:00.000Z",
+   "hook": "ড্রামস ও গিটারের সংমিশ্রণে হার্ড রক পরিবেশনা",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1587161426769885",
+    "872606492607357": "3608744052636081",
+    "1276101408920358": "1444958300742234"
+   },
+   "errors": {}
+  },
+  "s7": {
+   "at": "2026-12-26T11:00:00.000Z",
+   "hook": "উত্তেজনাপূর্ণ রক মিউজিক পারফরম্যান্স এবং দর্শকদের উল্লাস",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2266999137561929",
+    "872606492607357": "1324306786552210",
+    "1276101408920358": "2363126281103452"
+   },
+   "errors": {}
+  },
+  "s8": {
+   "at": "2026-12-27T05:00:00.000Z",
+   "hook": "দেশাত্মবোধক গানের ফিউশন এবং বাদ্যযন্ত্রের সুর",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1111279318599632",
+    "872606492607357": "1644669196984481",
+    "1276101408920358": "4716786601899451"
+   },
+   "errors": {}
+  },
+  "s9": {
+   "at": "2026-12-27T07:00:00.000Z",
+   "hook": "লোকজ গানের আধুনিক রক সংস্করণ এবং ড্রামসের তাল",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1598479882037169",
+    "872606492607357": "2673619809727871",
+    "1276101408920358": "1758243995905623"
+   },
+   "errors": {}
+  },
+  "s10": {
+   "at": "2026-12-28T07:00:00.000Z",
+   "hook": "শহরের যান্ত্রিকতায় হারিয়ে যাওয়ার আকুতি",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1157088640656749",
+    "872606492607357": "1551808083465234",
+    "1276101408920358": "1178167788021696"
+   },
+   "errors": {}
+  },
+  "s11": {
+   "at": "2026-12-28T16:00:00.000Z",
+   "hook": "দেশাত্মবোধক বাংলা ব্যান্ডের গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1166148586189251",
+    "872606492607357": "1688991139594179",
+    "1276101408920358": "1211665417870556"
+   },
+   "errors": {}
+  },
+  "s12": {
+   "at": "2026-12-29T11:00:00.000Z",
+   "hook": "ধীর লয়ের বিরহী গান, গিটার ও তবলার সাথে আবেগপ্রবণ গায়কী।",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1702897657884724",
+    "872606492607357": "1806703837063615",
+    "1276101408920358": "1538711301470327"
+   },
+   "errors": {
+    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A6Uyfhikn-CBiDGGPY41fvO\"}"
+   }
+  },
+  "s13": {
+   "at": "2026-12-30T05:00:00.000Z",
+   "hook": "দ্রুত তালের লোকজ গান, ড্রামস ও গিটারের সাথে উচ্চকণ্ঠ গায়কী।",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1003118609224176",
+    "872606492607357": "2246916532921865",
+    "1276101408920358": "1524787026241552"
+   },
+   "errors": {}
+  },
+  "s14": {
+   "at": "2026-12-30T16:00:00.000Z",
+   "hook": "রক ঘরানার গান, ড্রামস ও ইলেকট্রিক গিটারের সাথে জোরালো পরিবেশনা।",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1114346481653248",
+    "872606492607357": "2403883837045031",
+    "1276101408920358": "1500308534984412"
+   },
+   "errors": {}
+  },
+  "s15": {
+   "at": "2026-12-31T05:00:00.000Z",
+   "hook": "পপ ঘরানার গান, সিন্থেসাইজার ও ড্রামসের সাথে আধুনিক গায়কী।",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "30111861035105833",
+    "872606492607357": "1852616609325360",
+    "1276101408920358": "3721101354718703"
+   },
+   "errors": {}
+  },
+  "s16": {
+   "at": "2026-12-31T14:00:00.000Z",
+   "hook": "মেলোডিয়াস গান, গিটার ও কিবোর্ডের সাথে দরদী গায়কী।",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2498932390632755",
+    "872606492607357": "30488347924186735",
+    "1276101408920358": "1912072039789738"
+   },
+   "errors": {
+    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Azlb7ZDfA9T7CIwM75LAK1q\"}"
+   }
+  },
+  "s17": {
+   "at": "2026-12-31T16:00:00.000Z",
+   "hook": "দেশাত্মবোধক গান, ড্রামস ও গিটারের সাথে উদ্দীপনামূলক পরিবেশনা।",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2226182201265980",
+    "872606492607357": "1193848486711768",
+    "1276101408920358": "1142958428742780"
+   },
+   "errors": {}
+  },
+  "s18": {
+   "at": "2027-01-01T11:00:00.000Z",
+   "hook": "মঞ্চে গাওয়া প্রাণবন্ত বাংলা লোকসংগীত",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "3104969146510475",
+    "872606492607357": "2134720267165005",
+    "1276101408920358": "1490052359969651"
+   },
+   "errors": {
+    "thumb_1406430145892267": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AtPmqixG8YexWSSCV8facSh\"}",
+    "thumb_872606492607357": "{\"message\":\"Unsupported post request. Object with ID '2134720267165005' does not exist, cannot be loaded due to missing permissions, or does not support this op",
+    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AwS-NYMSsiTKcsFgCMFb4ly\"}"
+   }
+  },
+  "s19": {
+   "at": "2027-01-02T11:00:00.000Z",
+   "hook": "তালের ছন্দে জমজমাট বাংলা সংগীত পরিবেশনা",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "990776353898032",
+    "872606492607357": "1658483998691172",
+    "1276101408920358": "29980043298258107"
+   },
+   "errors": {}
+  },
+  "s20": {
+   "at": "2027-01-03T07:00:00.000Z",
+   "hook": "একটি আবেগঘন বাংলা আধুনিক গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1185261484048025",
+    "872606492607357": "4558242324419016",
+    "1276101408920358": "1937756117395533"
+   },
+   "errors": {}
+  },
+  "s21": {
+   "at": "2027-01-04T05:00:00.000Z",
+   "hook": "একটি প্রাণবন্ত বাংলা লোকসংগীত",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1658961318567665",
+    "872606492607357": "2351893325655429",
+    "1276101408920358": "1593039792586224"
+   },
+   "errors": {
+    "thumb_1406430145892267": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AKtkId7-X4P-N0FT0AbPld0\"}",
+    "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Ajur9SK-bcG6L-z7k3wnqGd\"}"
+   }
+  },
+  "s22": {
+   "at": "2027-01-05T05:00:00.000Z",
+   "hook": "একটি সুরের মূর্ছনায় ভরা বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2607652129714265",
+    "872606492607357": "1485202277052486",
+    "1276101408920358": "1703117408093788"
+   },
+   "errors": {
+    "thumb_872606492607357": "{\"message\":\"Unsupported post request. Object with ID '1485202277052486' does not exist, cannot be loaded due to missing permissions, or does not support this op",
+    "thumb_1276101408920358": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AMmh45_68JHbl5gISExlPrF\"}"
+   }
+  },
+  "s23": {
+   "at": "2027-01-06T05:00:00.000Z",
+   "hook": "একটি ছন্দময় বাংলা আধুনিক গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1124158430653956",
+    "872606492607357": "1726732602328173",
+    "1276101408920358": "1739246804426351"
+   },
+   "errors": {}
+  },
+  "s24": {
+   "at": "2027-01-06T07:00:00.000Z",
+   "hook": "একটি মিষ্টি সুরের বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1165999263025809",
+    "872606492607357": "1467855902180605",
+    "1276101408920358": "1049846588166266"
+   },
+   "errors": {}
+  },
+  "s25": {
+   "at": "2027-01-06T11:00:00.000Z",
+   "hook": "একটি প্রাণবন্ত বাংলা আধুনিক গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1178049774635341",
+    "872606492607357": "1491347626308023",
+    "1276101408920358": "1484124343217212"
+   },
+   "errors": {}
+  },
+  "s26": {
+   "at": "2027-01-07T07:00:00.000Z",
+   "hook": "কোকিলের কুহুতান নিয়ে একটি চমৎকার বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1951588739336160",
+    "872606492607357": "1461079425737797",
+    "1276101408920358": "4718968061694465"
+   },
+   "errors": {}
+  },
+  "s27": {
+   "at": "2027-01-08T05:00:00.000Z",
+   "hook": "মরমী সুরে গাওয়া একটি বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1708871864099674",
+    "872606492607357": "1763958052000082"
+   },
+   "errors": {
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AesitQeKrwExYn1b-Flz"
+   }
+  },
+  "s28": {
+   "at": "2027-01-08T14:00:00.000Z",
+   "hook": "আবেগঘন কণ্ঠে বাংলা আধুনিক গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "3149950561879388",
+    "872606492607357": "1667017584905221"
+   },
+   "errors": {
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AevW4Cu8XEcqdVImEbuo"
+   }
+  },
+  "s29": {
+   "at": "2027-01-09T07:00:00.000Z",
+   "hook": "দর্শক মাতানো প্রাণবন্ত বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1504407201619711",
+    "872606492607357": "1202565312276021"
+   },
+   "errors": {
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aes6Gff60VhLHDKoQ2Ok"
+   }
+  },
+  "s30": {
+   "at": "2027-01-09T16:00:00.000Z",
+   "hook": "উচ্ছল ছন্দে বাংলা পপ গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1362309715976647",
+    "872606492607357": "2013434922954603"
+   },
+   "errors": {
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuvIzFvER6yacN5syUF"
+   }
+  },
+  "s31": {
+   "at": "2027-01-10T11:00:00.000Z",
+   "hook": "আবেগমাখা সুরে বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1936546964015591",
+    "872606492607357": "1470800111878497"
+   },
+   "errors": {
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetciaVfWwRLlxpIZZf4"
+   }
+  },
+  "s32": {
+   "at": "2027-01-11T05:00:00.000Z",
+   "hook": "উচ্ছল ছন্দে বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "4441650572752326",
+    "872606492607357": "1997554541221952"
+   },
+   "errors": {
+    "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"APyt7Se952FskwzWJDnviOQ\"}",
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aet42VeqsbUPjINE02_S"
+   }
+  },
+  "s33": {
+   "at": "2027-01-11T14:00:00.000Z",
+   "hook": "আবেগঘন সুরে বাংলা গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2260550018214088",
+    "872606492607357": "1157179500624518"
+   },
+   "errors": {
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetpRhMGGvePVxxihC2P"
+   }
+  },
+  "s34": {
+   "at": "2027-01-12T07:00:00.000Z",
+   "hook": "উচ্ছ্বসিত কণ্ঠে গাওয়া দ্রুত লয়ের বাংলা পপ গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "2000874854216842"
+   },
+   "errors": {
+    "872606492607357": "872606492607357/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetKFDM0cvTEiDLyRnBw2",
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetsmTz3amc4jWHTX8JQ"
+   }
+  },
+  "s35": {
+   "at": "2027-01-13T07:00:00.000Z",
+   "hook": "আবেগঘন সুরে গাওয়া ধীর লয়ের বাংলা আধুনিক গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1686965876446246"
+   },
+   "errors": {
+    "872606492607357": "872606492607357/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AevCLRuvxvTiEeM-mRSyP",
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AestKXR5ecVpGUfZAxxk"
+   }
+  },
+  "s36": {
+   "at": "2027-01-13T11:00:00.000Z",
+   "hook": "গিটারে সুর তোলা মৃদু লয়ের বাংলা মেলোডি গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1514564013558312"
+   },
+   "errors": {
+    "872606492607357": "872606492607357/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuB0h6cRcHUCZrJNnYhH",
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesve36B5aG0RlTFjAhR"
+   }
+  },
+  "s37": {
+   "at": "2027-01-14T11:00:00.000Z",
+   "hook": "তালের ছন্দে গাওয়া প্রাণবন্ত বাংলা পপ গান",
+   "kind": "song",
+   "ids": {
+    "1406430145892267": "1951507739351652"
+   },
+   "errors": {
+    "872606492607357": "872606492607357/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aesl_J4xHN-boXxHz4qc7",
+    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuWxJHCQz4v_ov3HaK2"
+   }
   }
  },
- "at": "2026-12-22T11:38:30.266Z",
+ "at": "2026-12-22T11:41:05.675Z",
  "error": "fetch failed"
 }
