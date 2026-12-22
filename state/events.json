@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-22T07:19:58.580Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
-    "at": "2026-12-22T07:21:10.564Z",
-    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
-  },
-  {
     "at": "2026-12-22T07:26:33.267Z",
     "text": "mirror: 872606492607357_122154483069140193 (text) -> Digital 1276101408920358_122135894733459930"
   },
@@ -157,6 +149,14 @@
   },
   {
     "at": "2026-12-22T08:31:08.353Z",
+    "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
+  },
+  {
+    "at": "2026-12-22T08:33:37.098Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-22T08:33:37.460Z",
     "text": "mirror FAILED: me/accounts: (#4) Application request limit reached"
   }
 ]
