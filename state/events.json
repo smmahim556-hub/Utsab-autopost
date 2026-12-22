@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-22T04:08:49.343Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T04:10:08.775Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T04:11:25.232Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-22T04:12:32.320Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-22T04:13:20.554Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-22T05:29:48.336Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"29837561512535656\"}"
+  },
+  {
+    "at": "2026-12-22T05:34:06.886Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154476301140193 (https://utsabtv.com/netanyahu-iran-strike-order-before-leaving-office-jerusalem-post)"
+  },
+  {
+    "at": "2026-12-22T05:34:12.270Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1882208572915834\"}"
+  },
+  {
+    "at": "2026-12-22T05:34:18.036Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122135875737459930 (https://utsabtv.com/netanyahu-iran-strike-order-before-leaving-office-jerusalem-post)"
+  },
+  {
+    "at": "2026-12-22T05:34:23.753Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1172537465627458\"}"
   }
 ]
