@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-23T05:44:06.607Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136126897459930 (https://utsabtv.com/padma-bridge-traffic-limited-army-security-tighten)"
-  },
-  {
     "at": "2026-12-23T05:44:12.044Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1574622457837609\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-23T06:38:10.000Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29718845561115382\"}"
+  },
+  {
+    "at": "2026-12-23T07:01:11.259Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
