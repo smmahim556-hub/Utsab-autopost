@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-23T06:37:54.709Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154600537140193 ()"
-  },
-  {
-    "at": "2026-12-23T06:38:00.938Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1972986184112412\"}"
-  },
-  {
-    "at": "2026-12-23T06:38:04.302Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136134475459930 ()"
-  },
-  {
-    "at": "2026-12-23T06:38:10.000Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29718845561115382\"}"
-  },
-  {
-    "at": "2026-12-23T07:01:11.259Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-23T07:16:47.340Z",
     "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154602859140193\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-23T09:15:11.429Z",
     "text": "mirror: 872606492607357_122154611181140193 (video) -> Digital 1157792683629320"
+  },
+  {
+    "at": "2026-12-23T09:21:12.500Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154612147140193 ()"
+  },
+  {
+    "at": "2026-12-23T09:21:19.080Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1650223436239378\"}"
+  },
+  {
+    "at": "2026-12-23T09:21:23.311Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136155733459930 ()"
+  },
+  {
+    "at": "2026-12-23T09:21:33.826Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1129180266776219\"}"
+  },
+  {
+    "at": "2026-12-23T09:22:39.278Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
