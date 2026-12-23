@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-23T10:03:09.315Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122136162459459930 https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl"
-  },
-  {
-    "at": "2026-12-23T10:10:04.573Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T10:25:01.472Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154618573140193 ()"
-  },
-  {
-    "at": "2026-12-23T10:25:08.661Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30102343209391436\"}"
-  },
-  {
-    "at": "2026-12-23T10:25:13.355Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136165357459930 ()"
-  },
-  {
     "at": "2026-12-23T10:25:20.614Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1834844474409901\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-23T10:53:16.192Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1024535973584161\"}"
+  },
+  {
+    "at": "2026-12-23T10:57:13.590Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T10:57:41.671Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154624267140193 (https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia)"
+  },
+  {
+    "at": "2026-12-23T10:57:47.869Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1175219155264497\"}"
+  },
+  {
+    "at": "2026-12-23T10:57:54.021Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136171591459930 (https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia)"
+  },
+  {
+    "at": "2026-12-23T10:58:00.604Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4402321849985377\"}"
   }
 ]
