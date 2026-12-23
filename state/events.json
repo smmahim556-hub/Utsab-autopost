@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-23T06:04:07.140Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1968964587604396\"}"
-  },
-  {
     "at": "2026-12-23T06:04:13.107Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136130089459930 (https://utsabtv.com/dhaka-sylhet-highway-bus-truck-collision-two-killed)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-23T08:14:29.002Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1734081694753614\"}"
+  },
+  {
+    "at": "2026-12-23T08:19:22.290Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
