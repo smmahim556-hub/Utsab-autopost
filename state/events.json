@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-23T10:29:23.341Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154619383140193 (https://utsabtv.com/nationwide-book-distribution-festival-thursday-education-minister-preparation)"
-  },
-  {
-    "at": "2026-12-23T10:29:30.075Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1696332268616893\"}"
-  },
-  {
     "at": "2026-12-23T10:29:36.104Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136166431459930 (https://utsabtv.com/nationwide-book-distribution-festival-thursday-education-minister-preparation)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-23T11:22:51.770Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1053110757062339\"}"
+  },
+  {
+    "at": "2026-12-23T11:28:01.975Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T11:28:08.746Z",
+    "text": "mirror: 872606492607357_122154627555140193 (video) -> Digital 2233103750967764"
   }
 ]
