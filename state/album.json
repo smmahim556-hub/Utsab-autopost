@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/ashulia-five-factories-holiday-six-factories-indefinitely-closed",
     "https://utsabtv.com/gazipur-mauchak-dhaka-tangail-highway-blockade-workers-protest",
     "https://utsabtv.com/maoist-university-joy-bangla-slogan-three-held-claim-chhatra-dal",
     "https://utsabtv.com/attack-iran-deep-night-explosions-coastal-sirik",
@@ -99,27 +98,18 @@
     "https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two",
     "https://utsabtv.com/shariatpur-alternative-road-blockade-tree-cutting-traffic-resumes",
     "https://utsabtv.com/bgb-special-drill-darshana-border-apc-dog-squad-drone",
-    "https://utsabtv.com/kader-siddique-yunus-vs-tarek-rahman-better-governance"
+    "https://utsabtv.com/kader-siddique-yunus-vs-tarek-rahman-better-governance",
+    "https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl"
   ],
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/shariatpur-alternative-road-blockade-tree-cutting-traffic-resumes",
-    "1200": "https://utsabtv.com/bgb-special-drill-darshana-border-apc-dog-squad-drone",
-    "1320": "https://utsabtv.com/kader-siddique-yunus-vs-tarek-rahman-better-governance"
+    "960": "https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl"
   },
   "failedAt": 1796659266719
 }
