@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T10:53:09.597Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136170559459930 (https://utsabtv.com/teknaf-malaysia-bound-boats-seized-51-rescued-19-traffickers-arrested)"
-  },
-  {
-    "at": "2026-12-23T10:53:16.192Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1024535973584161\"}"
-  },
-  {
-    "at": "2026-12-23T10:57:13.590Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T10:57:41.671Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154624267140193 (https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia)"
-  },
-  {
     "at": "2026-12-23T10:57:47.869Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1175219155264497\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T12:33:47.929Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1188464670336691\"}"
+  },
+  {
+    "at": "2026-12-23T13:00:31.839Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154637005140193 ()"
+  },
+  {
+    "at": "2026-12-23T13:00:38.101Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1165891619379237\"}"
+  },
+  {
+    "at": "2026-12-23T13:00:41.436Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136185895459930 ()"
+  },
+  {
+    "at": "2026-12-23T13:00:47.338Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1911383403241115\"}"
   }
 ]
