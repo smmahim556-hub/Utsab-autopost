@@ -5,19 +5,7 @@
   "songs": 37,
   "reels": 85,
   "download_bytes": 1572050265,
-  "failed": [
-   "s27",
-   "s28",
-   "s29",
-   "s30",
-   "s31",
-   "s32",
-   "s33",
-   "s34",
-   "s35",
-   "s36",
-   "s37"
-  ]
+  "failed": []
  },
  "posts": {
   "s1": {
@@ -1403,11 +1391,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1708871864099674",
-    "872606492607357": "1763958052000082"
+    "872606492607357": "1763958052000082",
+    "1276101408920358": "1502628745402825"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aet4h6OGJv9krS041zZk"
-   }
+   "errors": {}
   },
   "s28": {
    "at": "2027-01-08T14:00:00.000Z",
@@ -1415,11 +1402,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "3149950561879388",
-    "872606492607357": "1667017584905221"
+    "872606492607357": "1667017584905221",
+    "1276101408920358": "1166537596358800"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuLVUdu9GbpIhO3jQCG"
-   }
+   "errors": {}
   },
   "s29": {
    "at": "2027-01-09T07:00:00.000Z",
@@ -1427,11 +1413,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1504407201619711",
-    "872606492607357": "1202565312276021"
+    "872606492607357": "1202565312276021",
+    "1276101408920358": "2648080885693797"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeubfZVAEnYvRDsWaWhJ"
-   }
+   "errors": {}
   },
   "s30": {
    "at": "2027-01-09T16:00:00.000Z",
@@ -1439,11 +1424,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1362309715976647",
-    "872606492607357": "2013434922954603"
+    "872606492607357": "2013434922954603",
+    "1276101408920358": "1844272006856319"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aes1TPwMFkGLeapVAQfV"
-   }
+   "errors": {}
   },
   "s31": {
    "at": "2027-01-10T11:00:00.000Z",
@@ -1451,11 +1435,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1936546964015591",
-    "872606492607357": "1470800111878497"
+    "872606492607357": "1470800111878497",
+    "1276101408920358": "2001974837450469"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AesTWq08Upa_LIKIOnPk"
-   }
+   "errors": {}
   },
   "s32": {
    "at": "2027-01-11T05:00:00.000Z",
@@ -1463,11 +1446,11 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "4441650572752326",
-    "872606492607357": "1997554541221952"
+    "872606492607357": "1997554541221952",
+    "1276101408920358": "1051180410626841"
    },
    "errors": {
-    "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"APyt7Se952FskwzWJDnviOQ\"}",
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"Aev13PJor50tKBlcUFbt"
+    "thumb_872606492607357": "{\"message\":\"(#4) Application request limit reached\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"APyt7Se952FskwzWJDnviOQ\"}"
    }
   },
   "s33": {
@@ -1476,11 +1459,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "2260550018214088",
-    "872606492607357": "1157179500624518"
+    "872606492607357": "1157179500624518",
+    "1276101408920358": "1170362659248558"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AevKk79ywGjcSL-v7e3K"
-   }
+   "errors": {}
   },
   "s34": {
    "at": "2027-01-12T07:00:00.000Z",
@@ -1488,11 +1470,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "2000874854216842",
-    "872606492607357": "1226475283235126"
+    "872606492607357": "1226475283235126",
+    "1276101408920358": "1162819053131087"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeuVpSkXNqsiiP05pakG"
-   }
+   "errors": {}
   },
   "s35": {
    "at": "2027-01-13T07:00:00.000Z",
@@ -1500,11 +1481,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1686965876446246",
-    "872606492607357": "2338028997096715"
+    "872606492607357": "2338028997096715",
+    "1276101408920358": "1014743811357684"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetY-avxCA11I4Akza6G"
-   }
+   "errors": {}
   },
   "s36": {
    "at": "2027-01-13T11:00:00.000Z",
@@ -1512,11 +1492,10 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1514564013558312",
-    "872606492607357": "2192109508082209"
+    "872606492607357": "2192109508082209",
+    "1276101408920358": "1190431790051915"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AesQtPsEBaOPFT6-yV0n"
-   }
+   "errors": {}
   },
   "s37": {
    "at": "2027-01-14T11:00:00.000Z",
@@ -1524,13 +1503,12 @@
    "kind": "song",
    "ids": {
     "1406430145892267": "1951507739351652",
-    "872606492607357": "1895539264802518"
+    "872606492607357": "1895539264802518",
+    "1276101408920358": "1060032720484397"
    },
-   "errors": {
-    "1276101408920358": "1276101408920358/videos: {\"message\":\"We limit how often you can post, comment or do other things in a given amount of time in order to help protect the community from spam. You can try again later. Learn More\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AeupFtyNxoosd8E75VCw"
-   }
+   "errors": {}
   }
  },
- "at": "2026-12-22T16:31:16.948Z",
+ "at": "2026-12-23T04:01:23.720Z",
  "error": "fetch failed"
 }
