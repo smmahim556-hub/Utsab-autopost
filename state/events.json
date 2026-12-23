@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T06:20:22.913Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154599247140193 ()"
-  },
-  {
-    "at": "2026-12-23T06:20:28.774Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1832160327836585\"}"
-  },
-  {
-    "at": "2026-12-23T06:20:32.760Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136132417459930 ()"
-  },
-  {
-    "at": "2026-12-23T06:20:40.158Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1736521384753099\"}"
-  },
-  {
     "at": "2026-12-23T06:35:11.636Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154600201140193 (https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T08:51:28.140Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-23T09:01:28.554Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154610497140193 ()"
+  },
+  {
+    "at": "2026-12-23T09:01:35.019Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2105352703443857\"}"
+  },
+  {
+    "at": "2026-12-23T09:01:38.583Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136152217459930 ()"
+  },
+  {
+    "at": "2026-12-23T09:01:44.469Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2061725777855304\"}"
   }
 ]
