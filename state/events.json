@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T01:49:39.560Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1676665174234974\"}"
-  },
-  {
-    "at": "2026-12-23T01:49:43.113Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136086355459930 ()"
-  },
-  {
-    "at": "2026-12-23T01:49:48.596Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1841048333799345\"}"
-  },
-  {
-    "at": "2026-12-23T01:52:34.550Z",
-    "text": "weather reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154578673140193\"}"
-  },
-  {
     "at": "2026-12-23T01:52:40.523Z",
     "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136087213459930\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T04:03:09.928Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 363"
+  },
+  {
+    "at": "2026-12-23T04:19:07.658Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154588723140193 ()"
+  },
+  {
+    "at": "2026-12-23T04:19:13.894Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2449104615895305\"}"
+  },
+  {
+    "at": "2026-12-23T04:19:18.485Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136116679459930 ()"
+  },
+  {
+    "at": "2026-12-23T04:19:25.233Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1645526920148796\"}"
   }
 ]
