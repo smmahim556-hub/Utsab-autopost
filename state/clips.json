@@ -37,8 +37,6 @@
     "1716346893434201"
   ],
   "log": [
-    "2026-11-17T15:36:57.388Z clip reel on 1276101408920358: 1133104932834958 from 1477229291139944",
-    "2026-11-17T19:03:58.634Z clip reel on 872606492607357: 2785866821884143 from 1477229291139944",
     "2026-11-17T19:04:14.859Z clip reel on 1276101408920358: 1796447844903986 from 1477229291139944",
     "2026-11-19T20:23:24.094Z clip reel on 872606492607357: 2021996365853134 from 894200890449685",
     "2026-11-19T20:23:36.261Z clip reel on 1276101408920358: 29828854810045288 from 894200890449685",
@@ -76,51 +74,9 @@
     "2026-12-22T08:30:59.723Z FAILED: no Pages",
     "2026-12-23T05:04:03.789Z clip reel on 872606492607357: 1184124921220831 from 1716346893434201",
     "2026-12-23T05:04:12.522Z clip reel on 1276101408920358: 1182897944191459 from 1716346893434201",
-    "2026-12-23T05:04:12.612Z comment 1182897944191459: Graph 1182897944191459/comments: {\"message\":\"Unsupported post request. Object with ID '1182897944191459' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"type\":\"GraphMethodException\",\"code\":100"
+    "2026-12-23T05:04:12.612Z comment 1182897944191459: Graph 1182897944191459/comments: {\"message\":\"Unsupported post request. Object with ID '1182897944191459' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"type\":\"GraphMethodException\",\"code\":100",
+    "2026-12-23T08:05:26.797Z clip reel on 872606492607357: 1131144736623871 from 1716346893434201",
+    "2026-12-23T08:05:35.399Z clip reel on 1276101408920358: 1184012744219446 from 1716346893434201"
   ],
-  "pending": [
-    {
-      "video": "1716346893434201",
-      "clip": {
-        "start": 100,
-        "end": 130,
-        "hook": "খোকা যাবে শ্বশুরবাড়ি, সঙ্গে যাবে কেরে?",
-        "subs": [
-          {
-            "s": 0,
-            "e": 3.95,
-            "t": "খোকা যাবে শ্বশুরবাড়ি, সঙ্গে যাবে কেরে?"
-          },
-          {
-            "s": 4,
-            "e": 7.95,
-            "t": "ঘরে আছে হুলো বিড়াল, কোমর বেঁধেছে রে!"
-          },
-          {
-            "s": 8,
-            "e": 11.95,
-            "t": "ময়না বলে, আরে ময়না কী বলে রে?"
-          },
-          {
-            "s": 12,
-            "e": 15.95,
-            "t": "দেখা না দিলে বন্ধু, কথা কইও না"
-          },
-          {
-            "s": 16,
-            "e": 19.95,
-            "t": "শালিক বলে, আরে শালিক কী বলে রে?"
-          },
-          {
-            "s": 20,
-            "e": 30,
-            "t": "দেখা না দিলে বন্ধু, কথা কইও না"
-          }
-        ]
-      },
-      "url": "https://www.facebook.com/reel/1716346893434201/",
-      "title": "দ্রুত তালের হার্ড রক গান ও গিটার সোলো",
-      "at": 1798012896706
-    }
-  ]
+  "pending": []
 }
