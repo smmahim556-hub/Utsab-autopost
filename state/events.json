@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-23T10:41:58.406Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T10:42:24.108Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154622119140193 (https://utsabtv.com/shariatpur-25-buses-attacked-vandalized-long-distance-routes-suspended)"
-  },
-  {
     "at": "2026-12-23T10:42:30.420Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1526279629377652\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-23T12:02:09.716Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 344"
+  },
+  {
+    "at": "2026-12-23T12:10:17.520Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"30115518128079408\"}"
+  },
+  {
+    "at": "2026-12-23T12:10:24.664Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1894544308398633\"}"
   }
 ]
