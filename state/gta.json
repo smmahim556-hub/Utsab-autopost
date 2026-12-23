@@ -383,14 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-18T14:51:52.435Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-18T14:51:52.501Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-18T14:51:52.502Z error: ElevenLabs failed",
-  "2026-12-19T06:52:19.933Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-19T06:52:20.018Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-19T06:52:28.509Z news: জিটিএ সিক্সের অবিশ্বাস্য রেকর্ড / প্রথম দিনেই বিলিয়ন ডলার আয় (gemini-3-flash-preview)",
-  "2026-12-19T06:52:28.829Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-19T06:52:28.997Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-19T06:52:29.155Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-19T06:52:29.156Z error: ElevenLabs failed",
   "2026-12-19T14:52:43.936Z fact: একটিমাত্র ভিডিও গেমের শক্তিতে / লাফিয়ে বাড়ল গোটা দেশের অর্থনীতি! (gemini-3.5-flash)",
@@ -442,6 +434,14 @@
   "2026-12-22T15:07:48.015Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-22T15:07:48.159Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-22T15:07:48.304Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-22T15:07:48.305Z error: ElevenLabs failed"
+  "2026-12-22T15:07:48.305Z error: ElevenLabs failed",
+  "2026-12-23T06:51:20.741Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-23T06:51:20.842Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-23T06:51:20.940Z script retry gemini-3-flash-preview: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-23T06:51:29.111Z news: জিটিএ সিক্সের গল্প শেষে / থাকছে না পোস্ট-গেম মোড (gemini-3-flash-preview)",
+  "2026-12-23T06:51:29.312Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-23T06:51:29.400Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-23T06:51:29.526Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
+  "2026-12-23T06:51:29.526Z error: ElevenLabs failed"
  ]
 }
