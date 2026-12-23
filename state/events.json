@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-23T10:38:15.636Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154621321140193 (https://utsabtv.com/pm-tarek-rahman-dscsc-graduation-348-officers-certificates)"
-  },
-  {
-    "at": "2026-12-23T10:38:21.701Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1477728607857652\"}"
-  },
-  {
     "at": "2026-12-23T10:38:27.772Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136168147459930 (https://utsabtv.com/pm-tarek-rahman-dscsc-graduation-348-officers-certificates)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-23T11:29:58.377Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1704235578096634\"}"
+  },
+  {
+    "at": "2026-12-23T11:32:43.484Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154629373140193\"}"
+  },
+  {
+    "at": "2026-12-23T11:32:49.517Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136176025459930\"}"
   }
 ]
