@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-23T08:14:19.650Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2216812906376767\"}"
-  },
-  {
     "at": "2026-12-23T08:14:23.933Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122124651669533116 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-23T10:03:09.315Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122136162459459930 https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl"
+  },
+  {
+    "at": "2026-12-23T10:10:04.573Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
