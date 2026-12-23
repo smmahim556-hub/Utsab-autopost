@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-23T09:24:16.421Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2225678164650851\"}"
-  },
-  {
-    "at": "2026-12-23T09:24:19.487Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136156387459930 ()"
-  },
-  {
-    "at": "2026-12-23T09:24:25.253Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1486112513671729\"}"
-  },
-  {
-    "at": "2026-12-23T09:24:28.009Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122124660945533116 ()"
-  },
-  {
-    "at": "2026-12-23T09:24:34.020Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1575436771072953\"}"
-  },
-  {
     "at": "2026-12-23T09:38:19.088Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-23T10:38:34.365Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1648020806543819\"}"
+  },
+  {
+    "at": "2026-12-23T10:41:58.406Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T10:42:24.108Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154622119140193 (https://utsabtv.com/shariatpur-25-buses-attacked-vandalized-long-distance-routes-suspended)"
+  },
+  {
+    "at": "2026-12-23T10:42:30.420Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1526279629377652\"}"
+  },
+  {
+    "at": "2026-12-23T10:42:37.499Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136168933459930 (https://utsabtv.com/shariatpur-25-buses-attacked-vandalized-long-distance-routes-suspended)"
+  },
+  {
+    "at": "2026-12-23T10:42:44.188Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1191726706882012\"}"
   }
 ]
