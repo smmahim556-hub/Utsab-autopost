@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T11:28:01.975Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T11:28:08.746Z",
-    "text": "mirror: 872606492607357_122154627555140193 (video) -> Digital 2233103750967764"
-  },
-  {
-    "at": "2026-12-23T11:29:34.267Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154628893140193 ()"
-  },
-  {
-    "at": "2026-12-23T11:29:41.781Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1214070007965976\"}"
-  },
-  {
     "at": "2026-12-23T11:29:44.371Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136175683459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T14:03:19.381Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122136195063459930 https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia"
+  },
+  {
+    "at": "2026-12-23T14:09:12.789Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154644577140193 (https://utsabtv.com/new-books-students-before-new-year-17-years-cleanup)"
+  },
+  {
+    "at": "2026-12-23T14:09:21.142Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1856513218951580\"}"
+  },
+  {
+    "at": "2026-12-23T14:09:27.343Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136196233459930 (https://utsabtv.com/new-books-students-before-new-year-17-years-cleanup)"
+  },
+  {
+    "at": "2026-12-23T14:09:33.380Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4663600597217163\"}"
   }
 ]
