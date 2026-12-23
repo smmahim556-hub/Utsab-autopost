@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/maoist-university-joy-bangla-slogan-three-held-claim-chhatra-dal",
     "https://utsabtv.com/attack-iran-deep-night-explosions-coastal-sirik",
     "https://utsabtv.com/dhaka-mawa-expressway-motorcycle-accident-young-couple-killed",
     "https://utsabtv.com/iran-claims-strike-us-radar-bahrain",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/bgb-special-drill-darshana-border-apc-dog-squad-drone",
     "https://utsabtv.com/kader-siddique-yunus-vs-tarek-rahman-better-governance",
     "https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl",
-    "https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia"
+    "https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia",
+    "https://utsabtv.com/gaza-israeli-strikes-five-palestinians-killed-ceasefire"
   ],
   "date": "2026-12-23",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/shafiqul-alam-recovers-tk-10-lakh-cyber-heist-bdbl",
-    "1200": "https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia"
+    "1200": "https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia",
+    "1320": "https://utsabtv.com/gaza-israeli-strikes-five-palestinians-killed-ceasefire"
   },
   "failedAt": 1796659266719
 }
