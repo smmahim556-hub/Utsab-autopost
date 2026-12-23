@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T09:38:19.088Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T09:41:51.157Z",
-    "text": "mirror: 872606492607357_122154613671140193 (video) -> Digital 1738408274468572"
-  },
-  {
-    "at": "2026-12-23T09:54:05.062Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T09:54:13.265Z",
-    "text": "mirror: 872606492607357_122154614727140193 (video) -> Digital 3684141291753606"
-  },
-  {
     "at": "2026-12-23T09:54:18.546Z",
     "text": "mirror: 872606492607357_122154615057140193 (video) -> Digital 1211144771469147"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T10:42:44.188Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1191726706882012\"}"
+  },
+  {
+    "at": "2026-12-23T10:47:35.487Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154622821140193 (https://utsabtv.com/acc-cases-nabil-group-md-30-islami-bank-tk1735-crore-embezzlement)"
+  },
+  {
+    "at": "2026-12-23T10:47:42.184Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2121081555947747\"}"
+  },
+  {
+    "at": "2026-12-23T10:47:48.630Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136169767459930 (https://utsabtv.com/acc-cases-nabil-group-md-30-islami-bank-tk1735-crore-embezzlement)"
+  },
+  {
+    "at": "2026-12-23T10:47:55.116Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1504313361670895\"}"
   }
 ]
