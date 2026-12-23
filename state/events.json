@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-12-23T05:50:17.069Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1495633712758146\"}"
+  },
+  {
+    "at": "2026-12-23T05:50:22.451Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136127749459930 (https://utsabtv.com/pakistan-airstrike-afghanistan-12-killed-20-injured-taliban)"
+  },
+  {
+    "at": "2026-12-23T05:50:28.417Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2104229593612378\"}"
+  },
+  {
+    "at": "2026-12-23T05:52:56.051Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154596217140193 (https://utsabtv.com/gopalganj-entry-points-blocked-fourth-day-11-districts-traffic-halted)"
+  },
+  {
     "at": "2026-12-23T05:53:01.773Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1873963273630088\"}"
   },
@@ -136,27 +152,11 @@
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
   {
-    "at": "2026-12-23T07:11:43.796Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154602361140193 ()"
+    "at": "2026-12-23T07:16:47.340Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154602859140193\"}"
   },
   {
-    "at": "2026-12-23T07:11:51.151Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2447687558972383\"}"
-  },
-  {
-    "at": "2026-12-23T07:11:55.739Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136140481459930 ()"
-  },
-  {
-    "at": "2026-12-23T07:12:03.147Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1651425072936347\"}"
-  },
-  {
-    "at": "2026-12-23T07:12:09.427Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122124643599533116 ()"
-  },
-  {
-    "at": "2026-12-23T07:12:15.482Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2229995721061044\"}"
+    "at": "2026-12-23T07:16:53.555Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136141321459930\"}"
   }
 ]
