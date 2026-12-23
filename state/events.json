@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-12-23T08:23:15.728Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136148317459930 ()"
-  },
-  {
-    "at": "2026-12-23T08:23:22.491Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1849937019548234\"}"
-  },
-  {
-    "at": "2026-12-23T08:34:58.628Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T08:51:28.140Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-23T09:01:28.554Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154610497140193 ()"
-  },
-  {
-    "at": "2026-12-23T09:01:35.019Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2105352703443857\"}"
-  },
-  {
-    "at": "2026-12-23T09:01:38.583Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136152217459930 ()"
-  },
-  {
-    "at": "2026-12-23T09:01:44.469Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2061725777855304\"}"
-  },
-  {
-    "at": "2026-12-23T09:06:13.673Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-23T09:12:53.838Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1033974515853702\"}"
-  },
-  {
     "at": "2026-12-23T09:12:59.489Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1989530032026305\"}"
   },
@@ -158,5 +118,45 @@
   {
     "at": "2026-12-23T10:26:28.454Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T10:28:34.818Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154619119140193 ()"
+  },
+  {
+    "at": "2026-12-23T10:28:41.183Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"995394943408109\"}"
+  },
+  {
+    "at": "2026-12-23T10:28:45.023Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136166065459930 ()"
+  },
+  {
+    "at": "2026-12-23T10:28:50.982Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2327875234456227\"}"
+  },
+  {
+    "at": "2026-12-23T10:28:54.933Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124669723533116 ()"
+  },
+  {
+    "at": "2026-12-23T10:29:00.776Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"29587685407562924\"}"
+  },
+  {
+    "at": "2026-12-23T10:29:23.341Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154619383140193 (https://utsabtv.com/nationwide-book-distribution-festival-thursday-education-minister-preparation)"
+  },
+  {
+    "at": "2026-12-23T10:29:30.075Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1696332268616893\"}"
+  },
+  {
+    "at": "2026-12-23T10:29:36.104Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136166431459930 (https://utsabtv.com/nationwide-book-distribution-festival-thursday-education-minister-preparation)"
+  },
+  {
+    "at": "2026-12-23T10:29:42.637Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1172669151814538\"}"
   }
 ]
