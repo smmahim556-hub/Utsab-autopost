@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T03:35:47.259Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-23T03:36:43.564Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-23T03:37:55.972Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-23T03:38:50.573Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-23T03:39:53.411Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T05:42:54.027Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1868800387499751\"}"
+  },
+  {
+    "at": "2026-12-23T05:43:54.655Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154595257140193 (https://utsabtv.com/padma-bridge-traffic-limited-army-security-tighten)"
+  },
+  {
+    "at": "2026-12-23T05:44:00.697Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1705023244491366\"}"
+  },
+  {
+    "at": "2026-12-23T05:44:06.607Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136126897459930 (https://utsabtv.com/padma-bridge-traffic-limited-army-security-tighten)"
+  },
+  {
+    "at": "2026-12-23T05:44:12.044Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1574622457837609\"}"
   }
 ]
