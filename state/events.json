@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T05:53:07.905Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136128385459930 (https://utsabtv.com/gopalganj-entry-points-blocked-fourth-day-11-districts-traffic-halted)"
-  },
-  {
-    "at": "2026-12-23T05:53:12.922Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1491612735729483\"}"
-  },
-  {
-    "at": "2026-12-23T05:58:19.342Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154596889140193 ()"
-  },
-  {
-    "at": "2026-12-23T05:58:24.958Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2448188709259830\"}"
-  },
-  {
     "at": "2026-12-23T05:58:28.040Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136129141459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T07:17:17.911Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T07:18:47.746Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154603159140193 ()"
+  },
+  {
+    "at": "2026-12-23T07:18:54.254Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1937380027635886\"}"
+  },
+  {
+    "at": "2026-12-23T07:18:57.878Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136141825459930 ()"
+  },
+  {
+    "at": "2026-12-23T07:19:04.710Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2076469596378115\"}"
   }
 ]
