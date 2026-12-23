@@ -33,12 +33,10 @@
     "959843123730189",
     "1469007255219769",
     "1026079236731533",
-    "3396334350562934"
+    "3396334350562934",
+    "1716346893434201"
   ],
   "log": [
-    "2026-11-17T15:04:35.971Z clip reel on 1276101408920358: 4701604623442928 from 1674291671001527",
-    "2026-11-17T15:04:36.104Z comment 4701604623442928: Graph 4701604623442928/comments: {\"message\":\"Unsupported post request. Object with ID '4701604623442928' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"type\":\"GraphMethodException\",\"code\":100",
-    "2026-11-17T15:36:47.854Z clip reel on 872606492607357: 1717034083116354 from 1477229291139944",
     "2026-11-17T15:36:57.388Z clip reel on 1276101408920358: 1133104932834958 from 1477229291139944",
     "2026-11-17T19:03:58.634Z clip reel on 872606492607357: 2785866821884143 from 1477229291139944",
     "2026-11-17T19:04:14.859Z clip reel on 1276101408920358: 1796447844903986 from 1477229291139944",
@@ -75,7 +73,54 @@
     "2026-12-21T20:31:09.044Z FAILED: no Pages",
     "2026-12-22T05:01:17.726Z FAILED: Gemini gave no clip plan",
     "2026-12-22T07:02:05.052Z FAILED: no Pages",
-    "2026-12-22T08:30:59.723Z FAILED: no Pages"
+    "2026-12-22T08:30:59.723Z FAILED: no Pages",
+    "2026-12-23T05:04:03.789Z clip reel on 872606492607357: 1184124921220831 from 1716346893434201",
+    "2026-12-23T05:04:12.522Z clip reel on 1276101408920358: 1182897944191459 from 1716346893434201",
+    "2026-12-23T05:04:12.612Z comment 1182897944191459: Graph 1182897944191459/comments: {\"message\":\"Unsupported post request. Object with ID '1182897944191459' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"type\":\"GraphMethodException\",\"code\":100"
   ],
-  "pending": []
+  "pending": [
+    {
+      "video": "1716346893434201",
+      "clip": {
+        "start": 100,
+        "end": 130,
+        "hook": "খোকা যাবে শ্বশুরবাড়ি, সঙ্গে যাবে কেরে?",
+        "subs": [
+          {
+            "s": 0,
+            "e": 3.95,
+            "t": "খোকা যাবে শ্বশুরবাড়ি, সঙ্গে যাবে কেরে?"
+          },
+          {
+            "s": 4,
+            "e": 7.95,
+            "t": "ঘরে আছে হুলো বিড়াল, কোমর বেঁধেছে রে!"
+          },
+          {
+            "s": 8,
+            "e": 11.95,
+            "t": "ময়না বলে, আরে ময়না কী বলে রে?"
+          },
+          {
+            "s": 12,
+            "e": 15.95,
+            "t": "দেখা না দিলে বন্ধু, কথা কইও না"
+          },
+          {
+            "s": 16,
+            "e": 19.95,
+            "t": "শালিক বলে, আরে শালিক কী বলে রে?"
+          },
+          {
+            "s": 20,
+            "e": 30,
+            "t": "দেখা না দিলে বন্ধু, কথা কইও না"
+          }
+        ]
+      },
+      "url": "https://www.facebook.com/reel/1716346893434201/",
+      "title": "দ্রুত তালের হার্ড রক গান ও গিটার সোলো",
+      "at": 1798012896706
+    }
+  ]
 }
