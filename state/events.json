@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-23T07:16:47.340Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154602859140193\"}"
-  },
-  {
-    "at": "2026-12-23T07:11:51.151Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2447687558972383\"}"
-  },
-  {
-    "at": "2026-12-23T07:11:55.739Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136140481459930 ()"
-  },
-  {
-    "at": "2026-12-23T07:12:03.147Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1651425072936347\"}"
-  },
-  {
-    "at": "2026-12-23T07:12:09.427Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122124643599533116 ()"
-  },
-  {
-    "at": "2026-12-23T07:12:15.482Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2229995721061044\"}"
-  },
-  {
     "at": "2026-12-23T07:17:17.911Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-23T09:22:39.278Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T09:24:11.337Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154612633140193 ()"
+  },
+  {
+    "at": "2026-12-23T09:24:16.421Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2225678164650851\"}"
+  },
+  {
+    "at": "2026-12-23T09:24:19.487Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136156387459930 ()"
+  },
+  {
+    "at": "2026-12-23T09:24:25.253Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1486112513671729\"}"
+  },
+  {
+    "at": "2026-12-23T09:24:28.009Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124660945533116 ()"
+  },
+  {
+    "at": "2026-12-23T09:24:34.020Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1575436771072953\"}"
   }
 ]
