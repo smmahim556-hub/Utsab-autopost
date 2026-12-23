@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-23T06:04:13.107Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136130089459930 (https://utsabtv.com/dhaka-sylhet-highway-bus-truck-collision-two-killed)"
-  },
-  {
-    "at": "2026-12-23T06:04:19.001Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1199280726122582\"}"
-  },
-  {
-    "at": "2026-12-23T06:09:31.921Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154598293140193 (https://utsabtv.com/pm-tarek-rahman-no-compromise-national-security)"
-  },
-  {
-    "at": "2026-12-23T06:09:38.373Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1162419153087453\"}"
-  },
-  {
     "at": "2026-12-23T06:09:45.640Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136130731459930 (https://utsabtv.com/pm-tarek-rahman-no-compromise-national-security)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-23T08:19:22.290Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-23T08:23:06.208Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154607863140193 ()"
+  },
+  {
+    "at": "2026-12-23T08:23:12.299Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1212383161735232\"}"
+  },
+  {
+    "at": "2026-12-23T08:23:15.728Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136148317459930 ()"
+  },
+  {
+    "at": "2026-12-23T08:23:22.491Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1849937019548234\"}"
   }
 ]
