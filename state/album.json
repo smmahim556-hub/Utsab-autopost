@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/iran-claims-strike-us-radar-bahrain",
     "https://utsabtv.com/spacex-starship-largest-rocket-launch-26-starlink-satellites",
     "https://utsabtv.com/gazipur-workers-highway-blockade-police-chase-tear-shell",
     "https://utsabtv.com/hsc-supplementary-reassessment-result-december",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/us-chips-found-iranian-drones-attacking-american-bases-nvidia",
     "https://utsabtv.com/gaza-israeli-strikes-five-palestinians-killed-ceasefire",
     "https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement",
-    "https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed"
+    "https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed",
+    "https://utsabtv.com/chapainawabganj-gomastapur-bnp-awami-league-clash-5-injured"
   ],
   "date": "2026-12-24",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement",
-    "1200": "https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed"
+    "1200": "https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed",
+    "1320": "https://utsabtv.com/chapainawabganj-gomastapur-bnp-awami-league-clash-5-injured"
   },
   "failedAt": 1796659266719
 }
