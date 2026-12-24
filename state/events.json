@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:18:11.484Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-24T07:21:18.626Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154712911140193 (https://utsabtv.com/madaripur-clash-shot-adolescent-siam-dies)"
-  },
-  {
-    "at": "2026-12-24T07:21:25.261Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1761904525348384\"}"
-  },
-  {
-    "at": "2026-12-24T07:21:31.005Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136355965459930 (https://utsabtv.com/madaripur-clash-shot-adolescent-siam-dies)"
-  },
-  {
     "at": "2026-12-24T07:21:37.227Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30207483082225603\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T08:05:18.456Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T08:12:55.721Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154718317140193 ()"
+  },
+  {
+    "at": "2026-12-24T08:13:02.359Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2299831203921465\"}"
+  },
+  {
+    "at": "2026-12-24T08:13:06.384Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136364005459930 ()"
+  },
+  {
+    "at": "2026-12-24T08:13:13.857Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1561698529107782\"}"
   }
 ]
