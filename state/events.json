@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T09:40:37.157Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1030996559531137\"}"
-  },
-  {
-    "at": "2026-12-24T09:40:45.424Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136374781459930 (https://utsabtv.com/barguna-awami-league-bnp-clashes-vandalism-arson)"
-  },
-  {
-    "at": "2026-12-24T09:40:52.411Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1720914742712343\"}"
-  },
-  {
-    "at": "2026-12-24T09:42:20.316Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154725787140193 (https://utsabtv.com/president-meets-biort-team-nasa-rover-challenge-bangabhaban)"
-  },
-  {
     "at": "2026-12-24T09:42:27.630Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1034992809047418\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T10:12:28.196Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T10:15:05.563Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154731181140193 ()"
+  },
+  {
+    "at": "2026-12-24T10:15:11.756Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1953878642642970\"}"
+  },
+  {
+    "at": "2026-12-24T10:15:15.775Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136383397459930 ()"
+  },
+  {
+    "at": "2026-12-24T10:15:22.190Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1725289369266175\"}"
   }
 ]
