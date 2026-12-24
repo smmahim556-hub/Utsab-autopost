@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T09:54:08.227Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1709372830552391\"}"
-  },
-  {
     "at": "2026-12-24T09:54:14.244Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136378063459930 (https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T11:32:57.150Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136395493459930\"}"
+  },
+  {
+    "at": "2026-12-24T11:44:57.924Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
