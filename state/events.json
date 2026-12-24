@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-24T08:36:44.900Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-24T08:36:49.650Z",
-    "text": "mirror: 872606492607357_122154719721140193 (video) -> Digital 1470709514823118"
-  },
-  {
-    "at": "2026-12-24T08:38:00.070Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154719961140193 ()"
-  },
-  {
-    "at": "2026-12-24T08:38:07.065Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1067199446412210\"}"
-  },
-  {
-    "at": "2026-12-24T08:38:11.837Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136367455459930 ()"
-  },
-  {
     "at": "2026-12-24T08:38:18.842Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2317438985497647\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-24T09:48:50.093Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1126338757108883\"}"
+  },
+  {
+    "at": "2026-12-24T09:50:21.817Z",
+    "text": "mirror: 872606492607357_122154726969140193 (video) -> Digital 1704762187720426"
+  },
+  {
+    "at": "2026-12-24T09:51:04.850Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154727509140193 (https://utsabtv.com/chapainawabganj-gomastapur-bnp-awami-league-clash-5-injured)"
+  },
+  {
+    "at": "2026-12-24T09:51:11.450Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1140201732178099\"}"
+  },
+  {
+    "at": "2026-12-24T09:51:18.268Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136377301459930 (https://utsabtv.com/chapainawabganj-gomastapur-bnp-awami-league-clash-5-injured)"
+  },
+  {
+    "at": "2026-12-24T09:51:24.791Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1148539387998846\"}"
   }
 ]
