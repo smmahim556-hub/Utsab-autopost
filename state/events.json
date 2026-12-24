@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:44:41.415Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30191511500473931\"}"
-  },
-  {
-    "at": "2026-12-24T07:44:47.215Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136360849459930 (https://utsabtv.com/rajbari-goalundo-shipon-sheikh-arrested-son-murder)"
-  },
-  {
-    "at": "2026-12-24T07:44:52.853Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3868286423325425\"}"
-  },
-  {
-    "at": "2026-12-24T07:50:12.540Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-24T07:58:54.215Z",
     "text": "mirror: 872606492607357_122154716985140193 (video) -> Digital 1856839328872032"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T09:40:52.411Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1720914742712343\"}"
+  },
+  {
+    "at": "2026-12-24T09:42:20.316Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154725787140193 (https://utsabtv.com/president-meets-biort-team-nasa-rover-challenge-bangabhaban)"
+  },
+  {
+    "at": "2026-12-24T09:42:27.630Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1034992809047418\"}"
+  },
+  {
+    "at": "2026-12-24T09:42:35.807Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136375219459930 (https://utsabtv.com/president-meets-biort-team-nasa-rover-challenge-bangabhaban)"
+  },
+  {
+    "at": "2026-12-24T09:42:43.576Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1847291559880719\"}"
   }
 ]
