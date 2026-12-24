@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T08:13:02.359Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2299831203921465\"}"
-  },
-  {
-    "at": "2026-12-24T08:13:06.384Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136364005459930 ()"
-  },
-  {
-    "at": "2026-12-24T08:13:13.857Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1561698529107782\"}"
-  },
-  {
-    "at": "2026-12-24T08:21:09.781Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-24T08:36:44.900Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T09:47:02.312Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1744758893913460\"}"
+  },
+  {
+    "at": "2026-12-24T09:48:19.863Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154726855140193 (https://utsabtv.com/ishowspeed-completes-gta6-52-hours-without-sleep)"
+  },
+  {
+    "at": "2026-12-24T09:48:35.370Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4765519513766786\"}"
+  },
+  {
+    "at": "2026-12-24T09:48:42.953Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136376365459930 (https://utsabtv.com/ishowspeed-completes-gta6-52-hours-without-sleep)"
+  },
+  {
+    "at": "2026-12-24T09:48:50.093Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1126338757108883\"}"
   }
 ]
