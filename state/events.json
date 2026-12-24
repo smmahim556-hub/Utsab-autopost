@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:38:11.495Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154715347140193 (https://utsabtv.com/gopalganj-blockade-fifth-day-sand-barriers-highways)"
-  },
-  {
-    "at": "2026-12-24T07:38:17.791Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2596656454180838\"}"
-  },
-  {
     "at": "2026-12-24T07:38:24.124Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136359397459930 (https://utsabtv.com/gopalganj-blockade-fifth-day-sand-barriers-highways)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-24T09:08:28.009Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T09:12:22.951Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1043489822145742\"}"
+  },
+  {
+    "at": "2026-12-24T09:12:28.584Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1686470203275888\"}"
   }
 ]
