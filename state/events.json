@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T01:53:34.614Z",
-    "text": "weather reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154693039140193\"}"
-  },
-  {
-    "at": "2026-12-24T01:53:43.493Z",
-    "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136315297459930\"}"
-  },
-  {
-    "at": "2026-12-24T02:00:24.642Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154693525140193 ()"
-  },
-  {
-    "at": "2026-12-24T02:00:31.644Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1966131441034961\"}"
-  },
-  {
     "at": "2026-12-24T02:00:36.281Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136316689459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T03:47:08.823Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-24T03:48:03.412Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154700587140193 ()"
+  },
+  {
+    "at": "2026-12-24T03:48:09.525Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2456285501844165\"}"
+  },
+  {
+    "at": "2026-12-24T03:48:13.137Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136335307459930 ()"
+  },
+  {
+    "at": "2026-12-24T03:48:19.585Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1026851616652785\"}"
   }
 ]
