@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:41:10.693Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154715737140193 (https://utsabtv.com/chuadanga-jibannagar-bnp-office-cocktail-recovered)"
-  },
-  {
-    "at": "2026-12-24T07:41:16.577Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1504980708449099\"}"
-  },
-  {
-    "at": "2026-12-24T07:41:22.612Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136360261459930 (https://utsabtv.com/chuadanga-jibannagar-bnp-office-cocktail-recovered)"
-  },
-  {
-    "at": "2026-12-24T07:41:28.772Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29949118274773662\"}"
-  },
-  {
-    "at": "2026-12-24T07:44:35.832Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154716247140193 (https://utsabtv.com/rajbari-goalundo-shipon-sheikh-arrested-son-murder)"
-  },
-  {
     "at": "2026-12-24T07:44:41.415Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30191511500473931\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-24T09:24:05.505Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T09:39:57.761Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T09:40:30.116Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154725205140193 (https://utsabtv.com/barguna-awami-league-bnp-clashes-vandalism-arson)"
+  },
+  {
+    "at": "2026-12-24T09:40:37.157Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1030996559531137\"}"
+  },
+  {
+    "at": "2026-12-24T09:40:45.424Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136374781459930 (https://utsabtv.com/barguna-awami-league-bnp-clashes-vandalism-arson)"
+  },
+  {
+    "at": "2026-12-24T09:40:52.411Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1720914742712343\"}"
   }
 ]
