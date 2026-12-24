@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:21:37.227Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30207483082225603\"}"
-  },
-  {
     "at": "2026-12-24T07:25:30.446Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154713625140193 (https://utsabtv.com/2027-academic-year-over-31-crore-textbooks-distributed-bangladesh)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T08:13:13.857Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1561698529107782\"}"
+  },
+  {
+    "at": "2026-12-24T08:21:09.781Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
