@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:29:28.753Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136357483459930 (https://utsabtv.com/ukhiya-rohingya-camp-fire-over-50-shelters-burnt)"
-  },
-  {
-    "at": "2026-12-24T07:29:35.115Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1310380431295638\"}"
-  },
-  {
-    "at": "2026-12-24T07:33:52.347Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-24T07:34:17.255Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154714729140193 (https://utsabtv.com/basra-three-oil-tankers-drone-attack-iraq-territory-investigation)"
-  },
-  {
-    "at": "2026-12-24T07:34:23.230Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1865335421071173\"}"
-  },
-  {
-    "at": "2026-12-24T07:34:31.909Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136358593459930 (https://utsabtv.com/basra-three-oil-tankers-drone-attack-iraq-territory-investigation)"
-  },
-  {
-    "at": "2026-12-24T07:34:38.782Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1329105309390894\"}"
-  },
-  {
-    "at": "2026-12-24T07:37:24.041Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154715101140193 ()"
-  },
-  {
     "at": "2026-12-24T07:37:30.538Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1658232118964480\"}"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-24T08:38:18.842Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2317438985497647\"}"
+  },
+  {
+    "at": "2026-12-24T08:50:46.962Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154720861140193 ()"
+  },
+  {
+    "at": "2026-12-24T08:50:53.224Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1104706069297489\"}"
+  },
+  {
+    "at": "2026-12-24T08:50:56.932Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136369051459930 ()"
+  },
+  {
+    "at": "2026-12-24T08:51:01.890Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"41622935480624817\"}"
+  },
+  {
+    "at": "2026-12-24T08:51:04.896Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122124933795533116 ()"
+  },
+  {
+    "at": "2026-12-24T08:51:10.298Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2050745382264864\"}"
+  },
+  {
+    "at": "2026-12-24T08:52:15.844Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T08:52:20.569Z",
+    "text": "mirror: 872606492607357_122154721125140193 (video) -> Digital 1925896161934685"
   }
 ]
