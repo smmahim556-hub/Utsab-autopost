@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:25:30.446Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154713625140193 (https://utsabtv.com/2027-academic-year-over-31-crore-textbooks-distributed-bangladesh)"
-  },
-  {
-    "at": "2026-12-24T07:25:36.634Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1889288729163017\"}"
-  },
-  {
     "at": "2026-12-24T07:25:43.782Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136356529459930 (https://utsabtv.com/2027-academic-year-over-31-crore-textbooks-distributed-bangladesh)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-24T08:21:09.781Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T08:36:44.900Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T08:36:49.650Z",
+    "text": "mirror: 872606492607357_122154719721140193 (video) -> Digital 1470709514823118"
   }
 ]
