@@ -56,7 +56,10 @@ async function logo(browser) {
       const wide = x => { const f = (x.format || []).slice(-1)[0] || {}; return f.width > f.height; };
       const pk = (r.data || []).filter(x => wide(x) && x.length >= Number(process.env.CLIP_MIN_LEN || 90) && x.length <= Number(process.env.CLIP_MAX_LEN || 900) && x.source);
       if (!st.seen) { st.seen = pk.map(x => x.id); log(`first run: ${pk.length} packages marked seen`); return save(); }
-      const v = pk.find(x => !st.seen.includes(x.id) && Date.now() - Date.parse(x.created_time) < 48 * 3600e3);
+      // Our own concert full songs (concert-big) are not news packages: never cut news-style clip reels from them (owner 2026-12-24).
+      const own = new Set(); try { Object.values(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'state', 'concert-big-probe.json'), 'utf8')).posts || {}).forEach(p => Object.values(p.ids || {}).forEach(i => own.add(String(i)))); } catch {}
+      const concert = x => own.has(String(x.id)) || /#LiveConcert|কনসার্ট|#পডকাস্ট|উৎসবের গল্প/i.test(`${x.title || ''} ${x.description || ''}`);
+      const v = pk.find(x => !st.seen.includes(x.id) && !concert(x) && Date.now() - Date.parse(x.created_time) < 48 * 3600e3);
       if (!v) return save();
       st.seen.push(v.id); save();
       execSync('which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)', { stdio: 'inherit' });
