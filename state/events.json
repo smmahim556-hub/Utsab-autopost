@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:38:30.493Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3486051481587193\"}"
-  },
-  {
     "at": "2026-12-24T07:41:10.693Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154715737140193 (https://utsabtv.com/chuadanga-jibannagar-bnp-office-cocktail-recovered)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T09:15:17.800Z",
     "text": "mirror: 872606492607357_122154722841140193 (video) -> Digital 1950163622621190"
+  },
+  {
+    "at": "2026-12-24T09:24:05.505Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
