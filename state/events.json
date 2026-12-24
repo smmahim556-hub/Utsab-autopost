@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T07:58:54.215Z",
-    "text": "mirror: 872606492607357_122154716985140193 (video) -> Digital 1856839328872032"
-  },
-  {
-    "at": "2026-12-24T08:03:20.527Z",
-    "text": "mirror: 872606492607357_122154717387140193 (video) -> Digital 923652904131484"
-  },
-  {
-    "at": "2026-12-24T08:05:18.456Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-24T08:12:55.721Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154718317140193 ()"
-  },
-  {
     "at": "2026-12-24T08:13:02.359Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2299831203921465\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T09:42:43.576Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1847291559880719\"}"
+  },
+  {
+    "at": "2026-12-24T09:46:40.550Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154726519140193 (https://utsabtv.com/daulatdia-ferry-ghat-suspended-truck-rescued-after-10-hours)"
+  },
+  {
+    "at": "2026-12-24T09:46:47.467Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1694054325801805\"}"
+  },
+  {
+    "at": "2026-12-24T09:46:54.907Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136376029459930 (https://utsabtv.com/daulatdia-ferry-ghat-suspended-truck-rescued-after-10-hours)"
+  },
+  {
+    "at": "2026-12-24T09:47:02.312Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1744758893913460\"}"
   }
 ]
