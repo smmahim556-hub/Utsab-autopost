@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-24T11:29:54.540Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-24T11:32:51.943Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154737667140193\"}"
-  },
-  {
-    "at": "2026-12-24T11:32:57.150Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136395493459930\"}"
-  },
-  {
-    "at": "2026-12-24T11:44:57.924Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-24T11:56:51.897Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154739923140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-24T14:01:53.790Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122136415053459930 https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed"
+  },
+  {
+    "at": "2026-12-24T14:18:11.620Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154752613140193 ()"
+  },
+  {
+    "at": "2026-12-24T14:18:17.593Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"919938634512062\"}"
+  },
+  {
+    "at": "2026-12-24T14:18:21.504Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136417399459930 ()"
+  },
+  {
+    "at": "2026-12-24T14:18:28.278Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1751343853321578\"}"
   }
 ]
