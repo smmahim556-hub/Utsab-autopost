@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-23T16:06:43.778Z",
-    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154655221140193\"}"
-  },
-  {
-    "at": "2026-12-23T16:06:50.643Z",
-    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136219075459930\"}"
-  },
-  {
     "at": "2026-12-23T16:29:35.059Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154656697140193 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-24T00:31:56.307Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4679331192288305\"}"
+  },
+  {
+    "at": "2026-12-24T01:01:22.102Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1169097375528198\"}"
+  },
+  {
+    "at": "2026-12-24T01:01:27.817Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1154527380760490\"}"
   }
 ]
