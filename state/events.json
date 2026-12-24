@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T09:39:57.761Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-24T09:40:30.116Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154725205140193 (https://utsabtv.com/barguna-awami-league-bnp-clashes-vandalism-arson)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T10:03:18.293Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2626759964465362\"}"
+  },
+  {
+    "at": "2026-12-24T10:07:17.210Z",
+    "text": "mirror: 872606492607357_122154730365140193 (video) -> Digital 1345262444412777"
   }
 ]
