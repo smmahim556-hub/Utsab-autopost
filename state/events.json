@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T06:36:25.268Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136351597459930 ()"
-  },
-  {
     "at": "2026-12-24T06:36:31.634Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1177393505166613\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T07:44:52.853Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3868286423325425\"}"
+  },
+  {
+    "at": "2026-12-24T07:50:12.540Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
