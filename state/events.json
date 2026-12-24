@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T03:40:50.714Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-24T03:42:14.488Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -156,7 +152,11 @@
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1177393505166613\"}"
   },
   {
-    "at": "2026-12-24T07:02:13.233Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+    "at": "2026-12-24T07:02:39.331Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154711915140193\"}"
+  },
+  {
+    "at": "2026-12-24T07:02:46.512Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136354147459930\"}"
   }
 ]
