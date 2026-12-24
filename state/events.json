@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T09:47:02.312Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1744758893913460\"}"
-  },
-  {
     "at": "2026-12-24T09:48:19.863Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154726855140193 (https://utsabtv.com/ishowspeed-completes-gta6-52-hours-without-sleep)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T10:40:17.212Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1226332286490983\"}"
+  },
+  {
+    "at": "2026-12-24T10:44:12.497Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
