@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-24T09:01:26.150Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1232288605989732\"}"
-  },
-  {
-    "at": "2026-12-24T09:08:28.009Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-24T09:12:22.951Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1043489822145742\"}"
-  },
-  {
-    "at": "2026-12-24T09:12:28.584Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1686470203275888\"}"
-  },
-  {
-    "at": "2026-12-24T09:15:17.800Z",
-    "text": "mirror: 872606492607357_122154722841140193 (video) -> Digital 1950163622621190"
-  },
-  {
-    "at": "2026-12-24T09:24:05.505Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-24T09:39:57.761Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-24T09:56:19.245Z",
     "text": "mirror: 872606492607357_122154728073140193 (video) -> Digital 1068445652940900"
+  },
+  {
+    "at": "2026-12-24T10:02:30.944Z",
+    "text": "album on Page 872606492607357: 872606492607357_122154729531140193 https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement"
+  },
+  {
+    "at": "2026-12-24T10:02:40.307Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122136380355459930 https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement"
+  },
+  {
+    "at": "2026-12-24T10:03:00.656Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154729897140193 (https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement)"
+  },
+  {
+    "at": "2026-12-24T10:03:06.887Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1946053970138260\"}"
+  },
+  {
+    "at": "2026-12-24T10:03:11.989Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136380715459930 (https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement)"
+  },
+  {
+    "at": "2026-12-24T10:03:18.293Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2626759964465362\"}"
   }
 ]
