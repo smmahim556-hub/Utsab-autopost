@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-24T09:53:33.502Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1514268093990550\"}"
-  },
-  {
-    "at": "2026-12-24T09:54:01.314Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154728487140193 (https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed)"
-  },
-  {
     "at": "2026-12-24T09:54:08.227Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1709372830552391\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-24T11:29:54.540Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T11:32:51.943Z",
+    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154737667140193\"}"
+  },
+  {
+    "at": "2026-12-24T11:32:57.150Z",
+    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136395493459930\"}"
   }
 ]
