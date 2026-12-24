@@ -16,7 +16,9 @@ const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: { mess
   const acc = await j(`${G}/me/accounts?fields=id,access_token&limit=100&access_token=${encodeURIComponent(process.env.FB_USER_TOKEN)}`);
   const tok = Object.fromEntries((acc.data || []).map(a => [a.id, a.access_token]));
   let out = {}; try { out = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
-  out.done = out.done || {}; out.errors = {};
+  if (out.v !== 2) out.done = {}; out.v = 2; out.errors = {};
+  // v2: crop below the live's LIVE badge / channel logo (top ~15% of the picture) and a little off the sides.
+  const CROP = { x: 60, y: 430, s: 590, fw: 720 };
   fs.mkdirSync(PV, { recursive: true });
   const save = () => fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
   const browser = await require('playwright').chromium.launch();
@@ -30,7 +32,7 @@ const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: { mess
       const key = hook;
       if (!covers[key]) {
         const jpg = `/tmp/fx-${vid}.jpg`, cover = path.join(PV, `${vid}.jpg`);
-        const c = REEL_CROP, cf = `crop=${c.s}:${c.s}:${c.x}:${c.y},`;
+        const c = CROP, cf = `crop=${c.s}:${c.s}:${c.x}:${c.y},`;
         let best = null;
         for (const at of [.3, .5, .7, .2, .85]) {   // skip washed-out (too bright) or dark stills
           execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', String((v.length || 30) * at), '-i', v.source, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '2', jpg], { timeout: 120000 });
@@ -38,7 +40,7 @@ const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: { mess
           const d = Math.abs(luma - 110); if (!best || d < best.d) { best = { d, at }; fs.copyFileSync(jpg, jpg + '.best'); }
           if (luma > 50 && luma < 170) break;
         }
-        await makeConcertThumb({ frame: jpg + '.best', hook, tag: 'লাইভ কনসার্ট', crop: REEL_CROP }, cover, browser);
+        await makeConcertThumb({ frame: jpg + '.best', hook, tag: 'লাইভ কনসার্ট', crop: CROP }, cover, browser);
         covers[key] = cover;
       }
       if (DRY) { out.done[vid] = `dry ${hook}`; continue; }
