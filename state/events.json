@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-24T10:03:00.656Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154729897140193 (https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement)"
-  },
-  {
     "at": "2026-12-24T10:03:06.887Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1946053970138260\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-24T11:57:13.639Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1496288406016491\"}"
+  },
+  {
+    "at": "2026-12-24T12:00:01.459Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
