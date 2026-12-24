@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-24T04:04:44.168Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136337053459930 ()"
-  },
-  {
-    "at": "2026-12-24T04:04:50.487Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2400638950758105\"}"
-  },
-  {
-    "at": "2026-12-24T04:04:54.324Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122124874191533116 ()"
-  },
-  {
-    "at": "2026-12-24T04:05:00.074Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2319501338622883\"}"
-  },
-  {
-    "at": "2026-12-24T04:09:26.498Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154702135140193 ()"
-  },
-  {
     "at": "2026-12-24T04:09:32.329Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2255063635446961\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-24T07:29:35.115Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1310380431295638\"}"
+  },
+  {
+    "at": "2026-12-24T07:33:52.347Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-24T07:34:17.255Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154714729140193 (https://utsabtv.com/basra-three-oil-tankers-drone-attack-iraq-territory-investigation)"
+  },
+  {
+    "at": "2026-12-24T07:34:23.230Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1865335421071173\"}"
+  },
+  {
+    "at": "2026-12-24T07:34:31.909Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136358593459930 (https://utsabtv.com/basra-three-oil-tankers-drone-attack-iraq-territory-investigation)"
+  },
+  {
+    "at": "2026-12-24T07:34:38.782Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1329105309390894\"}"
   }
 ]
