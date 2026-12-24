@@ -16,9 +16,9 @@ const j = async (u, o) => (await fetch(u, o)).json().catch(e => ({ error: { mess
   const acc = await j(`${G}/me/accounts?fields=id,access_token&limit=100&access_token=${encodeURIComponent(process.env.FB_USER_TOKEN)}`);
   const tok = Object.fromEntries((acc.data || []).map(a => [a.id, a.access_token]));
   let out = {}; try { out = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
-  if (out.v !== 2) out.done = {}; out.v = 2; out.errors = {};
+  if (out.v !== 3) out.done = {}; out.v = 3; out.errors = {};
   // v2: crop below the live's LIVE badge / channel logo (top ~15% of the picture) and a little off the sides.
-  const CROP = { x: 60, y: 430, s: 590, fw: 720 };
+  const CROP = { x: 82, y: 470, s: 556, fw: 720 };
   fs.mkdirSync(PV, { recursive: true });
   const save = () => fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
   const browser = await require('playwright').chromium.launch();
