@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:20:24.307Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136555513459930 (https://utsabtv.com/canada-alberta-cyberattack-350000-people-personal-data-compromised)"
-  },
-  {
-    "at": "2026-12-25T08:20:30.493Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1447821867424155\"}"
-  },
-  {
-    "at": "2026-12-25T08:22:24.202Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154831573140193 (https://utsabtv.com/mp-ashfaq-robbery-attack-keraniganj-fired-shots-self-defence)"
-  },
-  {
-    "at": "2026-12-25T08:22:30.339Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1646373253425500\"}"
-  },
-  {
-    "at": "2026-12-25T08:22:36.770Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136556005459930 (https://utsabtv.com/mp-ashfaq-robbery-attack-keraniganj-fired-shots-self-defence)"
-  },
-  {
-    "at": "2026-12-25T08:22:43.999Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2296413040917010\"}"
-  },
-  {
     "at": "2026-12-25T08:33:11.720Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154832467140193 (https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-25T10:07:59.003Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T10:18:46.363Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154841299140193 ()"
+  },
+  {
+    "at": "2026-12-25T10:18:52.800Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1174278118925428\"}"
+  },
+  {
+    "at": "2026-12-25T10:18:56.951Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136573123459930 ()"
+  },
+  {
+    "at": "2026-12-25T10:19:03.107Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1424293649666936\"}"
+  },
+  {
+    "at": "2026-12-25T10:19:07.262Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122125168149533116 ()"
+  },
+  {
+    "at": "2026-12-25T10:19:12.947Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1202235565483835\"}"
   }
 ]
