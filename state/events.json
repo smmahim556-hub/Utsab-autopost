@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-25T06:50:45.570Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154823461140193 ()"
-  },
-  {
-    "at": "2026-12-25T06:50:51.159Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1190845223877682\"}"
-  },
-  {
-    "at": "2026-12-25T06:50:54.771Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136544365459930 ()"
-  },
-  {
-    "at": "2026-12-25T06:51:00.183Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2136035404015174\"}"
-  },
-  {
-    "at": "2026-12-25T07:02:26.462Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-25T07:04:55.874Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154825033140193\"}"
-  },
-  {
     "at": "2026-12-25T07:05:02.112Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136546069459930\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-25T08:17:29.955Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1649470900196718\"}"
+  },
+  {
+    "at": "2026-12-25T08:19:23.026Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T08:19:30.134Z",
+    "text": "mirror: 872606492607357_122154830529140193 (video) -> Digital 1570463871809714"
+  },
+  {
+    "at": "2026-12-25T08:20:12.754Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154831147140193 (https://utsabtv.com/canada-alberta-cyberattack-350000-people-personal-data-compromised)"
+  },
+  {
+    "at": "2026-12-25T08:20:18.750Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1879540519727838\"}"
+  },
+  {
+    "at": "2026-12-25T08:20:24.307Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136555513459930 (https://utsabtv.com/canada-alberta-cyberattack-350000-people-personal-data-compromised)"
+  },
+  {
+    "at": "2026-12-25T08:20:30.493Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1447821867424155\"}"
   }
 ]
