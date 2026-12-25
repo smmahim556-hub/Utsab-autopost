@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:33:17.984Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30151372687799577\"}"
-  },
-  {
     "at": "2026-12-25T08:33:25.154Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136557187459930 (https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-25T10:23:22.773Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T10:40:37.249Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
