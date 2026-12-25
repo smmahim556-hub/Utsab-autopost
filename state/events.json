@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-24T22:25:19.878Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2232575627294669\"}"
-  },
-  {
-    "at": "2026-12-24T22:25:26.498Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1741450640910979\"}"
-  },
-  {
     "at": "2026-12-24T22:29:53.937Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1475260224655954\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-25T01:40:02.506Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1798884787863238\"}"
+  },
+  {
+    "at": "2026-12-25T01:53:23.815Z",
+    "text": "weather reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154801039140193\"}"
+  },
+  {
+    "at": "2026-12-25T01:53:32.689Z",
+    "text": "weather reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136513591459930\"}"
   }
 ]
