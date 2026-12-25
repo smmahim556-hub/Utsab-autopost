@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-25T11:27:25.120Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-25T11:33:06.433Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154847587140193\"}"
-  },
-  {
-    "at": "2026-12-25T11:33:13.797Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136582951459930\"}"
-  },
-  {
-    "at": "2026-12-25T11:43:30.281Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-25T11:58:54.042Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-25T13:31:14.603Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1027503973757258\"}"
+  },
+  {
+    "at": "2026-12-25T13:38:46.458Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154859341140193 (https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb)"
+  },
+  {
+    "at": "2026-12-25T13:38:54.032Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1737216677961235\"}"
+  },
+  {
+    "at": "2026-12-25T13:38:58.662Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136597639459930 (https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb)"
+  },
+  {
+    "at": "2026-12-25T13:39:04.014Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1318298247164936\"}"
   }
 ]
