@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:08:33.058Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1586803047841076\"}"
-  },
-  {
-    "at": "2026-12-25T08:12:58.192Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154829941140193 (https://utsabtv.com/mashrafe-thanked-banned-swechchhasebak-league-president-resigns-lohagara)"
-  },
-  {
     "at": "2026-12-25T08:13:05.345Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1900019537858109\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-25T09:06:03.667Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T09:13:16.536Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"979958051719042\"}"
+  },
+  {
+    "at": "2026-12-25T09:13:23.975Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1193830070020979\"}"
   }
 ]
