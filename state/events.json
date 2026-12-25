@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-25T04:10:09.357Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4673845116269535\"}"
-  },
-  {
-    "at": "2026-12-25T04:10:14.256Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136526899459930 ()"
-  },
-  {
-    "at": "2026-12-25T04:10:22.213Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1719055979948902\"}"
-  },
-  {
-    "at": "2026-12-25T04:10:26.245Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125119285533116 ()"
-  },
-  {
-    "at": "2026-12-25T04:10:32.760Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1785987916487464\"}"
-  },
-  {
     "at": "2026-12-25T04:48:58.872Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154813621140193 ()"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-25T08:01:43.029Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 363"
+  },
+  {
+    "at": "2026-12-25T08:04:10.835Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T08:04:53.562Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154828633140193 (https://utsabtv.com/president-christmas-greetings-bangabhaban-christian-diplomats)"
+  },
+  {
+    "at": "2026-12-25T08:04:58.865Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1188603533525451\"}"
+  },
+  {
+    "at": "2026-12-25T08:05:04.240Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136552465459930 (https://utsabtv.com/president-christmas-greetings-bangabhaban-christian-diplomats)"
+  },
+  {
+    "at": "2026-12-25T08:05:09.381Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1193622169912984\"}"
   }
 ]
