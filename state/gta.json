@@ -383,12 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-21T06:52:11.376Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-21T06:52:11.377Z error: ElevenLabs failed",
-  "2026-12-21T14:52:10.375Z script retry gemini-3.5-flash: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-21T14:52:10.475Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-21T14:52:12.776Z script retry gemini-3-flash-preview: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "2026-12-21T14:52:21.515Z fact: জিটিএ সিক্সে পুলিশের গাড়ি / নিজের নামে করার সুযোগ (gemini-3-flash-preview)",
   "2026-12-21T14:52:21.786Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-21T14:52:21.920Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
   "2026-12-21T14:52:22.095Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
@@ -442,6 +436,12 @@
   "2026-12-25T06:52:39.681Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-25T06:52:39.866Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-25T06:52:40.007Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-25T06:52:40.007Z error: ElevenLabs failed"
+  "2026-12-25T06:52:40.007Z error: ElevenLabs failed",
+  "2026-12-25T14:52:21.256Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-25T14:52:38.746Z fact: প্রেগন্যান্সি টেস্টের ডিসপ্লেতে / চলছে বহুল প্রতীক্ষিত জিটিএ সিক্স! (gemini-3.5-flash)",
+  "2026-12-25T14:52:38.943Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-25T14:52:39.070Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-25T14:52:39.247Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-25T14:52:39.247Z error: ElevenLabs failed"
  ]
 }
