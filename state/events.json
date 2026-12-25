@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-25T10:02:58.282Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1194006333107311\"}"
-  },
-  {
-    "at": "2026-12-25T10:04:06.432Z",
-    "text": "album on Page 872606492607357: 872606492607357_122154840105140193 https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria"
-  },
-  {
-    "at": "2026-12-25T10:04:18.450Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122136570291459930 https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria"
-  },
-  {
-    "at": "2026-12-25T10:07:59.003Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-25T10:18:46.363Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154841299140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-25T12:22:04.163Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1482994603901278\"}"
+  },
+  {
+    "at": "2026-12-25T12:57:42.195Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154854193140193 ()"
+  },
+  {
+    "at": "2026-12-25T12:57:48.114Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1186643293896510\"}"
+  },
+  {
+    "at": "2026-12-25T12:57:51.784Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136592263459930 ()"
+  },
+  {
+    "at": "2026-12-25T12:57:57.769Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1812661839819186\"}"
   }
 ]
