@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:08:27.472Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136552993459930 (https://utsabtv.com/turkiye-kaan-1-fifth-generation-fighter-jet-maiden-flight)"
-  },
-  {
     "at": "2026-12-25T08:08:33.058Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1586803047841076\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-25T09:01:33.116Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1192953786481340\"}"
+  },
+  {
+    "at": "2026-12-25T09:06:03.667Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
