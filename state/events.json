@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:01:43.029Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 363"
-  },
-  {
-    "at": "2026-12-25T08:04:10.835Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-25T08:04:53.562Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154828633140193 (https://utsabtv.com/president-christmas-greetings-bangabhaban-christian-diplomats)"
-  },
-  {
-    "at": "2026-12-25T08:04:58.865Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1188603533525451\"}"
-  },
-  {
     "at": "2026-12-25T08:05:04.240Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136552465459930 (https://utsabtv.com/president-christmas-greetings-bangabhaban-christian-diplomats)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-25T08:50:47.657Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T08:52:56.741Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154833943140193 ()"
+  },
+  {
+    "at": "2026-12-25T08:53:01.333Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1514825677248819\"}"
+  },
+  {
+    "at": "2026-12-25T08:53:05.063Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136559203459930 ()"
+  },
+  {
+    "at": "2026-12-25T08:53:11.072Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2129448141039208\"}"
   }
 ]
