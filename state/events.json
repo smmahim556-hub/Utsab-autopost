@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-25T10:56:53.781Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-25T11:12:18.710Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-25T11:20:08.500Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154846519140193 ()"
-  },
-  {
-    "at": "2026-12-25T11:20:15.003Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1982717619813443\"}"
-  },
-  {
     "at": "2026-12-25T11:20:18.909Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136581217459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-25T13:24:11.135Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1212108158048706\"}"
+  },
+  {
+    "at": "2026-12-25T13:25:35.673Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154857349140193 (https://utsabtv.com/35-awami-league-leaders-booked-tickets-did-not-return-rashed-khan)"
+  },
+  {
+    "at": "2026-12-25T13:25:43.019Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1182263997835522\"}"
+  },
+  {
+    "at": "2026-12-25T13:25:49.756Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136596049459930 (https://utsabtv.com/35-awami-league-leaders-booked-tickets-did-not-return-rashed-khan)"
+  },
+  {
+    "at": "2026-12-25T13:25:56.394Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1158474546956903\"}"
   }
 ]
