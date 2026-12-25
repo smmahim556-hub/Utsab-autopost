@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-25T10:19:07.262Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125168149533116 ()"
-  },
-  {
-    "at": "2026-12-25T10:19:12.947Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1202235565483835\"}"
-  },
-  {
-    "at": "2026-12-25T10:23:22.773Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-25T10:40:37.249Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-25T10:49:50.812Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1489959862590243\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-25T13:01:47.514Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1039105702601630\"}"
+  },
+  {
+    "at": "2026-12-25T13:10:02.261Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154855585140193 (https://utsabtv.com/bangladesh-border-emergency-meeting-bsf-officers-petrapole)"
+  },
+  {
+    "at": "2026-12-25T13:10:08.240Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1492350659717439\"}"
+  },
+  {
+    "at": "2026-12-25T13:10:13.908Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136594033459930 (https://utsabtv.com/bangladesh-border-emergency-meeting-bsf-officers-petrapole)"
+  },
+  {
+    "at": "2026-12-25T13:10:19.926Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1208820358378108\"}"
   }
 ]
