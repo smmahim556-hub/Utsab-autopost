@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:20:18.750Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1879540519727838\"}"
-  },
-  {
     "at": "2026-12-25T08:20:24.307Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136555513459930 (https://utsabtv.com/canada-alberta-cyberattack-350000-people-personal-data-compromised)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-25T10:04:18.450Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122136570291459930 https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria"
+  },
+  {
+    "at": "2026-12-25T10:07:59.003Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
