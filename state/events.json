@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-25T07:13:26.711Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3067309560320981\"}"
-  },
-  {
-    "at": "2026-12-25T07:13:29.812Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125140393533116 ()"
-  },
-  {
-    "at": "2026-12-25T07:13:34.664Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2715833095543612\"}"
-  },
-  {
-    "at": "2026-12-25T07:17:59.799Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-25T07:33:48.400Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-25T08:22:43.999Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2296413040917010\"}"
+  },
+  {
+    "at": "2026-12-25T08:33:11.720Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154832467140193 (https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria)"
+  },
+  {
+    "at": "2026-12-25T08:33:17.984Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"30151372687799577\"}"
+  },
+  {
+    "at": "2026-12-25T08:33:25.154Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136557187459930 (https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria)"
+  },
+  {
+    "at": "2026-12-25T08:33:31.370Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1501099052231344\"}"
   }
 ]
