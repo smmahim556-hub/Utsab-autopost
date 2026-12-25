@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-25T08:15:10.746Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125146369533116 ()"
-  },
-  {
-    "at": "2026-12-25T08:15:17.268Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2345705792877649\"}"
-  },
-  {
     "at": "2026-12-25T08:17:09.903Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154830787140193 (https://utsabtv.com/congo-kinshasa-floods-landslides-115-killed)"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-25T09:21:10.317Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T09:37:04.817Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-25T09:37:09.240Z",
+    "text": "mirror: 872606492607357_122154837393140193 (text) -> Digital 1276101408920358_122136567081459930"
   }
 ]
