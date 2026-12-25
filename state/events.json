@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-25T03:49:20.880Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-25T03:50:15.678Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-25T03:54:02.429Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-25T03:55:18.379Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-25T03:56:38.192Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154808647140193 ()"
-  },
-  {
-    "at": "2026-12-25T03:56:43.989Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4524921457838459\"}"
-  },
-  {
     "at": "2026-12-25T03:56:48.133Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136525261459930 ()"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-25T07:05:02.112Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136546069459930\"}"
+  },
+  {
+    "at": "2026-12-25T07:13:12.805Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154825981140193 ()"
+  },
+  {
+    "at": "2026-12-25T07:13:18.101Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3398924006976080\"}"
+  },
+  {
+    "at": "2026-12-25T07:13:21.596Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136547017459930 ()"
+  },
+  {
+    "at": "2026-12-25T07:13:26.711Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3067309560320981\"}"
+  },
+  {
+    "at": "2026-12-25T07:13:29.812Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122125140393533116 ()"
+  },
+  {
+    "at": "2026-12-25T07:13:34.664Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2715833095543612\"}"
   }
 ]
