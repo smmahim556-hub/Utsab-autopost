@@ -16,16 +16,20 @@
     "TOP5": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
-    "https://utsabtv.com/hormuz-tanker-limpet-mine-explosion-27-indian-sailors-rescued",
     "https://utsabtv.com/tahseef-death-evidence-against-friend-dwip-bar-girl-disha-arrested",
     "https://utsabtv.com/dhaka-tangail-highway-blockade-10-platoons-bgb-deployed-gazipur",
     "https://utsabtv.com/prime-minister-tarek-rahman-visit-turkey-cop31-climate-conference",
@@ -74,7 +78,8 @@
     "https://utsabtv.com/bgb-clears-highway-trees-gopalganj-entrance-sand-barricade-blockade-day-two",
     "https://utsabtv.com/kader-siddique-yunus-vs-tarek-rahman-better-governance",
     "https://utsabtv.com/peru-andes-mudslide-31-killed-hundreds-injured-second-in-five-days",
-    "https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement"
+    "https://utsabtv.com/benapole-workers-hook-march-protest-hasina-return-announcement",
+    "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb"
   ],
   "quiz": {
     "q": "বাংলাদেশের কোন নদীটি ভারতে 'গঙ্গা' নামে পরিচিত?",
