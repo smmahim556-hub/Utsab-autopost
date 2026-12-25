@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/hsc-supplementary-reassessment-result-december",
     "https://utsabtv.com/pm-physician-visits-hospital-health-minister-condition",
     "https://utsabtv.com/portugal-crushed-4-1-denmark-first-match-without-ronaldo",
     "https://utsabtv.com/haaland-sets-record-beyond-messi-ronaldo-66-goals-60-matches",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/pakistan-khyber-funeral-prayer-suicide-blast-17-killed",
     "https://utsabtv.com/chapainawabganj-gomastapur-bnp-awami-league-clash-5-injured",
     "https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria",
-    "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb"
+    "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb",
+    "https://utsabtv.com/rooppur-nuclear-power-plant-94-lakh-units-national-grid-26-hours"
   ],
   "date": "2026-12-25",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/shariatpur-two-buses-arson-one-gutted-naria",
-    "1200": "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb"
+    "1200": "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb",
+    "1320": "https://utsabtv.com/rooppur-nuclear-power-plant-94-lakh-units-national-grid-26-hours"
   },
   "failedAt": 1796659266719
 }
