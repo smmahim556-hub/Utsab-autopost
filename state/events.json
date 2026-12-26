@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T04:17:47.954Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-26T04:18:40.559Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-26T04:19:56.088Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-26T04:20:47.887Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-26T04:21:37.675Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T05:09:42.117Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1592178222668576\"}"
+  },
+  {
+    "at": "2026-12-26T05:13:06.519Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154933873140193 (https://utsabtv.com/kataib-hezbollah-claims-drone-attack-us-base-kuwait-retaliation)"
+  },
+  {
+    "at": "2026-12-26T05:13:13.078Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1903597057506721\"}"
+  },
+  {
+    "at": "2026-12-26T05:13:20.443Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136714543459930 (https://utsabtv.com/kataib-hezbollah-claims-drone-attack-us-base-kuwait-retaliation)"
+  },
+  {
+    "at": "2026-12-26T05:13:27.467Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2254272688629882\"}"
   }
 ]
