@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:01:20.003Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136743565459930 (https://utsabtv.com/shariatpur-lockdown-no-effect-normal-public-life-despite-clashes-death)"
-  },
-  {
     "at": "2026-12-26T09:01:26.858Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1557791119733799\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-26T10:25:02.968Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1217766397363931\"}"
+  },
+  {
+    "at": "2026-12-26T10:38:04.072Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
