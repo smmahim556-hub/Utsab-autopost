@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T11:09:09.858Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-26T11:09:49.002Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154978585140193 (https://utsabtv.com/tin-bigha-corridor-security-nid-mandatory-dahagram)"
-  },
-  {
-    "at": "2026-12-26T11:09:54.150Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1289238020357480\"}"
-  },
-  {
-    "at": "2026-12-26T11:10:00.387Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136766275459930 (https://utsabtv.com/tin-bigha-corridor-security-nid-mandatory-dahagram)"
-  },
-  {
     "at": "2026-12-26T11:10:05.751Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3332368313817748\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T11:56:26.034Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-26T11:59:39.064Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154984747140193 (https://utsabtv.com/cumilla-24-hours-banned-organisation-24-members-156-arrested)"
+  },
+  {
+    "at": "2026-12-26T11:59:45.362Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1897554804717570\"}"
+  },
+  {
+    "at": "2026-12-26T11:59:53.228Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136773787459930 (https://utsabtv.com/cumilla-24-hours-banned-organisation-24-members-156-arrested)"
+  },
+  {
+    "at": "2026-12-26T12:00:00.252Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1181098324283592\"}"
   }
 ]
