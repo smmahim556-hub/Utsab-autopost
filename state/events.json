@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-26T08:43:02.443Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-26T08:47:04.355Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154949545140193 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-26T10:03:16.284Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122136754953459930 https://utsabtv.com/asm-abdur-rob-indispensable-name-bangladesh-obituary"
+  },
+  {
+    "at": "2026-12-26T10:05:00.825Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
