@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:00:25.397Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154950607140193 ()"
-  },
-  {
-    "at": "2026-12-26T09:00:32.212Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2226807691550543\"}"
-  },
-  {
-    "at": "2026-12-26T09:00:35.997Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136743211459930 ()"
-  },
-  {
-    "at": "2026-12-26T09:00:43.403Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2382262769015761\"}"
-  },
-  {
-    "at": "2026-12-26T09:01:07.163Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154950871140193 (https://utsabtv.com/shariatpur-lockdown-no-effect-normal-public-life-despite-clashes-death)"
-  },
-  {
-    "at": "2026-12-26T09:01:13.724Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3201155263555215\"}"
-  },
-  {
     "at": "2026-12-26T09:01:20.003Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136743565459930 (https://utsabtv.com/shariatpur-lockdown-no-effect-normal-public-life-despite-clashes-death)"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-26T10:22:08.333Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-26T10:24:33.582Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154958185140193 ()"
+  },
+  {
+    "at": "2026-12-26T10:24:40.065Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4653968788264630\"}"
+  },
+  {
+    "at": "2026-12-26T10:24:44.926Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136758643459930 ()"
+  },
+  {
+    "at": "2026-12-26T10:24:52.048Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1175694855204557\"}"
+  },
+  {
+    "at": "2026-12-26T10:24:56.544Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122125368255533116 ()"
+  },
+  {
+    "at": "2026-12-26T10:25:02.968Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1217766397363931\"}"
   }
 ]
