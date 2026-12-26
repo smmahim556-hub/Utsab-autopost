@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-26T05:06:24.814Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1227967563256817\"}"
-  },
-  {
     "at": "2026-12-26T05:06:31.245Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136712767459930 (https://utsabtv.com/us-warship-cuba-coast-military-strike-fears-tensions)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-26T06:45:44.251Z",
     "text": "mirror: 872606492607357_122154940719140193 (video) -> Digital 1109232048807374"
+  },
+  {
+    "at": "2026-12-26T07:02:13.355Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
