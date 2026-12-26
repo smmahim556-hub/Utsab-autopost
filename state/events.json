@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T11:32:45.472Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136770343459930\"}"
-  },
-  {
-    "at": "2026-12-26T11:40:51.395Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-26T11:48:14.416Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154983649140193 ()"
-  },
-  {
-    "at": "2026-12-26T11:48:19.697Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1139454592245990\"}"
-  },
-  {
     "at": "2026-12-26T11:48:23.701Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136772209459930 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T12:50:51.901Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1895421751913317\"}"
+  },
+  {
+    "at": "2026-12-26T13:01:34.212Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154991893140193 ()"
+  },
+  {
+    "at": "2026-12-26T13:01:40.996Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1213461547908223\"}"
+  },
+  {
+    "at": "2026-12-26T13:01:45.476Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136785463459930 ()"
+  },
+  {
+    "at": "2026-12-26T13:01:52.175Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1915576166541441\"}"
   }
 ]
