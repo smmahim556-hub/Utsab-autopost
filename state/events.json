@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:14:12.278Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136746673459930 (https://utsabtv.com/turkey-denies-s400-technology-leak-kenya-allegations)"
-  },
-  {
-    "at": "2026-12-26T09:14:18.371Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1541329587937669\"}"
-  },
-  {
-    "at": "2026-12-26T09:15:16.222Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2765890347253258\"}"
-  },
-  {
-    "at": "2026-12-26T09:15:23.170Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2711460972622985\"}"
-  },
-  {
     "at": "2026-12-26T09:16:56.291Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T10:53:12.665Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-26T11:02:42.674Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154977955140193 (https://utsabtv.com/forest-department-legal-action-tree-cutting-anarchy)"
+  },
+  {
+    "at": "2026-12-26T11:02:47.824Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2155278961748573\"}"
+  },
+  {
+    "at": "2026-12-26T11:02:53.392Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136764133459930 (https://utsabtv.com/forest-department-legal-action-tree-cutting-anarchy)"
+  },
+  {
+    "at": "2026-12-26T11:02:59.173Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1483852530571051\"}"
   }
 ]
