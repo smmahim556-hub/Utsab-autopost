@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T04:10:13.520Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-26T04:11:20.289Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-26T04:12:22.759Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-26T04:14:16.815Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154928179140193 ()"
-  },
-  {
     "at": "2026-12-26T04:14:22.215Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1221061707253170\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T04:37:48.154Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1997989884497734\"}"
+  },
+  {
+    "at": "2026-12-26T05:01:54.634Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154932379140193 (https://utsabtv.com/gopalganj-dhaka-khulna-highway-blockade-11-districts-traffic-halted)"
+  },
+  {
+    "at": "2026-12-26T05:02:01.703Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1050532470700542\"}"
+  },
+  {
+    "at": "2026-12-26T05:02:07.812Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136711561459930 (https://utsabtv.com/gopalganj-dhaka-khulna-highway-blockade-11-districts-traffic-halted)"
+  },
+  {
+    "at": "2026-12-26T05:02:14.791Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1704717948102690\"}"
   }
 ]
