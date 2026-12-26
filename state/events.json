@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-26T08:21:39.626Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"4781202165540801\"}"
-  },
-  {
-    "at": "2026-12-26T08:27:53.222Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-26T08:29:58.140Z",
     "text": "mirror: 872606492607357_122154947913140193 (video) -> Digital 29864004903233230"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-26T09:32:27.897Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-26T09:48:16.784Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-26T09:48:26.785Z",
+    "text": "mirror: 872606492607357_122154955011140193 (video) -> Digital 1212532618108715"
   }
 ]
