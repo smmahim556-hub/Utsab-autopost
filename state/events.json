@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:01:26.858Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1557791119733799\"}"
-  },
-  {
-    "at": "2026-12-26T09:08:22.553Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154951495140193 (https://utsabtv.com/jashore-border-entry-points-43-checkposts-no-entry-police)"
-  },
-  {
-    "at": "2026-12-26T09:08:28.926Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1743632760721889\"}"
-  },
-  {
-    "at": "2026-12-26T09:08:34.369Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136744621459930 (https://utsabtv.com/jashore-border-entry-points-43-checkposts-no-entry-police)"
-  },
-  {
     "at": "2026-12-26T09:08:40.473Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1179722721478222\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T10:38:04.072Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-26T10:48:57.448Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154976119140193 ()"
+  },
+  {
+    "at": "2026-12-26T10:49:03.224Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1049888931501411\"}"
+  },
+  {
+    "at": "2026-12-26T10:49:07.077Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136761967459930 ()"
+  },
+  {
+    "at": "2026-12-26T10:49:12.650Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1268271168877062\"}"
   }
 ]
