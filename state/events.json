@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:48:26.785Z",
-    "text": "mirror: 872606492607357_122154955011140193 (video) -> Digital 1212532618108715"
-  },
-  {
-    "at": "2026-12-26T10:03:03.698Z",
-    "text": "album on Page 872606492607357: 872606492607357_122154956403140193 https://utsabtv.com/asm-abdur-rob-indispensable-name-bangladesh-obituary"
-  },
-  {
-    "at": "2026-12-26T10:03:16.284Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122136754953459930 https://utsabtv.com/asm-abdur-rob-indispensable-name-bangladesh-obituary"
-  },
-  {
-    "at": "2026-12-26T10:05:00.825Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-26T10:20:46.598Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154957759140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T11:17:14.079Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2393075104761333\"}"
+  },
+  {
+    "at": "2026-12-26T11:20:01.857Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154980313140193 (https://utsabtv.com/russia-ukraine-missile-attack-kyiv-christmas-ceasefire-ends)"
+  },
+  {
+    "at": "2026-12-26T11:20:08.275Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3269439556577573\"}"
+  },
+  {
+    "at": "2026-12-26T11:20:13.246Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136768249459930 (https://utsabtv.com/russia-ukraine-missile-attack-kyiv-christmas-ceasefire-ends)"
+  },
+  {
+    "at": "2026-12-26T11:20:19.512Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1837804250813365\"}"
   }
 ]
