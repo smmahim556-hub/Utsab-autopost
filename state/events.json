@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:23:09.775Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125360581533116 ()"
-  },
-  {
-    "at": "2026-12-26T09:23:15.475Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"29962807069980859\"}"
-  },
-  {
-    "at": "2026-12-26T09:32:27.897Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-26T09:48:16.784Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-26T09:48:26.785Z",
     "text": "mirror: 872606492607357_122154955011140193 (video) -> Digital 1212532618108715"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-26T11:11:58.167Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1490620639178493\"}"
+  },
+  {
+    "at": "2026-12-26T11:16:58.714Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154979803140193 (https://utsabtv.com/faridpur-bhanga-clashes-vandalism-arson-bgb-vehicles-two-shot)"
+  },
+  {
+    "at": "2026-12-26T11:17:04.087Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1720676006522017\"}"
+  },
+  {
+    "at": "2026-12-26T11:17:08.816Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136767535459930 (https://utsabtv.com/faridpur-bhanga-clashes-vandalism-arson-bgb-vehicles-two-shot)"
+  },
+  {
+    "at": "2026-12-26T11:17:14.079Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2393075104761333\"}"
   }
 ]
