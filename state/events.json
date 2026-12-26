@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-26T09:14:06.040Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1949437179808984\"}"
-  },
-  {
     "at": "2026-12-26T09:14:12.278Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122136746673459930 (https://utsabtv.com/turkey-denies-s400-technology-leak-kenya-allegations)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-26T10:50:11.862Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1548382300186415\"}"
+  },
+  {
+    "at": "2026-12-26T10:53:12.665Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
