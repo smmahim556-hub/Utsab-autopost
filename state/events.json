@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-26T05:09:22.845Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154933303140193 (https://utsabtv.com/morshedul-islam-arrested-time-tv-former-chairman-filmmaker)"
-  },
-  {
     "at": "2026-12-26T05:09:28.545Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1745291043867451\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-26T07:07:06.538Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136727929459930\"}"
+  },
+  {
+    "at": "2026-12-26T07:17:48.927Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
