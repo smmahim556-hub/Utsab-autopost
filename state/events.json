@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-25T23:01:05.618Z",
-    "text": "prayer reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136666057459930\"}"
-  },
-  {
     "at": "2026-12-26T00:31:06.894Z",
     "text": "posted to Page 872606492607357: 872606492607357_122154908559140193 ()"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-26T03:32:52.845Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-26T03:33:38.722Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
