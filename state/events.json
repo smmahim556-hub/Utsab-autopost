@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-26T06:28:09.241Z",
-    "text": "mirror: 872606492607357_122154939627140193 (video) -> Digital 1899967427681793"
-  },
-  {
-    "at": "2026-12-26T06:45:11.656Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154940977140193 ()"
-  },
-  {
-    "at": "2026-12-26T06:45:19.028Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1204322288786831\"}"
-  },
-  {
-    "at": "2026-12-26T06:45:23.237Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122136725673459930 ()"
-  },
-  {
-    "at": "2026-12-26T06:45:29.452Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"30264922436448371\"}"
-  },
-  {
-    "at": "2026-12-26T06:45:39.000Z",
-    "text": "mirror: 872606492607357_122154940059140193 (video) -> Digital 1717738996565708"
-  },
-  {
-    "at": "2026-12-26T06:45:44.251Z",
-    "text": "mirror: 872606492607357_122154940719140193 (video) -> Digital 1109232048807374"
-  },
-  {
-    "at": "2026-12-26T07:02:13.355Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-26T07:07:00.370Z",
     "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122154942849140193\"}"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-26T08:59:13.292Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-26T09:00:25.397Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154950607140193 ()"
+  },
+  {
+    "at": "2026-12-26T09:00:32.212Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2226807691550543\"}"
+  },
+  {
+    "at": "2026-12-26T09:00:35.997Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136743211459930 ()"
+  },
+  {
+    "at": "2026-12-26T09:00:43.403Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2382262769015761\"}"
+  },
+  {
+    "at": "2026-12-26T09:01:07.163Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122154950871140193 (https://utsabtv.com/shariatpur-lockdown-no-effect-normal-public-life-despite-clashes-death)"
+  },
+  {
+    "at": "2026-12-26T09:01:13.724Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3201155263555215\"}"
+  },
+  {
+    "at": "2026-12-26T09:01:20.003Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122136743565459930 (https://utsabtv.com/shariatpur-lockdown-no-effect-normal-public-life-despite-clashes-death)"
+  },
+  {
+    "at": "2026-12-26T09:01:26.858Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1557791119733799\"}"
   }
 ]
