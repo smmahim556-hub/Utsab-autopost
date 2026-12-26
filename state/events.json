@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-26T13:01:52.175Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1915576166541441\"}"
-  },
-  {
-    "at": "2026-12-26T13:32:27.205Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122154994767140193 ()"
-  },
-  {
     "at": "2026-12-26T13:32:33.570Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2436339767105105\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-26T16:01:22.647Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122136814131459930 https://utsabtv.com/benapole-express-betna-commuter-trains-suspended-three-days-security"
+  },
+  {
+    "at": "2026-12-26T16:05:28.500Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155010049140193\"}"
+  },
+  {
+    "at": "2026-12-26T16:05:34.529Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122136814989459930\"}"
   }
 ]
