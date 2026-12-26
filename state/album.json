@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/haaland-sets-record-beyond-messi-ronaldo-66-goals-60-matches",
     "https://utsabtv.com/netanyahu-cannot-stay-prime-minister-one-more-minute-eisenkot",
     "https://utsabtv.com/iran-warns-preemptive-strike-not-cuba-venezuela-us",
     "https://utsabtv.com/habiganj-madhabpur-60kg-ganja-seized-private-car-three-arrested",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb",
     "https://utsabtv.com/rooppur-nuclear-power-plant-94-lakh-units-national-grid-26-hours",
     "https://utsabtv.com/asm-abdur-rob-indispensable-name-bangladesh-obituary",
-    "https://utsabtv.com/benapole-land-port-workers-lathi-march-warning-against-disorder"
+    "https://utsabtv.com/benapole-land-port-workers-lathi-march-warning-against-disorder",
+    "https://utsabtv.com/benapole-express-betna-commuter-trains-suspended-three-days-security"
   ],
   "date": "2026-12-26",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/asm-abdur-rob-indispensable-name-bangladesh-obituary",
-    "1200": "https://utsabtv.com/benapole-land-port-workers-lathi-march-warning-against-disorder"
+    "1200": "https://utsabtv.com/benapole-land-port-workers-lathi-march-warning-against-disorder",
+    "1320": "https://utsabtv.com/benapole-express-betna-commuter-trains-suspended-three-days-security"
   },
   "failedAt": 1796659266719
 }
