@@ -1,0 +1,13 @@
+{
+ "granted": [
+  "pages_show_list",
+  "pages_read_engagement",
+  "pages_read_user_content",
+  "pages_manage_posts",
+  "pages_manage_engagement",
+  "public_profile"
+ ],
+ "pageCount": 4,
+ "pageInsightsOK": false,
+ "pageInsightsError": "(#100) The value must be a valid insights metric"
+}
