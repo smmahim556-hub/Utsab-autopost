@@ -383,11 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-23T06:51:29.111Z news: জিটিএ সিক্সের গল্প শেষে / থাকছে না পোস্ট-গেম মোড (gemini-3-flash-preview)",
-  "2026-12-23T06:51:29.312Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-23T06:51:29.400Z tts eleven_v4 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-23T06:51:29.526Z tts eleven_v3 401 {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 52120. You hav",
-  "2026-12-23T06:51:29.526Z error: ElevenLabs failed",
   "2026-12-23T14:52:14.716Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-23T14:52:14.814Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
   "2026-12-23T14:52:23.690Z fact: জিটিএ সিক্সের রহস্যময় জগত / দেখা মিলবে ভৌতিক বিড়ালের (gemini-3-flash-preview)",
@@ -442,6 +437,11 @@
   "2026-12-27T06:51:47.081Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-27T06:51:47.234Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-27T06:51:47.374Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-27T06:51:47.374Z error: ElevenLabs failed"
+  "2026-12-27T06:51:47.374Z error: ElevenLabs failed",
+  "2026-12-27T14:52:26.013Z fact: জিটিএ সিক্স অভিনেতার অদ্ভুত মন্তব্য / গেম খেলাকে বললেন সময় নষ্ট (gemini-3.5-flash)",
+  "2026-12-27T14:52:26.209Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-27T14:52:26.296Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-27T14:52:26.441Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-27T14:52:26.441Z error: ElevenLabs failed"
  ]
 }
