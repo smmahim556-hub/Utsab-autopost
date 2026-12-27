@@ -1,5 +1,6 @@
 {
  "granted": [
+  "read_insights",
   "pages_show_list",
   "pages_read_engagement",
   "pages_read_user_content",
@@ -9,21 +10,21 @@
  ],
  "pageCount": 4,
  "pageM": {
-  "page_media_view": false,
-  "page_total_media_view_unique": false,
+  "page_media_view": true,
+  "page_total_media_view_unique": true,
   "page_impressions_unique": "(#100) The value must be a valid insights metric",
-  "page_follows": false,
-  "page_daily_follows_unique": false,
-  "page_daily_unfollows_unique": false,
-  "page_post_engagements": false,
-  "page_views_total": false,
+  "page_follows": true,
+  "page_daily_follows_unique": true,
+  "page_daily_unfollows_unique": true,
+  "page_post_engagements": true,
+  "page_views_total": true,
   "page_fans": "(#100) The value must be a valid insights metric"
  },
  "postM": {
-  "post_media_view": false,
-  "post_total_media_view_unique": false,
+  "post_media_view": true,
+  "post_total_media_view_unique": true,
   "post_impressions_unique": "(#100) The value must be a valid insights metric",
-  "post_clicks": false,
-  "post_reactions_by_type_total": false
+  "post_clicks": true,
+  "post_reactions_by_type_total": true
  }
 }
