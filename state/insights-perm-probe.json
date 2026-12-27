@@ -8,6 +8,22 @@
   "public_profile"
  ],
  "pageCount": 4,
- "pageInsightsOK": false,
- "pageInsightsError": "(#100) The value must be a valid insights metric"
+ "pageM": {
+  "page_media_view": false,
+  "page_total_media_view_unique": false,
+  "page_impressions_unique": "(#100) The value must be a valid insights metric",
+  "page_follows": false,
+  "page_daily_follows_unique": false,
+  "page_daily_unfollows_unique": false,
+  "page_post_engagements": false,
+  "page_views_total": false,
+  "page_fans": "(#100) The value must be a valid insights metric"
+ },
+ "postM": {
+  "post_media_view": false,
+  "post_total_media_view_unique": false,
+  "post_impressions_unique": "(#100) The value must be a valid insights metric",
+  "post_clicks": false,
+  "post_reactions_by_type_total": false
+ }
 }
