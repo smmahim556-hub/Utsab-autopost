@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-27T18:35:23.495Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1674326720898953\"}"
-  },
-  {
-    "at": "2026-12-27T18:37:38.707Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155173993140193 (https://utsabtv.com/burimari-land-port-bnp-torch-march-awami-league-activity)"
-  },
-  {
     "at": "2026-12-27T18:37:46.229Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2117930592245754\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-27T22:54:23.372Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2029198785122156\"}"
+  },
+  {
+    "at": "2026-12-27T23:03:27.127Z",
+    "text": "prayer reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155195413140193\"}"
+  },
+  {
+    "at": "2026-12-27T23:03:36.224Z",
+    "text": "prayer reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137080813459930\"}"
   }
 ]
