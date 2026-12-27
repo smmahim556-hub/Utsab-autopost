@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-27T03:01:35.398Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155050849140193 ()"
-  },
-  {
     "at": "2026-12-27T03:01:40.749Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1012310791560654\"}"
   },
@@ -156,7 +152,11 @@
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
   {
-    "at": "2026-12-27T04:01:37.327Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 318"
+    "at": "2026-12-27T04:01:26.233Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-27T04:02:11.960Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
