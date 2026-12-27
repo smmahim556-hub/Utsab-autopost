@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-27T09:58:52.215Z",
-    "text": "mirror: 872606492607357_122155112091140193 (video) -> Digital 1937323320755536"
-  },
-  {
-    "at": "2026-12-27T10:00:53.531Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-27T10:02:31.903Z",
     "text": "album on Page 872606492607357: 872606492607357_122155112673140193 https://utsabtv.com/gulshan-cocktail-explosion-attempt-three-held-bnp-activists"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-27T12:16:05.538Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1328656042757498\"}"
+  },
+  {
+    "at": "2026-12-27T12:31:10.610Z",
+    "text": "mirror: 872606492607357_122155124295140193 (video) -> Digital 2352956988609281"
+  },
+  {
+    "at": "2026-12-27T12:31:16.827Z",
+    "text": "mirror: 872606492607357_122155124745140193 (video) -> Digital 29754982954159329"
   }
 ]
