@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-27T04:51:52.336Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155060233140193 (https://utsabtv.com/gulshan-cocktail-explosion-attempt-three-held-bnp-activists)"
-  },
-  {
     "at": "2026-12-27T04:51:58.964Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1890083848694531\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-27T07:55:50.248Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-27T08:01:22.844Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 389"
   }
 ]
