@@ -156,7 +156,7 @@
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
   {
-    "at": "2026-12-27T04:01:26.233Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    "at": "2026-12-27T04:01:37.327Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 318"
   }
 ]
