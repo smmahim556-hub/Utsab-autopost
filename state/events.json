@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-27T12:02:25.140Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 387"
-  },
-  {
-    "at": "2026-12-27T12:14:00.249Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1191565903446671\"}"
-  },
-  {
-    "at": "2026-12-27T12:14:06.387Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1789248125475712\"}"
-  },
-  {
-    "at": "2026-12-27T12:15:50.168Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155123347140193 ()"
-  },
-  {
     "at": "2026-12-27T12:15:56.023Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1467764728843982\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-27T14:17:37.558Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1169648802370993\"}"
+  },
+  {
+    "at": "2026-12-27T14:31:36.191Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155151103140193 (https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured)"
+  },
+  {
+    "at": "2026-12-27T14:31:41.217Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1728303655551523\"}"
+  },
+  {
+    "at": "2026-12-27T14:31:47.695Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137019931459930 (https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured)"
+  },
+  {
+    "at": "2026-12-27T14:31:52.913Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2760326791049856\"}"
   }
 ]
