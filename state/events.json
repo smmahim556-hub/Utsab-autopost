@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-27T10:54:46.703Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125675449533116 ()"
-  },
-  {
-    "at": "2026-12-27T10:54:52.897Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1170801222220389\"}"
-  },
-  {
-    "at": "2026-12-27T11:02:56.676Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-27T11:18:33.135Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-27T11:22:10.985Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155119327140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-27T13:46:42.349Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1201163895916334\"}"
+  },
+  {
+    "at": "2026-12-27T13:50:05.877Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155130961140193 (https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured)"
+  },
+  {
+    "at": "2026-12-27T13:50:12.393Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1210069324878350\"}"
+  },
+  {
+    "at": "2026-12-27T13:50:18.986Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137013913459930 (https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured)"
+  },
+  {
+    "at": "2026-12-27T13:50:24.768Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1888123149155499\"}"
   }
 ]
