@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-28T03:49:56.807Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-28T03:50:20.297Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155217259140193 (https://utsabtv.com/beirut-southern-suburbs-three-explosions-conflicting-claims)"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-28T04:18:45.737Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-28T04:19:33.786Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
