@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-28T10:53:09.038Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"2810700216016083\"}"
-  },
-  {
-    "at": "2026-12-28T10:54:18.625Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T11:09:46.747Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-28T11:24:57.795Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-28T14:02:48.557Z",
     "text": "album on Page 1276101408920358: 1276101408920358_122137211211459930 https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months"
+  },
+  {
+    "at": "2026-12-28T14:27:21.203Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1871583193760742\"}"
+  },
+  {
+    "at": "2026-12-28T14:27:25.148Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137215405459930 ()"
+  },
+  {
+    "at": "2026-12-28T14:27:31.178Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1237671005347524\"}"
   }
 ]
