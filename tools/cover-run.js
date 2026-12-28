@@ -77,7 +77,7 @@ async function headline(kind, msg) {
     for (const p of r.data || []) {
       const a = (p.attachments?.data || [])[0] || {};
       if (a.media_type !== 'video' || !a.target?.id) continue;
-      posts.push({ pid, vid: String(a.target.id), at: p.created_time, msg: p.message || '', manual: pid === MAIN && !p.application });
+      posts.push({ post: p.id, pid, vid: String(a.target.id), at: p.created_time, msg: p.message || '', manual: pid === MAIN && !p.application });
     }
   }
   // Digital copies of the owner's manual posts (mirrorTick) carry the same caption: treat them as manual too.
@@ -121,6 +121,14 @@ async function headline(kind, msg) {
       const b = await call(`${G}/${p.vid}/thumbnails`, { method: 'POST', body: f });
       st.done[p.vid] = b.success ? 'ok' : String(b.error?.message || JSON.stringify(b)).slice(0, 160);
       if (b.success) made++;
+      // Follow ask under the owner's own videos on the main Page (owner 2026-12-28: his short own videos bring followers).
+      if (b.success && p.manual && p.pid === MAIN && process.env.FOLLOW_COMMENT !== '0' && !stop) {
+        const c = new FormData();
+        c.append('message', process.env.FOLLOW_TEXT || 'এমন আরও খবর আর ভিডিও সবার আগে পেতে উৎসব টিভি পেজটি ফলো করুন 🔔 https://www.facebook.com/872606492607357');
+        c.append('access_token', tok[p.pid]);
+        const cr = await call(`${G}/${p.post}/comments`, { method: 'POST', body: c });
+        if (cr.error) console.log(`follow comment ${p.post}: ${cr.error.message}`);
+      }
       save();
     }
   } finally { await browser.close(); }
