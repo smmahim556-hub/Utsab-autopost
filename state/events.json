@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-28T07:49:21.355Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T08:01:25.694Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 655"
-  },
-  {
     "at": "2026-12-28T08:05:06.099Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-28T09:53:40.588Z",
     "text": "mirror: 872606492607357_122155245921140193 (video) -> Digital 2285931998654085"
+  },
+  {
+    "at": "2026-12-28T10:04:14.193Z",
+    "text": "album on Page 872606492607357: 872606492607357_122155247145140193 https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
+  },
+  {
+    "at": "2026-12-28T10:04:23.407Z",
+    "text": "album on Page 1276101408920358: 1276101408920358_122137168089459930 https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
   }
 ]

@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/pope-leo-peru-amazon-visit-justice-for-environmental-defenders",
     "https://utsabtv.com/london-nahid-islam-reception-attack-awami-league-activists-five-injured",
     "https://utsabtv.com/former-mayor-saeed-khokon-arrested-gulshan-baridhara",
     "https://utsabtv.com/jhalokathi-patuakhali-highway-two-bus-collision-two-killed-30-injured",
@@ -99,27 +98,18 @@
     "https://utsabtv.com/benapole-express-betna-commuter-trains-suspended-three-days-security",
     "https://utsabtv.com/gulshan-cocktail-explosion-attempt-three-held-bnp-activists",
     "https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured",
-    "https://utsabtv.com/bnp-protest-rally-banglabandha-land-port-panchagarh"
+    "https://utsabtv.com/bnp-protest-rally-banglabandha-land-port-panchagarh",
+    "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
   ],
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/gulshan-cocktail-explosion-attempt-three-held-bnp-activists",
-    "1200": "https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured",
-    "1320": "https://utsabtv.com/bnp-protest-rally-banglabandha-land-port-panchagarh"
+    "960": "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
   },
   "failedAt": 1796659266719
 }
