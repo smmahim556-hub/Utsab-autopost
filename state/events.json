@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-28T07:20:11.005Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137143789459930 (https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months)"
-  },
-  {
     "at": "2026-12-28T07:20:17.540Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1661637901668558\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-28T08:51:32.638Z",
     "text": "mirror: 872606492607357_122155241337140193 (video) -> Digital 999788946301075"
+  },
+  {
+    "at": "2026-12-28T08:53:21.652Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
