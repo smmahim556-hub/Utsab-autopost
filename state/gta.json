@@ -383,11 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-24T06:54:25.051Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-24T06:54:25.156Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-24T06:55:13.413Z news: জিটিএ সিক্স পিসি ভার্সন / রকস্টারের বড় ঘোষণা (gemini-3-flash-preview)",
-  "2026-12-24T06:55:13.609Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-24T06:55:13.743Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-24T06:55:13.879Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-24T06:55:13.879Z error: ElevenLabs failed",
   "2026-12-24T14:52:17.177Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
@@ -442,6 +437,11 @@
   "2026-12-28T06:52:54.463Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-28T06:52:54.608Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-28T06:52:54.757Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-28T06:52:54.757Z error: ElevenLabs failed"
+  "2026-12-28T06:52:54.757Z error: ElevenLabs failed",
+  "2026-12-28T14:52:12.546Z fact: প্রেগন্যান্সি টেস্ট কিটে / চলল জিটিএ সিক্স! (gemini-3.5-flash)",
+  "2026-12-28T14:52:12.830Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-28T14:52:12.971Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-28T14:52:13.104Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-28T14:52:13.105Z error: ElevenLabs failed"
  ]
 }
