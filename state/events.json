@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-28T05:31:10.344Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:32:20.587Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:33:11.740Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:33:59.654Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-28T05:34:47.589Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-28T06:10:14.182Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1199678575874679\"}"
+  },
+  {
+    "at": "2026-12-28T06:19:06.271Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155226535140193 ()"
+  },
+  {
+    "at": "2026-12-28T06:19:12.054Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2231694004108073\"}"
+  },
+  {
+    "at": "2026-12-28T06:19:15.378Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137130217459930 ()"
+  },
+  {
+    "at": "2026-12-28T06:19:20.658Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2183724655578726\"}"
   }
 ]
