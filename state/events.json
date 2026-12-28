@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-28T06:38:02.650Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137134663459930 (https://utsabtv.com/pornographic-content-maker-influencer-sumaiya-arrested)"
-  },
-  {
     "at": "2026-12-28T06:38:07.791Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1877396483465014\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-28T07:38:20.624Z",
     "text": "mirror: 872606492607357_122155235805140193 (video) -> Digital 1682127543714306"
+  },
+  {
+    "at": "2026-12-28T07:49:21.355Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
