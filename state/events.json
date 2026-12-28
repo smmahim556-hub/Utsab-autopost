@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-28T04:59:50.177Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:01:08.232Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:02:20.486Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:03:25.829Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-28T05:04:13.369Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-28T05:04:55.183Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-28T05:35:58.015Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-28T05:36:48.378Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-28T05:37:09.118Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155223283140193 (https://utsabtv.com/all-party-meeting-jamuna-prime-minister-tarique-rahman-11-party-alliance)"
+  },
+  {
+    "at": "2026-12-28T05:37:16.452Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1863991071517686\"}"
+  },
+  {
+    "at": "2026-12-28T05:37:23.729Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137125513459930 (https://utsabtv.com/all-party-meeting-jamuna-prime-minister-tarique-rahman-11-party-alliance)"
+  },
+  {
+    "at": "2026-12-28T05:37:29.951Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29516081461417615\"}"
   }
 ]
