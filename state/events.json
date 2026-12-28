@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-28T10:04:14.193Z",
-    "text": "album on Page 872606492607357: 872606492607357_122155247145140193 https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
-  },
-  {
-    "at": "2026-12-28T10:04:23.407Z",
-    "text": "album on Page 1276101408920358: 1276101408920358_122137168089459930 https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
-  },
-  {
-    "at": "2026-12-28T10:06:37.749Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-28T10:21:47.209Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-28T10:24:58.073Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155248969140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-28T12:01:11.398Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 459"
+  },
+  {
+    "at": "2026-12-28T12:04:54.933Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155259163140193 (https://utsabtv.com/bhairab-bnp-banned-awami-league-clash-one-killed)"
+  },
+  {
+    "at": "2026-12-28T12:04:59.971Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"4577116669202950\"}"
+  },
+  {
+    "at": "2026-12-28T12:05:06.160Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137190457459930 (https://utsabtv.com/bhairab-bnp-banned-awami-league-clash-one-killed)"
+  },
+  {
+    "at": "2026-12-28T12:05:11.544Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2198258517440381\"}"
   }
 ]
