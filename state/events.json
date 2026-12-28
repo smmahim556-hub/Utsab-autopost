@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-28T07:28:46.996Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137145859459930 (https://utsabtv.com/all-party-meeting-national-unity-declaration-jamuna-prime-minister)"
-  },
-  {
     "at": "2026-12-28T07:28:53.147Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1210491961349041\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-28T09:32:50.823Z",
     "text": "mirror: 872606492607357_122155244337140193 (video) -> Digital 983098224734235"
+  },
+  {
+    "at": "2026-12-28T09:34:50.217Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
