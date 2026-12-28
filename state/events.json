@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-28T07:02:28.713Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T07:04:52.784Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155232931140193\"}"
-  },
-  {
-    "at": "2026-12-28T07:04:58.408Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137138863459930\"}"
-  },
-  {
-    "at": "2026-12-28T07:18:22.588Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2026-12-28T07:18:28.776Z",
     "text": "mirror: 872606492607357_122155233651140193 (video) -> Digital 1814951746254350"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-28T08:32:18.617Z",
     "text": "mirror: 872606492607357_122155239543140193 (video) -> Digital 1215263560842578"
+  },
+  {
+    "at": "2026-12-28T08:34:50.808Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155239909140193 ()"
+  },
+  {
+    "at": "2026-12-28T08:34:57.405Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1870203800965777\"}"
+  },
+  {
+    "at": "2026-12-28T08:35:00.726Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137154691459930 ()"
+  },
+  {
+    "at": "2026-12-28T08:35:07.422Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1107622755630502\"}"
   }
 ]
