@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-28T07:24:06.240Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1745534620321173\"}"
-  },
-  {
-    "at": "2026-12-28T07:26:54.499Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155234929140193 (https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry)"
-  },
-  {
-    "at": "2026-12-28T07:27:01.407Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1601602188688397\"}"
-  },
-  {
-    "at": "2026-12-28T07:27:08.187Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137145457459930 (https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry)"
-  },
-  {
-    "at": "2026-12-28T07:27:14.089Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1702754138192534\"}"
-  },
-  {
-    "at": "2026-12-28T07:28:33.399Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155235319140193 (https://utsabtv.com/all-party-meeting-national-unity-declaration-jamuna-prime-minister)"
-  },
-  {
     "at": "2026-12-28T07:28:39.898Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1191011383903154\"}"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-28T09:19:44.939Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-28T09:27:45.053Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155243911140193 ()"
+  },
+  {
+    "at": "2026-12-28T09:27:50.625Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2254686982070032\"}"
+  },
+  {
+    "at": "2026-12-28T09:27:53.931Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137163427459930 ()"
+  },
+  {
+    "at": "2026-12-28T09:27:59.594Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1188524530806971\"}"
+  },
+  {
+    "at": "2026-12-28T09:28:02.529Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122125912395533116 ()"
+  },
+  {
+    "at": "2026-12-28T09:28:07.601Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1882512409734771\"}"
   }
 ]
