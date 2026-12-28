@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-28T11:33:30.372Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125931577533116 ()"
-  },
-  {
-    "at": "2026-12-28T11:33:35.777Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1194467116425876\"}"
-  },
-  {
-    "at": "2026-12-28T11:41:13.435Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T11:56:54.649Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T12:01:11.398Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 459"
-  },
-  {
     "at": "2026-12-28T12:04:54.933Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155259163140193 (https://utsabtv.com/bhairab-bnp-banned-awami-league-clash-one-killed)"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-28T14:31:52.840Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1653154300176858\"}"
+  },
+  {
+    "at": "2026-12-28T14:38:20.189Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1330190839285508\"}"
+  },
+  {
+    "at": "2026-12-28T14:38:23.795Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137217577459930 ()"
+  },
+  {
+    "at": "2026-12-28T14:38:30.280Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2652599905242039\"}"
+  },
+  {
+    "at": "2026-12-28T14:38:33.852Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122125968177533116 ()"
+  },
+  {
+    "at": "2026-12-28T14:38:39.821Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1206814821873107\"}"
   }
 ]
