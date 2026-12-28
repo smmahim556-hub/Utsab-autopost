@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-28T06:40:01.341Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155230771140193 (https://utsabtv.com/sohan-chaklader-expresses-gratitude-for-shah-alam-chowdhury-appointment-utsabtv)"
-  },
-  {
     "at": "2026-12-28T06:40:06.807Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1159559523454308\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-28T08:01:25.694Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 655"
+  },
+  {
+    "at": "2026-12-28T08:05:06.099Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
