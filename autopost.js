@@ -283,13 +283,35 @@ async function kwTags(text) {
   } catch { return []; }
 }
 // withCaption: post the caption even though FB_CAPTION is off (desk cards carry a summary there).
-async function postToFacebook(cardFile, caption, link, done, browser, withCaption = false, extraIds = []) {
+// MAIN_LEAN (owner 2026-12-28 'Ha kroo', after the insights showed ~77 posts/day with half of them seen by almost
+// nobody): on the main Utsab TV Page only, low-view cards go to the story, not the feed. mainMode 'story' = always
+// story only there; 'desk' = ent/biz/tech feed cards capped at MAIN_DESK_MAX a day (Dhaka day), the rest story only.
+// Utsab TV Digital and the Entertainment Page are unchanged. MAIN_LEAN=0 turns it off.
+function mainStoryOnly(mode) {
+  if (!mode || process.env.MAIN_LEAN === '0') return false;
+  if (mode === 'story') return true;
+  if (mode !== 'desk') return false;
+  const file = path.join(__dirname, 'state', 'main-lean.json'), today = new Date(Date.now() + 6 * 3600e3).toISOString().slice(0, 10);
+  let st = {}; try { st = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
+  if (st.date !== today) st = { date: today, desk: 0 };
+  if (st.desk >= Number(process.env.MAIN_DESK_MAX || 5)) return true;
+  st.desk++; fs.writeFileSync(file, JSON.stringify(st)); return false;
+}
+async function postToFacebook(cardFile, caption, link, done, browser, withCaption = false, extraIds = [], mainMode = '') {
   const targets = [...await pages(), ...await extraPages(extraIds)];
   if (!targets.length) throw new Error('no FB_PAGE_ID / FB_PAGE_TOKEN set');
   let failed = null;
   const ids = {};
   for (const page of targets) {
     if (done.includes(page.id)) continue;
+    if (page.id === process.env.FB_PAGE_ID && mainStoryOnly(mainMode)) {
+      try {
+        const file = await composeStory(browser, cardFile, page, cardFile.replace(/\.png$/, `-story-${page.id}.png`));
+        event(`main lean: story only on Page ${page.id}: ${JSON.stringify(await postStory(page, file))}`);
+      } catch (e) { event(`main lean story on Page ${page.id} FAILED: ${e.message}`); }
+      done.push(page.id);
+      continue;
+    }
     try {
       ids[page.id] = await postToPage(page, cardFile, caption, link, withCaption);
       event(`posted to Page ${page.id}: ${ids[page.id]} (${link})`);
@@ -536,7 +558,7 @@ async function weatherAllPost(st, save) {
     const card = await weatherAllCard(browser, data, path.join(OUT_DIR, `weather-all-${st.date}.png`), await channelLogo(browser));
     const lines = DIVISIONS.filter(d => data[d.name]).map(d => `• ${d.name}: ${data[d.name].temp}, ${data[d.name].condition}`).join('\n');
     const done = st.pages.all = st.pages.all || [];
-    try { await postToFacebook(card, `আজকের আবহাওয়া, ৮ বিভাগ:\n${lines}\n\n${hashtags('আবহাওয়া', 'আজকের_আবহাওয়া', 'বাংলাদেশ')}`, '', done, browser, true); st.allDone = true; } finally { save(); }
+    try { await postToFacebook(card, `আজকের আবহাওয়া, ৮ বিভাগ:\n${lines}\n\n${hashtags('আবহাওয়া', 'আজকের_আবহাওয়া', 'বাংলাদেশ')}`, '', done, browser, true, [], 'story'); st.allDone = true; } finally { save(); }
   } catch (e) { event(`weather all FAILED: ${e.message}`); st.allDone = true; save(); } finally { await browser.close(); }
 }
 
@@ -768,7 +790,7 @@ async function prayerTick() {
     const card = await job.make(browser, path.join(OUT_DIR, `prayer-${job.key}.png`), await channelLogo(browser));
     const done = st.pages[job.key] = st.pages[job.key] || [];
     if (LEAN && !job.feed) { await postStoriesOnly(card, done, browser); job.done(); st.lastAt = Date.now(); save(); }
-    else try { await postToFacebook(card, job.tags, '', done, browser, true); job.done(); } finally { st.lastAt = Date.now(); save(); }
+    else try { await postToFacebook(card, job.tags, '', done, browser, true, [], 'story'); job.done(); } finally { st.lastAt = Date.now(); save(); }
   } catch (e) {
     event(`prayer ${job.key} FAILED: ${e.message}`);
     job.done(); // a missed prayer card is not retried: the next one comes soon enough
@@ -1559,7 +1581,7 @@ async function sportsTick() {
   try {
     const card = await job.make(browser, path.join(OUT_DIR, `sports-${job.key}.png`), await channelLogo(browser));
     const done = st.pages[job.key] = st.pages[job.key] || [];
-    try { await postToFacebook(card, job.tags, '', done, browser, true); job.done(); delete st.pages[job.key]; } finally { st.lastAt = Date.now(); save(); }
+    try { await postToFacebook(card, job.tags, '', done, browser, true, [], 'story'); job.done(); delete st.pages[job.key]; } finally { st.lastAt = Date.now(); save(); }
   } catch (e) {
     event(`sports ${job.key} FAILED: ${e.message}`);
     job.done();
@@ -1861,7 +1883,7 @@ async function entTick(desk = DESKS.ent) {
       Object.assign(it, r, { tag: entTag(it.title, desk.tags, desk.label), label: desk.label });
       const card = await entCard(browser, it, path.join(OUT_DIR, `${desk.key}-${st.seen.length}.png`), await channelLogo(browser));
       const done = st.pages[it.id] = st.pages[it.id] || [];
-      try { await postToFacebook(card, [it.title, it.summary, hashtags(...await kwTags(`${it.title}\n${it.summary || ''}`), desk.label, it.tag)].filter(Boolean).join('\n\n'), '', done, browser, true, desk.key === 'ent' ? [ENT_PAGE_ID] : []); st.titles.push(it.title); delete st.pages[it.id]; posted = true; }
+      try { await postToFacebook(card, [it.title, it.summary, hashtags(...await kwTags(`${it.title}\n${it.summary || ''}`), desk.label, it.tag)].filter(Boolean).join('\n\n'), '', done, browser, true, desk.key === 'ent' ? [ENT_PAGE_ID] : [], 'desk'); st.titles.push(it.title); delete st.pages[it.id]; posted = true; }
       catch (e) { event(`${desk.key} FAILED: ${e.message}`); }
       finally { st.lastAt = Date.now(); }
       break;
@@ -1987,7 +2009,7 @@ async function gmTick() {
   const save = () => { fs.mkdirSync(path.dirname(GM_FILE), { recursive: true }); fs.writeFileSync(GM_FILE, JSON.stringify(st, null, 2)); };
   try {
     const card = await goodMorningCard(browser, path.join(OUT_DIR, `gm-${today}.png`), await channelLogo(browser));
-    try { await postToFacebook(card, (() => { const n = dhakaNow(), b = banglaDate(n), h = hijriDate(n); return `শুভ সকাল! আজ ${bnDate(n)}, ${bn(b.day)} ${b.month} ${bn(b.year)} বঙ্গাব্দ, ${bn(h.day)} ${h.month} ${bn(h.year)} হিজরি। সবার দিনটা ভালো কাটুক।\n\n${hashtags('শুভ_সকাল', 'আজকের_তারিখ')}`; })(), '', st.pages, browser, true); st.done = true; } finally { save(); }
+    try { await postToFacebook(card, (() => { const n = dhakaNow(), b = banglaDate(n), h = hijriDate(n); return `শুভ সকাল! আজ ${bnDate(n)}, ${bn(b.day)} ${b.month} ${bn(b.year)} বঙ্গাব্দ, ${bn(h.day)} ${h.month} ${bn(h.year)} হিজরি। সবার দিনটা ভালো কাটুক।\n\n${hashtags('শুভ_সকাল', 'আজকের_তারিখ')}`; })(), '', st.pages, browser, true, [], 'story'); st.done = true; } finally { save(); }
   } catch (e) { event(`good morning FAILED: ${e.message}`); } finally { await browser.close(); }
 }
 
@@ -2088,7 +2110,7 @@ async function munTick() {
   try {
     const card = await munCard(browser, rep, path.join(OUT_DIR, `mun-${key}.png`), await channelLogo(browser), kind);
     const done = st.pages[key] = st.pages[key] || [];
-    try { await postToFacebook(card, `${{ missing: `নিখোঁজ: ${rep.name}, বয়স ${bn(rep.age)} বছর${rep.district ? `, ${rep.district}` : ''}।${rep.lastSeen ? `\nশেষ দেখা গেছে: ${rep.lastSeen}` : ''}\nকেউ সন্ধান পেলে ${bn(String(rep.contactPhone || '13219').replace(/^\+88/, ''))} নম্বরে যোগাযোগ করুন। পোস্টটি শেয়ার করে খুঁজে পেতে সাহায্য করুন।`, found: `সুখবর! নিখোঁজ ${rep.name}-কে খুঁজে পাওয়া গেছে বলে MUN Alert নিশ্চিত করেছে। যারা শেয়ার করে পাশে ছিলেন, সবাইকে ধন্যবাদ।`, dead: `নিখোঁজ ${rep.name}-এর মৃতদেহ উদ্ধার করা হয়েছে। ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন।` }[kind]}\n\n${hashtags(...{ missing: ['নিখোঁজ_সংবাদ', 'সন্ধান_চাই'], found: ['উদ্ধার', 'সুখবর'], dead: ['মৃতদেহ_উদ্ধার', 'শোক_সংবাদ'] }[kind], rep.district)}`, '', done, browser, true); mark(); delete st.pages[key]; } finally { st.lastAt = Date.now(); save(); }
+    try { await postToFacebook(card, `${{ missing: `নিখোঁজ: ${rep.name}, বয়স ${bn(rep.age)} বছর${rep.district ? `, ${rep.district}` : ''}।${rep.lastSeen ? `\nশেষ দেখা গেছে: ${rep.lastSeen}` : ''}\nকেউ সন্ধান পেলে ${bn(String(rep.contactPhone || '13219').replace(/^\+88/, ''))} নম্বরে যোগাযোগ করুন। পোস্টটি শেয়ার করে খুঁজে পেতে সাহায্য করুন।`, found: `সুখবর! নিখোঁজ ${rep.name}-কে খুঁজে পাওয়া গেছে বলে MUN Alert নিশ্চিত করেছে। যারা শেয়ার করে পাশে ছিলেন, সবাইকে ধন্যবাদ।`, dead: `নিখোঁজ ${rep.name}-এর মৃতদেহ উদ্ধার করা হয়েছে। ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন।` }[kind]}\n\n${hashtags(...{ missing: ['নিখোঁজ_সংবাদ', 'সন্ধান_চাই'], found: ['উদ্ধার', 'সুখবর'], dead: ['মৃতদেহ_উদ্ধার', 'শোক_সংবাদ'] }[kind], rep.district)}`, '', done, browser, true, [], 'story'); mark(); delete st.pages[key]; } finally { st.lastAt = Date.now(); save(); }
   } catch (e) {
     event(`${kind} card ${rep.id} FAILED: ${e.message}`);
     mark(); save();
@@ -2492,7 +2514,7 @@ async function extrasTick() {
       caption = `আজকের কুইজ:\n${q.q}\nক) ${q.options[0]}\nখ) ${q.options[1]}\nগ) ${q.options[2]}\n\nআপনার উত্তর কমেন্টে লিখুন। সঠিক উত্তর কাল বিকেল ৩টায়।\n\n${hashtags('কুইজ', 'সাধারণ_জ্ঞান')}`;
     }
     const done = st.done[kind] = st.done[kind] || [];
-    try { const ids = await postToFacebook(file, caption, link, done, browser, true); if (kind === 'QUIZ') st.quiz.posts = { ...(st.quiz.posts || {}), ...ids }; finish(); } finally { save(); }
+    try { const ids = await postToFacebook(file, caption, link, done, browser, true, [], ['OTD', 'MARKET', 'QUIZ', 'QUIZANS'].includes(kind) ? 'story' : ''); if (kind === 'QUIZ') st.quiz.posts = { ...(st.quiz.posts || {}), ...ids }; finish(); } finally { save(); }
   } catch (e) { event(`${kind.toLowerCase()} FAILED: ${e.message}`); } finally { await browser.close(); }
 }
 
