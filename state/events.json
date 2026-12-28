@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-28T08:35:07.422Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1107622755630502\"}"
-  },
-  {
-    "at": "2026-12-28T08:37:28.906Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T08:47:04.674Z",
-    "text": "mirror: 872606492607357_122155240743140193 (video) -> Digital 2419851121888069"
-  },
-  {
-    "at": "2026-12-28T08:51:32.638Z",
-    "text": "mirror: 872606492607357_122155241337140193 (video) -> Digital 999788946301075"
-  },
-  {
     "at": "2026-12-28T08:53:21.652Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-28T10:31:32.827Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1837966260764420\"}"
+  },
+  {
+    "at": "2026-12-28T10:35:03.791Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155250241140193 (https://utsabtv.com/comilla-former-finance-minister-lotus-kamal-house-fire)"
+  },
+  {
+    "at": "2026-12-28T10:35:11.311Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1973835873598683\"}"
+  },
+  {
+    "at": "2026-12-28T10:35:20.950Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137175685459930 (https://utsabtv.com/comilla-former-finance-minister-lotus-kamal-house-fire)"
+  },
+  {
+    "at": "2026-12-28T10:35:28.150Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1821620435590906\"}"
   }
 ]
