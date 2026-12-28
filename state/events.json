@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-28T07:23:52.452Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137144647459930 ()"
-  },
-  {
-    "at": "2026-12-28T07:23:58.413Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2600410583814268\"}"
-  },
-  {
-    "at": "2026-12-28T07:24:01.399Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122125893003533116 ()"
-  },
-  {
     "at": "2026-12-28T07:24:06.240Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1745534620321173\"}"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-28T09:01:22.625Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1843247823618374\"}"
+  },
+  {
+    "at": "2026-12-28T09:18:05.788Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1160834733224605\"}"
+  },
+  {
+    "at": "2026-12-28T09:18:11.548Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"3760789354089334\"}"
+  },
+  {
+    "at": "2026-12-28T09:19:44.939Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   }
 ]
