@@ -1,7 +1,14 @@
 {
   "date": "2026-12-28",
-  "done": {},
-  "finished": [],
+  "done": {
+    "QUIZANS": [
+      "872606492607357",
+      "1276101408920358"
+    ]
+  },
+  "finished": [
+    "QUIZANS"
+  ],
   "usedPoll": [
     "https://utsabtv.com/prime-minister-tarek-rahman-visit-turkey-cop31-climate-conference",
     "https://utsabtv.com/new-garment-workers-wage-structure-by-december-effective-january",
