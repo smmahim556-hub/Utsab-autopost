@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/london-nahid-islam-reception-attack-awami-league-activists-five-injured",
     "https://utsabtv.com/former-mayor-saeed-khokon-arrested-gulshan-baridhara",
     "https://utsabtv.com/jhalokathi-patuakhali-highway-two-bus-collision-two-killed-30-injured",
     "https://utsabtv.com/maximum-alert-all-airports-bangladesh-prevent-sabotage",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/gulshan-cocktail-explosion-attempt-three-held-bnp-activists",
     "https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured",
     "https://utsabtv.com/bnp-protest-rally-banglabandha-land-port-panchagarh",
-    "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
+    "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry",
+    "https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months"
   ],
   "date": "2026-12-28",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
+    "960": "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry",
+    "1200": "https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months"
   },
   "failedAt": 1796659266719
 }
