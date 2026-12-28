@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-28T15:03:40.007Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 481"
-  },
-  {
-    "at": "2026-12-28T15:39:47.621Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"3108373306175160\"}"
-  },
-  {
     "at": "2026-12-28T15:39:51.329Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122137225923459930 ()"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-28T22:36:28.940Z",
     "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1724204165727486\"}"
+  },
+  {
+    "at": "2026-12-28T22:41:05.400Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2680087765738064\"}"
+  },
+  {
+    "at": "2026-12-28T22:41:11.329Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1081483788303214\"}"
   }
 ]
