@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-28T06:40:06.807Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1159559523454308\"}"
-  },
-  {
-    "at": "2026-12-28T06:40:11.582Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137135161459930 (https://utsabtv.com/sohan-chaklader-expresses-gratitude-for-shah-alam-chowdhury-appointment-utsabtv)"
-  },
-  {
-    "at": "2026-12-28T06:40:18.427Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3068045123544763\"}"
-  },
-  {
-    "at": "2026-12-28T06:41:21.333Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155231107140193 (https://utsabtv.com/vortir-sujog-na-peye-iit-hack-korlen-pelen-joggota-promaner-sujog)"
-  },
-  {
-    "at": "2026-12-28T06:41:27.028Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"2743784642804784\"}"
-  },
-  {
     "at": "2026-12-28T06:41:35.578Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122137135515459930 (https://utsabtv.com/vortir-sujog-na-peye-iit-hack-korlen-pelen-joggota-promaner-sujog)"
   },
@@ -157,6 +137,26 @@
   },
   {
     "at": "2026-12-28T08:05:06.099Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-28T08:20:45.090Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155238361140193 ()"
+  },
+  {
+    "at": "2026-12-28T08:20:51.096Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1490756985894224\"}"
+  },
+  {
+    "at": "2026-12-28T08:20:54.327Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137152405459930 ()"
+  },
+  {
+    "at": "2026-12-28T08:21:00.396Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1644584993662631\"}"
+  },
+  {
+    "at": "2026-12-28T08:22:05.880Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
