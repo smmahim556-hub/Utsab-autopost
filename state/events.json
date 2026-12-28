@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-28T11:24:57.795Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-28T11:33:17.479Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2218756315379664\"}"
-  },
-  {
-    "at": "2026-12-28T11:33:20.941Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137185393459930 ()"
-  },
-  {
-    "at": "2026-12-28T11:33:26.789Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1815598777236808\"}"
-  },
-  {
     "at": "2026-12-28T11:33:30.372Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122125931577533116 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-28T14:27:31.178Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1237671005347524\"}"
+  },
+  {
+    "at": "2026-12-28T14:31:29.938Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155272255140193 (https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry)"
+  },
+  {
+    "at": "2026-12-28T14:31:37.391Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1157370860633141\"}"
+  },
+  {
+    "at": "2026-12-28T14:31:45.559Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137216923459930 (https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry)"
+  },
+  {
+    "at": "2026-12-28T14:31:52.840Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1653154300176858\"}"
   }
 ]
