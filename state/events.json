@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-29T21:46:01.745Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-29T21:46:49.460Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-29T22:16:11.672Z",
     "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-29T22:17:06.241Z",
+    "text": "missing FAILED: fetch failed"
   }
 ]
