@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-29T10:07:03.443Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1178972081419128\"}"
-  },
-  {
     "at": "2026-12-29T10:07:06.641Z",
     "text": "posted to Page 1406430145892267: 1406430145892267_122126167575533116 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-29T11:59:24.559Z",
     "text": "market FAILED: page.goto: net::ERR_NAME_NOT_RESOLVED at https://tcb.gov.bd/pages/daily-rmps\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-29T12:01:41.272Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 367"
   }
 ]
