@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-29T05:04:35.255Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1206431011741844\"}"
-  },
-  {
-    "at": "2026-12-29T05:04:42.069Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137341111459930 (https://utsabtv.com/gopalganj-situation-normalising-shops-reopening-long-distance-buses-halted)"
-  },
-  {
-    "at": "2026-12-29T05:04:48.041Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1031530502851411\"}"
-  },
-  {
-    "at": "2026-12-29T05:31:01.703Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155328841140193 ()"
-  },
-  {
-    "at": "2026-12-29T05:31:07.304Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1170922402366334\"}"
-  },
-  {
     "at": "2026-12-29T05:31:10.866Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122137343535459930 ()"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-29T08:20:57.737Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-29T08:34:55.091Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"981874758189632\"}"
+  },
+  {
+    "at": "2026-12-29T08:34:58.232Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137364499459930 ()"
+  },
+  {
+    "at": "2026-12-29T08:35:03.596Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"28626154073727317\"}"
+  },
+  {
+    "at": "2026-12-29T08:36:33.704Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-29T08:36:39.119Z",
+    "text": "mirror: 872606492607357_122155338579140193 (video) -> Digital 1595001262664081"
   }
 ]
