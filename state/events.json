@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-29T09:06:03.175Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122126155383533116 ()"
-  },
-  {
-    "at": "2026-12-29T09:06:09.007Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1220605687588006\"}"
-  },
-  {
-    "at": "2026-12-29T09:08:30.460Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-29T09:11:18.067Z",
-    "text": "mirror: 872606492607357_122155341483140193 (video) -> Digital 1094987613607446"
-  },
-  {
     "at": "2026-12-29T09:15:09.301Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1423355819720337\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-29T11:32:30.331Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137400739459930\"}"
+  },
+  {
+    "at": "2026-12-29T11:37:09.569Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155351899140193 (https://utsabtv.com/ai-revolution-chip-crisis-sovereignty-national-security-geopolitics)"
+  },
+  {
+    "at": "2026-12-29T11:37:15.091Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1172266101873140\"}"
+  },
+  {
+    "at": "2026-12-29T11:37:21.338Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137401459459930 (https://utsabtv.com/ai-revolution-chip-crisis-sovereignty-national-security-geopolitics)"
+  },
+  {
+    "at": "2026-12-29T11:37:27.142Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3612642475576840\"}"
   }
 ]
