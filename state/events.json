@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-29T05:04:29.291Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155327437140193 (https://utsabtv.com/gopalganj-situation-normalising-shops-reopening-long-distance-buses-halted)"
-  },
-  {
     "at": "2026-12-29T05:04:35.255Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1206431011741844\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-29T08:05:32.349Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-29T08:20:57.737Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
