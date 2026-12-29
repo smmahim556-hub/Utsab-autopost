@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/jhalokathi-patuakhali-highway-two-bus-collision-two-killed-30-injured",
     "https://utsabtv.com/maximum-alert-all-airports-bangladesh-prevent-sabotage",
     "https://utsabtv.com/prime-minister-tarique-rahman-birthday-today",
     "https://utsabtv.com/pirojpur-court-premises-cocktail-attack-police",
@@ -99,27 +98,18 @@
     "https://utsabtv.com/bnp-protest-rally-banglabandha-land-port-panchagarh",
     "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry",
     "https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months",
-    "https://utsabtv.com/sheikh-hasina-first-public-appearance-petrapole-28-months"
+    "https://utsabtv.com/sheikh-hasina-first-public-appearance-petrapole-28-months",
+    "https://utsabtv.com/turkey-china-missile-deal-bangladesh-concern"
   ],
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "done": {
     "960": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
       "872606492607357",
       "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry",
-    "1200": "https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months",
-    "1320": "https://utsabtv.com/sheikh-hasina-first-public-appearance-petrapole-28-months"
+    "960": "https://utsabtv.com/turkey-china-missile-deal-bangladesh-concern"
   },
   "failedAt": 1796659266719
 }
