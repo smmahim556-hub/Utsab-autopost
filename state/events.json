@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-29T11:29:25.648Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-29T11:32:22.746Z",
-    "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155351545140193\"}"
-  },
-  {
-    "at": "2026-12-29T11:32:30.331Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137400739459930\"}"
-  },
-  {
-    "at": "2026-12-29T11:37:09.569Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155351899140193 (https://utsabtv.com/ai-revolution-chip-crisis-sovereignty-national-security-geopolitics)"
-  },
-  {
-    "at": "2026-12-29T11:37:15.091Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1172266101873140\"}"
-  },
-  {
     "at": "2026-12-29T11:37:21.338Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122137401459459930 (https://utsabtv.com/ai-revolution-chip-crisis-sovereignty-national-security-geopolitics)"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-29T13:04:12.764Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1278299521188371\"}"
+  },
+  {
+    "at": "2026-12-29T13:11:16.709Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1847359279818509\"}"
+  },
+  {
+    "at": "2026-12-29T13:11:20.968Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137417515459930 ()"
+  },
+  {
+    "at": "2026-12-29T13:11:27.651Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4491356437780999\"}"
+  },
+  {
+    "at": "2026-12-29T13:11:31.633Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122126193867533116 ()"
+  },
+  {
+    "at": "2026-12-29T13:11:38.158Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1702143447979431\"}"
   }
 ]
