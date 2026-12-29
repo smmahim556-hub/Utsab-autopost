@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-12-29T15:22:16.096Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-29T15:23:12.361Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
     "at": "2026-12-29T15:23:58.392Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -144,19 +152,11 @@
     "text": "album on Page 1276101408920358: 1276101408920358_122137444509459930 https://utsabtv.com/benapole-land-port-reopens-passenger-movement-resumes-after-two-days"
   },
   {
-    "at": "2026-12-29T16:02:39.187Z",
-    "text": "missing FAILED: MUN Alert 404"
+    "at": "2026-12-29T16:05:47.838Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155376025140193\"}"
   },
   {
-    "at": "2026-12-29T16:03:41.412Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-29T16:04:38.474Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-29T16:05:37.789Z",
-    "text": "missing FAILED: MUN Alert 404"
+    "at": "2026-12-29T16:05:53.834Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137445535459930\"}"
   }
 ]
