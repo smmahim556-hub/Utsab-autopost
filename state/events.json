@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-29T02:00:47.575Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2299659723928435\"}"
-  },
-  {
-    "at": "2026-12-29T03:00:31.936Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1192884337039956\"}"
-  },
-  {
-    "at": "2026-12-29T03:00:35.318Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137321341459930 ()"
-  },
-  {
-    "at": "2026-12-29T03:00:40.480Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2254033895465137\"}"
-  },
-  {
     "at": "2026-12-29T03:29:09.222Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155319985140193 ()"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-29T04:02:13.264Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 407"
+  },
+  {
+    "at": "2026-12-29T04:19:12.224Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155323513140193 (https://utsabtv.com/jashore-normalcy-returns-army-deployment-fear-recedes)"
+  },
+  {
+    "at": "2026-12-29T04:19:18.762Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1482459280542020\"}"
+  },
+  {
+    "at": "2026-12-29T04:19:25.001Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137334499459930 (https://utsabtv.com/jashore-normalcy-returns-army-deployment-fear-recedes)"
+  },
+  {
+    "at": "2026-12-29T04:19:30.719Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1770887884455807\"}"
   }
 ]
