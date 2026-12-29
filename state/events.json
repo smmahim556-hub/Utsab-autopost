@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-29T08:46:29.574Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137366317459930 (https://utsabtv.com/pm-orders-faster-nationwide-canal-excavation-digital-database-approved)"
-  },
-  {
-    "at": "2026-12-29T08:46:36.468Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1599999188532294\"}"
-  },
-  {
-    "at": "2026-12-29T08:50:12.688Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155340283140193 (https://utsabtv.com/turkey-china-missile-deal-bangladesh-concern)"
-  },
-  {
     "at": "2026-12-29T08:50:18.428Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1505292628376186\"}"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-29T10:43:00.594Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-29T10:51:24.128Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1729796678940489\"}"
+  },
+  {
+    "at": "2026-12-29T10:51:29.538Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1476656130927212\"}"
+  },
+  {
+    "at": "2026-12-29T10:51:36.743Z",
+    "text": "mirror: 872606492607357_122155348737140193 (video) -> Digital 1346259551011978"
   }
 ]
