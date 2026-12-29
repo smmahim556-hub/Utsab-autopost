@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-29T04:30:59.429Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1964508178327712\"}"
-  },
-  {
-    "at": "2026-12-29T04:31:06.070Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137336389459930 (https://utsabtv.com/bnp-standing-committee-member-selima-rahman-dies)"
-  },
-  {
-    "at": "2026-12-29T04:31:12.604Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1167563709339665\"}"
-  },
-  {
     "at": "2026-12-29T04:36:37.460Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155325667140193 (https://utsabtv.com/akhaura-land-port-sheikh-hasina-symbolic-hanging-bnp-protest)"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-29T07:32:42.597Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-29T07:37:11.603Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1036979832264706\"}"
+  },
+  {
+    "at": "2026-12-29T07:37:16.686Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137355859459930 ()"
+  },
+  {
+    "at": "2026-12-29T07:37:23.544Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29634198602927091\"}"
   }
 ]
