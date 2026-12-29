@@ -12,16 +12,20 @@
     "TOP5": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "POLL": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "finished": [
     "OTD",
     "QUIZANS",
     "QUIZ",
-    "TOP5"
+    "TOP5",
+    "POLL"
   ],
   "usedPoll": [
-    "https://utsabtv.com/new-garment-workers-wage-structure-by-december-effective-january",
     "https://utsabtv.com/gazipur-garment-workers-return-work-administration-on-alert",
     "https://utsabtv.com/kishoreganj-bhairab-clash-over-facebook-post-15-injured",
     "https://utsabtv.com/prime-minister-joins-parade-national-revolution-solidarity-day",
@@ -70,7 +74,8 @@
     "https://utsabtv.com/sherpur-border-infiltration-five-bangladeshis-human-trafficker-arrested-bgb",
     "https://utsabtv.com/benapole-land-port-workers-lathi-march-warning-against-disorder",
     "https://utsabtv.com/jashore-babla-das-db-si-killed-awami-league-gunfire-five-injured",
-    "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry"
+    "https://utsabtv.com/sheikh-hasina-turning-back-from-petrapole-border-no-entry",
+    "https://utsabtv.com/mashrafe-father-six-day-remand-anti-terrorism-case"
   ],
   "quiz": {
     "q": "বাংলাদেশের কোন নদীটি ভারতে 'গঙ্গা' নামে পরিচিত?",
