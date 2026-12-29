@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-29T08:50:23.879Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137369611459930 (https://utsabtv.com/turkey-china-missile-deal-bangladesh-concern)"
-  },
-  {
-    "at": "2026-12-29T08:50:29.306Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1723103872727898\"}"
-  },
-  {
-    "at": "2026-12-29T08:52:19.063Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-29T09:01:12.131Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1183558727805643\"}"
-  },
-  {
-    "at": "2026-12-29T09:01:15.738Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137374201459930 ()"
-  },
-  {
     "at": "2026-12-29T09:01:20.736Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1069618789516887\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-29T10:59:04.072Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-29T11:08:40.879Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1048936000933110\"}"
+  },
+  {
+    "at": "2026-12-29T11:08:45.329Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137397571459930 ()"
+  },
+  {
+    "at": "2026-12-29T11:08:53.582Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2231737094044602\"}"
+  },
+  {
+    "at": "2026-12-29T11:08:59.099Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122126175345533116 ()"
+  },
+  {
+    "at": "2026-12-29T11:09:06.893Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1939970780530749\"}"
   }
 ]
