@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-12-29T10:07:06.641Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122126167575533116 ()"
-  },
-  {
-    "at": "2026-12-29T10:07:12.320Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2199788540657483\"}"
-  },
-  {
-    "at": "2026-12-29T10:11:26.224Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-29T10:27:34.259Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-29T10:36:27.120Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1435181501831043\"}"
-  },
-  {
     "at": "2026-12-29T10:36:30.881Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122137392927459930 ()"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2026-12-29T12:01:41.272Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 367"
+  },
+  {
+    "at": "2026-12-29T12:10:26.348Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1734243104921747\"}"
+  },
+  {
+    "at": "2026-12-29T12:10:29.956Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137406907459930 ()"
+  },
+  {
+    "at": "2026-12-29T12:10:35.633Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1186516617108762\"}"
+  },
+  {
+    "at": "2026-12-29T12:10:38.866Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122126185359533116 ()"
+  },
+  {
+    "at": "2026-12-29T12:10:43.915Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"29781437758188555\"}"
   }
 ]
