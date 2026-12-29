@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-29T04:36:37.460Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155325667140193 (https://utsabtv.com/akhaura-land-port-sheikh-hasina-symbolic-hanging-bnp-protest)"
-  },
-  {
     "at": "2026-12-29T04:36:44.187Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1107211625735371\"}"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-29T07:37:23.544Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29634198602927091\"}"
+  },
+  {
+    "at": "2026-12-29T07:48:02.978Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
