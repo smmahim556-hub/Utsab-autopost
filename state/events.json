@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-29T08:36:33.704Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-29T08:36:39.119Z",
-    "text": "mirror: 872606492607357_122155338579140193 (video) -> Digital 1595001262664081"
-  },
-  {
-    "at": "2026-12-29T08:46:18.370Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155339797140193 (https://utsabtv.com/pm-orders-faster-nationwide-canal-excavation-digital-database-approved)"
-  },
-  {
     "at": "2026-12-29T08:46:23.802Z",
     "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1970847810360884\"}"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2026-12-29T10:27:34.259Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-29T10:36:27.120Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1435181501831043\"}"
+  },
+  {
+    "at": "2026-12-29T10:36:30.881Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137392927459930 ()"
+  },
+  {
+    "at": "2026-12-29T10:36:36.822Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1479827887111968\"}"
   }
 ]
