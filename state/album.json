@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/prime-minister-tarique-rahman-birthday-today",
     "https://utsabtv.com/pirojpur-court-premises-cocktail-attack-police",
     "https://utsabtv.com/prime-minister-meets-three-armed-forces-chiefs-armed-forces-day",
     "https://utsabtv.com/opposition-leader-meets-australian-national-imams-council-sydney",
@@ -99,7 +98,8 @@
     "https://utsabtv.com/sheikh-hasina-petrapole-benapole-border-return-28-months",
     "https://utsabtv.com/sheikh-hasina-first-public-appearance-petrapole-28-months",
     "https://utsabtv.com/turkey-china-missile-deal-bangladesh-concern",
-    "https://utsabtv.com/mashrafe-father-six-day-remand-anti-terrorism-case"
+    "https://utsabtv.com/mashrafe-father-six-day-remand-anti-terrorism-case",
+    "https://utsabtv.com/benapole-land-port-reopens-passenger-movement-resumes-after-two-days"
   ],
   "date": "2026-12-29",
   "done": {
@@ -110,11 +110,16 @@
     "1200": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1320": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
     "960": "https://utsabtv.com/turkey-china-missile-deal-bangladesh-concern",
-    "1200": "https://utsabtv.com/mashrafe-father-six-day-remand-anti-terrorism-case"
+    "1200": "https://utsabtv.com/mashrafe-father-six-day-remand-anti-terrorism-case",
+    "1320": "https://utsabtv.com/benapole-land-port-reopens-passenger-movement-resumes-after-two-days"
   },
   "failedAt": 1796659266719
 }
