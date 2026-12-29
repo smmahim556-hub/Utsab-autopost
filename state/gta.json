@@ -383,12 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-24T14:52:26.025Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-24T14:52:26.025Z error: ElevenLabs failed",
-  "2026-12-25T06:52:14.250Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-25T06:52:14.351Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-25T06:52:39.471Z news: জিটিএ সিক্স অভিনেতাকে প্রাণনাশের হুমকি / লুসিয়ার সাথে আচরণের জেরে ক্ষোভ (gemini-3-flash-preview)",
-  "2026-12-25T06:52:39.681Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-25T06:52:39.866Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-25T06:52:40.007Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-25T06:52:40.007Z error: ElevenLabs failed",
@@ -442,6 +436,12 @@
   "2026-12-29T06:52:56.773Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-29T06:52:56.914Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-29T06:52:57.039Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-29T06:52:57.040Z error: ElevenLabs failed"
+  "2026-12-29T06:52:57.040Z error: ElevenLabs failed",
+  "2026-12-29T15:04:17.540Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2026-12-29T15:05:00.828Z fact: জিটিএ সিক্সের অভিনেতাই / গেমটি নিজে খেলবেন না! (gemini-3.5-flash)",
+  "2026-12-29T15:05:01.356Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-29T15:05:01.476Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-29T15:05:01.628Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-29T15:05:01.629Z error: ElevenLabs failed"
  ]
 }
