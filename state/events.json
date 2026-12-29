@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-29T11:51:41.673Z",
-    "text": "mirror: 872606492607357_122155352925140193 (video) -> Digital 1743392663787721"
-  },
-  {
     "at": "2026-12-29T11:59:24.559Z",
     "text": "market FAILED: page.goto: net::ERR_NAME_NOT_RESOLVED at https://tcb.gov.bd/pages/daily-rmps\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-29T14:08:19.530Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-29T14:09:02.304Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
