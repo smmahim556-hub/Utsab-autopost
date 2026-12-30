@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-30T08:08:53.624Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-30T08:10:31.367Z",
     "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1211700948581270\"}"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-30T08:43:02.879Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T08:45:24.101Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
