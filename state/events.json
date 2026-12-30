@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-30T10:51:09.123Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T10:52:14.611Z",
-    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1199205086134393\"}"
-  },
-  {
-    "at": "2026-12-30T10:52:21.450Z",
-    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1519774580254681\"}"
-  },
-  {
-    "at": "2026-12-30T10:52:22.467Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T10:53:23.835Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T10:54:54.711Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-30T10:55:39.402Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -157,6 +133,30 @@
   },
   {
     "at": "2026-12-30T11:31:03.914Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T11:33:42.868Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1236913735675091\"}"
+  },
+  {
+    "at": "2026-12-30T11:33:47.587Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137597833459930 ()"
+  },
+  {
+    "at": "2026-12-30T11:33:54.253Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1187710787349146\"}"
+  },
+  {
+    "at": "2026-12-30T11:33:57.618Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122126387703533116 ()"
+  },
+  {
+    "at": "2026-12-30T11:34:04.049Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1524486343207486\"}"
+  },
+  {
+    "at": "2026-12-30T11:34:04.266Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
