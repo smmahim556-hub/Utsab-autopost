@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-30T03:42:51.483Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-30T03:43:38.594Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -156,7 +152,11 @@
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
   {
-    "at": "2026-12-30T04:02:07.333Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 367"
+    "at": "2026-12-30T04:02:25.667Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T04:02:28.182Z",
+    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   }
 ]
