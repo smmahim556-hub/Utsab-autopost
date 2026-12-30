@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-30T13:37:04.153Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1545185984144281\"}"
-  },
-  {
-    "at": "2026-12-30T13:37:04.352Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T13:37:52.872Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T13:38:47.592Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-30T13:39:52.354Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -157,6 +141,22 @@
   },
   {
     "at": "2026-12-30T14:13:16.762Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T14:14:46.971Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2036712660330102\"}"
+  },
+  {
+    "at": "2026-12-30T14:14:51.214Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137621695459930 ()"
+  },
+  {
+    "at": "2026-12-30T14:14:57.204Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1039389158734159\"}"
+  },
+  {
+    "at": "2026-12-30T14:14:57.405Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
