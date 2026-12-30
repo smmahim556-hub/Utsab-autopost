@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-30T06:20:32.553Z",
-    "text": "posted to Page 1406430145892267: 1406430145892267_122126347245533116 ()"
-  },
-  {
     "at": "2026-12-30T06:20:38.911Z",
     "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"4841668686102062\"}"
   },
@@ -156,7 +152,11 @@
     "text": "breaking reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155434303140193\"}"
   },
   {
-    "at": "2026-12-30T07:04:31.903Z",
-    "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137553565459930\"}"
+    "at": "2026-12-30T07:03:52.954Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T07:05:05.361Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
