@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-30T04:28:51.019Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T04:28:51.812Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-30T04:29:42.386Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T04:29:42.670Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-30T04:31:04.795Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2026-12-30T04:47:54.479Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-30T04:48:46.643Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T04:48:54.006Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1237402218952215\"}"
+  },
+  {
+    "at": "2026-12-30T04:48:56.982Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137535985459930 ()"
+  },
+  {
+    "at": "2026-12-30T04:49:02.131Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1862617314969875\"}"
   }
 ]
