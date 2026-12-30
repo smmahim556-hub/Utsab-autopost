@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-30T14:33:35.555Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-30T14:33:41.315Z",
     "text": "mirror: 872606492607357_122155469211140193 (video) -> Digital 1555703273136931"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-30T15:01:07.564Z",
     "text": "voice reel skipped: ElevenLabs credits left 2, need 425"
+  },
+  {
+    "at": "2026-12-30T15:01:49.750Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
