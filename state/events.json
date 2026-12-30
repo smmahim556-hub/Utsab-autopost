@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-30T22:22:48.687Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T22:23:58.806Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-30T22:24:53.831Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1039742301963179\"}"
   },
@@ -152,11 +144,19 @@
     "text": "missing FAILED: MUN Alert 404"
   },
   {
-    "at": "2026-12-30T22:51:11.345Z",
-    "text": "prayer reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155503399140193\"}"
+    "at": "2026-12-30T22:49:49.566Z",
+    "text": "missing FAILED: MUN Alert 404"
   },
   {
-    "at": "2026-12-30T22:51:18.894Z",
-    "text": "prayer reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137688589459930\"}"
+    "at": "2026-12-30T22:51:29.299Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"4347991848678961\"}"
+  },
+  {
+    "at": "2026-12-30T22:51:35.196Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1932306264297044\"}"
+  },
+  {
+    "at": "2026-12-30T22:51:36.637Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
