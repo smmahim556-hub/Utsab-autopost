@@ -1,17 +1,5 @@
 [
   {
-    "at": "2026-12-30T00:33:59.124Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T00:34:45.594Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-30T00:35:54.331Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-30T00:37:06.615Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -157,6 +145,18 @@
   },
   {
     "at": "2026-12-30T01:08:52.539Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-30T01:10:15.499Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1131015699986340\"}"
+  },
+  {
+    "at": "2026-12-30T01:10:17.224Z",
+    "text": "story only on Page 1276101408920358 FAILED: fetch failed"
+  },
+  {
+    "at": "2026-12-30T01:10:18.878Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
