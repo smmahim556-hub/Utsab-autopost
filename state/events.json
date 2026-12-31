@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-31T09:07:42.753Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"28992945283711685\"}"
-  },
-  {
     "at": "2026-12-31T09:07:48.702Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122137780455459930 (https://utsabtv.com/no-old-syllabus-questions-supplementary-failed-students-education-minister)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-31T09:38:31.712Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-31T09:39:31.886Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
