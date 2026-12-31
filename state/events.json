@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-31T11:42:48.739Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-31T11:44:19.579Z",
     "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-31T12:13:25.888Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T12:14:14.580Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
