@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-31T10:25:56.295Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
-    "at": "2026-12-31T10:26:49.941Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T10:27:38.657Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T10:28:24.201Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T10:29:05.162Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T10:29:56.054Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-31T10:30:57.797Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -157,6 +133,30 @@
   },
   {
     "at": "2026-12-31T11:01:08.183Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T11:03:28.213Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1498781085555051\"}"
+  },
+  {
+    "at": "2026-12-31T11:03:32.403Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137796553459930 ()"
+  },
+  {
+    "at": "2026-12-31T11:03:37.991Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2502650287204329\"}"
+  },
+  {
+    "at": "2026-12-31T11:03:41.473Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122126638815533116 ()"
+  },
+  {
+    "at": "2026-12-31T11:03:46.985Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2211231132814086\"}"
+  },
+  {
+    "at": "2026-12-31T11:03:47.150Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
