@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-31T09:00:47.680Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137778301459930 (https://utsabtv.com/kashmir-gurez-avalanche-village-buried-60-feared-dead)"
-  },
-  {
-    "at": "2026-12-31T09:00:53.406Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3015973295445182\"}"
-  },
-  {
     "at": "2026-12-31T09:02:46.747Z",
     "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"4517523248558637\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-31T09:20:15.867Z",
     "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T09:21:11.074Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T09:22:26.307Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
