@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/trump-administration-discusses-killing-iran-top-leaders-nbc-news",
     "https://utsabtv.com/garment-workers-protest-blocking-two-highways",
     "https://utsabtv.com/109-platoon-bgb-deployed-dhaka-districts-public-safety",
     "https://utsabtv.com/saudi-houthi-conflict-intensifies-attacks-riyadh-jeddah-ports",
@@ -99,17 +98,23 @@
     "https://utsabtv.com/khaleda-zia-biggest-asset-democracy-president-mirza-fakhrul-remembers",
     "https://utsabtv.com/google-cloud-hack-gemini-4-code-stolen-employee-credential",
     "https://utsabtv.com/hasina-returned-own-address-after-chain-of-slavery-home-minister",
-    "https://utsabtv.com/investment-risks-2027-war-cyber-attacks-ai-competition"
+    "https://utsabtv.com/investment-risks-2027-war-cyber-attacks-ai-competition",
+    "https://utsabtv.com/no-old-syllabus-questions-supplementary-failed-students-education-minister"
   ],
   "date": "2026-12-31",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
+    ],
+    "1200": [
+      "872606492607357",
+      "1276101408920358"
     ]
   },
   "slotUrl": {
-    "960": "https://utsabtv.com/investment-risks-2027-war-cyber-attacks-ai-competition"
+    "960": "https://utsabtv.com/investment-risks-2027-war-cyber-attacks-ai-competition",
+    "1200": "https://utsabtv.com/no-old-syllabus-questions-supplementary-failed-students-education-minister"
   },
   "failedAt": 1796659266719
 }
