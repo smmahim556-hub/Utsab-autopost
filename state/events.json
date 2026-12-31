@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-12-31T03:48:15.500Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T03:48:15.692Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-31T03:49:08.421Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T03:49:08.645Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-31T03:49:47.512Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T03:49:47.717Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
-    "at": "2026-12-31T03:50:49.276Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T03:50:49.480Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-31T03:52:21.399Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155527603140193 ()"
   },
@@ -158,5 +126,37 @@
   {
     "at": "2026-12-31T04:01:15.478Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  },
+  {
+    "at": "2026-12-31T04:04:59.146Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T04:05:07.759Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1200055405817698\"}"
+  },
+  {
+    "at": "2026-12-31T04:05:11.289Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137728165459930 ()"
+  },
+  {
+    "at": "2026-12-31T04:05:17.222Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1184037864382477\"}"
+  },
+  {
+    "at": "2026-12-31T04:05:39.410Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155529499140193 (https://utsabtv.com/high-court-full-order-no-re-admission-fee-session-charge-education-ministry)"
+  },
+  {
+    "at": "2026-12-31T04:05:45.777Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3304654719731197\"}"
+  },
+  {
+    "at": "2026-12-31T04:05:51.516Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137728615459930 (https://utsabtv.com/high-court-full-order-no-re-admission-fee-session-charge-education-ministry)"
+  },
+  {
+    "at": "2026-12-31T04:05:58.009Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4156030414531406\"}"
   }
 ]
