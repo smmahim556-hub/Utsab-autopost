@@ -1,29 +1,5 @@
 [
   {
-    "at": "2026-12-31T08:09:58.517Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:10:54.556Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:11:36.143Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:13:12.068Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:14:06.140Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:14:51.527Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-31T08:16:03.391Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +134,29 @@
   {
     "at": "2026-12-31T08:48:52.095Z",
     "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T08:49:46.567Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T08:51:16.774Z",
+    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+    "at": "2026-12-31T08:51:38.420Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155553559140193 (https://utsabtv.com/hsc-supplementary-exam-result-2026-published-pass-rate-65-47)"
+  },
+  {
+    "at": "2026-12-31T08:51:44.266Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1881979086150449\"}"
+  },
+  {
+    "at": "2026-12-31T08:51:50.840Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137775781459930 (https://utsabtv.com/hsc-supplementary-exam-result-2026-published-pass-rate-65-47)"
+  },
+  {
+    "at": "2026-12-31T08:51:57.079Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1178707915037070\"}"
   }
 ]
