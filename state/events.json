@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-31T04:31:04.702Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T04:31:39.384Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T04:32:42.816Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T04:34:01.764Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-31T04:34:24.681Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155531701140193 (https://utsabtv.com/gopalganj-traffic-normal-padma-bridge-buses-resume-evening)"
   },
@@ -157,6 +141,22 @@
   },
   {
     "at": "2026-12-31T04:53:59.072Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T04:55:22.939Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1184125393985488\"}"
+  },
+  {
+    "at": "2026-12-31T04:55:26.942Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137736469459930 ()"
+  },
+  {
+    "at": "2026-12-31T04:55:33.097Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1762555975516881\"}"
+  },
+  {
+    "at": "2026-12-31T04:55:33.479Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
