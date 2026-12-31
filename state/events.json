@@ -1,5 +1,9 @@
 [
   {
+    "at": "2026-12-31T15:25:46.409Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
     "at": "2026-12-31T15:26:42.609Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -148,15 +152,11 @@
     "text": "album on Page 1276101408920358: 1276101408920358_122137847145459930 https://utsabtv.com/cumilla-24-hour-special-drive-21-banned-members-161-arrested"
   },
   {
-    "at": "2026-12-31T16:03:54.441Z",
-    "text": "missing FAILED: MUN Alert 404"
+    "at": "2026-12-31T16:06:24.511Z",
+    "text": "reel on Page 872606492607357: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122155589733140193\"}"
   },
   {
-    "at": "2026-12-31T16:04:41.539Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T16:05:54.221Z",
-    "text": "missing FAILED: MUN Alert 404"
+    "at": "2026-12-31T16:06:28.961Z",
+    "text": "reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122137848033459930\"}"
   }
 ]
