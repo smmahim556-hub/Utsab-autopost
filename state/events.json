@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-31T09:38:31.712Z",
-    "text": "market FAILED: page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://tcb.gov.bd/pages/daily-rmps\", waiting until \"domcontentloaded\"\n"
-  },
-  {
     "at": "2026-12-31T09:39:31.886Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2026-12-31T10:09:52.842Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2026-12-31T10:10:43.717Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
