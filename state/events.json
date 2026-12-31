@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-31T10:43:17.927Z",
-    "text": "album FAILED: fetch failed"
-  },
-  {
     "at": "2026-12-31T10:44:03.571Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-31T11:16:21.054Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T11:17:39.867Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
