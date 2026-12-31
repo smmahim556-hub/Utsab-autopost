@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-31T09:16:42.409Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122137781745459930 (https://utsabtv.com/investment-risks-2027-war-cyber-attacks-ai-competition)"
-  },
-  {
-    "at": "2026-12-31T09:16:48.328Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2320439188526965\"}"
-  },
-  {
     "at": "2026-12-31T09:17:44.205Z",
     "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"28836961349311005\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-31T09:51:51.042Z",
     "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T09:53:00.213Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T09:54:08.283Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
