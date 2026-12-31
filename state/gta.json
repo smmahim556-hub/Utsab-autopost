@@ -383,11 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-26T14:52:34.360Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-26T14:52:34.361Z error: ElevenLabs failed",
-  "2026-12-27T06:51:39.411Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-27T06:51:39.492Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
-  "2026-12-27T06:51:46.804Z news: জিটিএ সিক্স অনলাইনে বড় চমক / আসছে অফিশিয়াল রোলপ্লে সার্ভার (gemini-3-flash-preview)",
   "2026-12-27T06:51:47.081Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-27T06:51:47.234Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-27T06:51:47.374Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
@@ -442,6 +437,11 @@
   "2026-12-31T06:52:32.270Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-31T06:52:32.363Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-31T06:52:32.493Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-31T06:52:32.498Z error: ElevenLabs failed"
+  "2026-12-31T06:52:32.498Z error: ElevenLabs failed",
+  "2026-12-31T15:10:05.982Z fact: জিটিএ সিক্স থেকে হাসপাতাল / সহিংসতা হটাতে চিকিৎসকদের দাবি! (gemini-3.5-flash)",
+  "2026-12-31T15:10:06.774Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-31T15:10:06.906Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-31T15:10:07.031Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2026-12-31T15:10:07.032Z error: ElevenLabs failed"
  ]
 }
