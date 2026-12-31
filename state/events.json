@@ -1,45 +1,5 @@
 [
   {
-    "at": "2026-12-31T08:28:47.965Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:30:08.641Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:31:02.750Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:32:09.762Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:33:02.273Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:34:14.573Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:35:23.368Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2026-12-31T08:36:12.688Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:37:05.000Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2026-12-31T08:38:04.549Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-31T08:38:50.400Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +118,45 @@
   {
     "at": "2026-12-31T08:57:31.644Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1182085337909566\"}"
+  },
+  {
+    "at": "2026-12-31T08:59:25.623Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1758883775664749\"}"
+  },
+  {
+    "at": "2026-12-31T08:59:28.751Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137778019459930 ()"
+  },
+  {
+    "at": "2026-12-31T08:59:34.507Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1039261162580669\"}"
+  },
+  {
+    "at": "2026-12-31T08:59:38.160Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122126619783533116 ()"
+  },
+  {
+    "at": "2026-12-31T08:59:45.519Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1483560560597282\"}"
+  },
+  {
+    "at": "2026-12-31T08:59:45.621Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T09:00:34.879Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155554921140193 (https://utsabtv.com/kashmir-gurez-avalanche-village-buried-60-feared-dead)"
+  },
+  {
+    "at": "2026-12-31T09:00:41.303Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1209624431533700\"}"
+  },
+  {
+    "at": "2026-12-31T09:00:47.680Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122137778301459930 (https://utsabtv.com/kashmir-gurez-avalanche-village-buried-60-feared-dead)"
+  },
+  {
+    "at": "2026-12-31T09:00:53.406Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"3015973295445182\"}"
   }
 ]
