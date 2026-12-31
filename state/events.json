@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-31T06:56:28.307Z",
-    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2358672351366902\"}"
-  },
-  {
-    "at": "2026-12-31T06:56:28.473Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2026-12-31T06:57:37.884Z",
     "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1003272422636985\"}"
   },
@@ -158,5 +150,13 @@
   {
     "at": "2026-12-31T07:30:14.653Z",
     "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T07:31:05.400Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T07:32:11.765Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
