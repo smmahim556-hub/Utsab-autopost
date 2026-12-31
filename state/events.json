@@ -1,9 +1,5 @@
 [
   {
-    "at": "2026-12-31T03:58:38.144Z",
-    "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-  },
-  {
     "at": "2026-12-31T03:59:23.876Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -157,6 +153,10 @@
   },
   {
     "at": "2026-12-31T04:25:00.093Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2026-12-31T04:25:56.685Z",
     "text": "missing FAILED: MUN Alert 404"
   }
 ]
