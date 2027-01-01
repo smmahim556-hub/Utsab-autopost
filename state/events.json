@@ -1,9 +1,5 @@
 [
   {
-    "at": "2027-01-01T03:35:14.242Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2027-01-01T03:35:14.543Z",
     "text": "otd FAILED: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2027-01-01T03:59:59.991Z",
     "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2027-01-01T04:00:58.728Z",
+    "text": "voice reel skipped: ElevenLabs credits left 2, need 350"
   }
 ]
