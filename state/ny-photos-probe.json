@@ -1,45 +1,231 @@
 {
- "at": "2027-01-01T08:16:21.938Z",
+ "at": "2027-01-01T08:17:49.251Z",
  "items": [
   {
-   "q": "broadcast camera",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48106 seconds.\"}"
+   "q": "broadcast television camera",
+   "f": "broadcast-television-camera-1.jpg",
+   "title": "File:Television Outside Broadcast Unit (8724322710).jpg",
+   "license": "CC0",
+   "author": "John K  Thorne from Dor",
+   "page": "https://commons.wikimedia.org/wiki/File:Television_Outside_Broadcast_Unit_(8724322710).jpg",
+   "w": 4896,
+   "h": 3672
   },
   {
-   "q": "tv studio camera",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48106 seconds.\"}"
+   "q": "broadcast television camera",
+   "f": "broadcast-television-camera-2.jpg",
+   "title": "File:Television OB UNIT (8724330276).jpg",
+   "license": "CC0",
+   "author": "John K  Thorne from Dor",
+   "page": "https://commons.wikimedia.org/wiki/File:Television_OB_UNIT_(8724330276).jpg",
+   "w": 4896,
+   "h": 3672
   },
   {
-   "q": "news microphone",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48106 seconds.\"}"
+   "q": "broadcast television camera",
+   "results": 40,
+   "free": 2,
+   "saved": 2
+  },
+  {
+   "q": "studio camera",
+   "f": "studio-camera-1.jpg",
+   "title": "File:Century Master Studio Camera - Chateau Tivoli, San Francisco, CA.jpg",
+   "license": "CC0",
+   "author": "Daderot",
+   "page": "https://commons.wikimedia.org/wiki/File:Century_Master_Studio_Camera_-_Chateau_Tivoli,_San_Francisco,_CA.jpg",
+   "w": 2268,
+   "h": 4032
+  },
+  {
+   "q": "studio camera",
+   "f": "studio-camera-2.jpg",
+   "title": "File:Century Master Studio Camera - Chateau Tivoli, San Francisco, CA 2.jpg",
+   "license": "CC0",
+   "author": "Daderot",
+   "page": "https://commons.wikimedia.org/wiki/File:Century_Master_Studio_Camera_-_Chateau_Tivoli,_San_Francisco,_CA_2.jpg",
+   "w": 2268,
+   "h": 4032
+  },
+  {
+   "q": "studio camera",
+   "f": "studio-camera-3.jpg",
+   "title": "File:Historic Mathew Brady Studio Camera, circa Early 1860s 01.jpg",
+   "license": "Public domain",
+   "author": "Heritage Auctions (image); Unknown manufacturer (camera)",
+   "page": "https://commons.wikimedia.org/wiki/File:Historic_Mathew_Brady_Studio_Camera,_circa_Early_1860s_01.jpg",
+   "w": 1216,
+   "h": 3000
+  },
+  {
+   "q": "studio camera",
+   "f": "studio-camera-4.jpg",
+   "title": "File:Historic Mathew Brady Studio Camera, circa Early 1860s 02.jpg",
+   "license": "Public domain",
+   "author": "Heritage Auctions (image); Unknown manufacturer (camera)",
+   "page": "https://commons.wikimedia.org/wiki/File:Historic_Mathew_Brady_Studio_Camera,_circa_Early_1860s_02.jpg",
+   "w": 1317,
+   "h": 3000
+  },
+  {
+   "q": "studio camera",
+   "f": "studio-camera-5.jpg",
+   "title": "File:Studio A tracking room at Blackbird Studio in Nashville, Tennessee,.jpg",
+   "license": "CC0",
+   "author": "Freshalfalfa1974",
+   "page": "https://commons.wikimedia.org/wiki/File:Studio_A_tracking_room_at_Blackbird_Studio_in_Nashville,_Tennessee,.jpg",
+   "w": 2659,
+   "h": 2659
+  },
+  {
+   "q": "studio camera",
+   "results": 40,
+   "free": 5,
+   "saved": 5
+  },
+  {
+   "q": "microphone",
+   "f": "microphone-1.jpg",
+   "title": "File:Katy Perry DNC July 2016 (cropped3) restored.jpg",
+   "license": "Public domain",
+   "author": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Katy_Perry_DNC_July_2016_(cropped3)_restored.jpg",
+   "w": 3902,
+   "h": 3464
+  },
+  {
+   "q": "microphone",
+   "f": "microphone-2.jpg",
+   "title": "File:Sarah Vaughan - William P. Gottlieb - No. 1.jpg",
+   "license": "Public domain",
+   "author": "William P. Gottlieb / Adam Cuerden",
+   "page": "https://commons.wikimedia.org/wiki/File:Sarah_Vaughan_-_William_P._Gottlieb_-_No._1.jpg",
+   "w": 3628,
+   "h": 4835
+  },
+  {
+   "q": "microphone",
+   "f": "microphone-3.jpg",
+   "title": "File:Microphone électrostatique.jpg",
+   "license": "Public domain",
+   "author": "Éric Chassaing at French Wikipedia",
+   "page": "https://commons.wikimedia.org/wiki/File:Microphone_%C3%A9lectrostatique.jpg",
+   "w": 1234,
+   "h": 1146
+  },
+  {
+   "q": "microphone",
+   "results": 40,
+   "free": 3,
+   "saved": 3
   },
   {
    "q": "television studio",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48105 seconds.\"}"
+   "results": 0,
+   "free": 0,
+   "saved": 0,
+   "error": "{\"code\":\"cirrussearch-too-busy-error\",\"info\":\"Search is currently too busy. Please try again later.\",\"*\":\"See https://commons.wikimedia.org/w/api.php "
   },
   {
-   "q": "control room monitors",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48105 seconds.\"}"
+   "q": "broadcast control room",
+   "f": "broadcast-control-room-1.jpg",
+   "title": "File:Press Room, detail view looking into the booth (Broadcast is left, control is right) for radio stations - Virginia State Capitol, Bank and 10th Streets, Capitol Square, Richmond, HABS VA,44-RICH,9-146.tif",
+   "license": "Public domain",
+   "author": "Jack Boucher",
+   "page": "https://commons.wikimedia.org/wiki/File:Press_Room,_detail_view_looking_into_the_booth_(Broadcast_is_left,_control_is_right)_for_radio_stations_-_Virginia_State_Capitol,_Bank_and_10th_Streets,_Capitol_Square,_Richmond,_HABS_VA,44-RICH,9-146.tif",
+   "w": 3874,
+   "h": 5351
   },
   {
-   "q": "fireworks night",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48105 seconds.\"}"
+   "q": "broadcast control room",
+   "f": "broadcast-control-room-2.jpg",
+   "title": "File:Flickr - Official U.S. Navy Imagery - A Sailor inspects sound levels in the television network control room..jpg",
+   "license": "Public domain",
+   "author": "Official Navy Page from United States of America\n\nMCSN Ricardo R. Guzman/U.S. Na",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_A_Sailor_inspects_sound_levels_in_the_television_network_control_room..jpg",
+   "w": 4288,
+   "h": 2848
   },
   {
-   "q": "studio lights",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48104 seconds.\"}"
+   "q": "broadcast control room",
+   "f": "broadcast-control-room-3.jpg",
+   "title": "File:Bust of a Chinese Gentleman (1939), William George Stirling (133038).jpg",
+   "license": "Public domain",
+   "author": "Moheen Reeyad",
+   "page": "https://commons.wikimedia.org/wiki/File:Bust_of_a_Chinese_Gentleman_(1939),_William_George_Stirling_(133038).jpg",
+   "w": 2667,
+   "h": 4000
+  },
+  {
+   "q": "broadcast control room",
+   "f": "broadcast-control-room-4.jpg",
+   "title": "File:Engineers prepare for black broadcast. Washington, D.C., Oct. 1. A real fireside chat will be the address of Justice Hugo L. Black to the nation tonight over a coast-to-coast hookup from the LCCN2016877916.jpg",
+   "license": "Public domain",
+   "author": "Harris &amp; Ewing, photographer",
+   "page": "https://commons.wikimedia.org/wiki/File:Engineers_prepare_for_black_broadcast._Washington,_D.C.,_Oct._1._A_real_fireside_chat_will_be_the_address_of_Justice_Hugo_L._Black_to_the_nation_tonight_over_a_coast-to-coast_hookup_from_the_LCCN2016877916.jpg",
+   "w": 10098,
+   "h": 8078
+  },
+  {
+   "q": "broadcast control room",
+   "f": "broadcast-control-room-5.jpg",
+   "title": "File:Engineers prepare for black broadcast. Washington, D.C., Oct. 1. A real fireside chat will be the address of Justice Hugo L. Black to the nation tonight over a coast-to-coast hookup from the LCCN2016877916.tif",
+   "license": "Public domain",
+   "author": "Harris &amp; Ewing, photographer",
+   "page": "https://commons.wikimedia.org/wiki/File:Engineers_prepare_for_black_broadcast._Washington,_D.C.,_Oct._1._A_real_fireside_chat_will_be_the_address_of_Justice_Hugo_L._Black_to_the_nation_tonight_over_a_coast-to-coast_hookup_from_the_LCCN2016877916.tif",
+   "w": 10098,
+   "h": 8078
+  },
+  {
+   "q": "broadcast control room",
+   "f": "broadcast-control-room-6.jpg",
+   "title": "File:WAAF radar operator Denise Miley plotting aircraft on a cathode ray tube in the Receiver Room at Bawdsey 'Chain Home' station, May 1945. CH15332.jpg",
+   "license": "Public domain",
+   "author": "\nGoodchild (Flt Lt), Royal Air Force official photographer",
+   "page": "https://commons.wikimedia.org/wiki/File:WAAF_radar_operator_Denise_Miley_plotting_aircraft_on_a_cathode_ray_tube_in_the_Receiver_Room_at_Bawdsey_%27Chain_Home%27_station,_May_1945._CH15332.jpg",
+   "w": 2341,
+   "h": 1772
+  },
+  {
+   "q": "broadcast control room",
+   "results": 40,
+   "free": 6,
+   "saved": 6
+  },
+  {
+   "q": "fireworks",
+   "results": 0,
+   "free": 0,
+   "saved": 0,
+   "error": "{\"code\":\"cirrussearch-too-busy-error\",\"info\":\"Search is currently too busy. Please try again later.\",\"*\":\"See https://commons.wikimedia.org/w/api.php "
+  },
+  {
+   "q": "stage lighting",
+   "results": 0,
+   "free": 0,
+   "saved": 0,
+   "error": "{\"code\":\"cirrussearch-too-busy-error\",\"info\":\"Search is currently too busy. Please try again later.\",\"*\":\"See https://commons.wikimedia.org/w/api.php "
   },
   {
    "q": "satellite dish",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48104 seconds.\"}"
+   "results": 0,
+   "free": 0,
+   "saved": 0,
+   "error": "{\"code\":\"cirrussearch-too-busy-error\",\"info\":\"Search is currently too busy. Please try again later.\",\"*\":\"See https://commons.wikimedia.org/w/api.php "
   },
   {
-   "q": "television camera operator",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48104 seconds.\"}"
+   "q": "news studio",
+   "results": 0,
+   "free": 0,
+   "saved": 0,
+   "error": "{\"code\":\"cirrussearch-too-busy-error\",\"info\":\"Search is currently too busy. Please try again later.\",\"*\":\"See https://commons.wikimedia.org/w/api.php "
   },
   {
-   "q": "golden fireworks",
-   "error": "{\"detail\":\"Request was throttled. Please register with our API and respect the rate limits. See https://api.openverse.org/v1/#tag/auth for how to register. Expected available in 48103 seconds.\"}"
+   "q": "camera operator",
+   "results": 0,
+   "free": 0,
+   "saved": 0,
+   "error": "{\"code\":\"cirrussearch-too-busy-error\",\"info\":\"Search is currently too busy. Please try again later.\",\"*\":\"See https://commons.wikimedia.org/w/api.php "
   }
  ]
 }
