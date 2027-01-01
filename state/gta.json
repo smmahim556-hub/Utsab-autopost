@@ -383,13 +383,6 @@
  ],
  "offset": 1124.2125730000007,
  "log": [
-  "2026-12-27T06:51:47.081Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-27T06:51:47.234Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-27T06:51:47.374Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-27T06:51:47.374Z error: ElevenLabs failed",
-  "2026-12-27T14:52:26.013Z fact: জিটিএ সিক্স অভিনেতার অদ্ভুত মন্তব্য / গেম খেলাকে বললেন সময় নষ্ট (gemini-3.5-flash)",
-  "2026-12-27T14:52:26.209Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-27T14:52:26.296Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-27T14:52:26.441Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-27T14:52:26.441Z error: ElevenLabs failed",
   "2026-12-28T06:52:46.056Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
@@ -442,6 +435,13 @@
   "2026-12-31T15:10:06.774Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-31T15:10:06.906Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
   "2026-12-31T15:10:07.031Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
-  "2026-12-31T15:10:07.032Z error: ElevenLabs failed"
+  "2026-12-31T15:10:07.032Z error: ElevenLabs failed",
+  "2027-01-01T06:51:07.413Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2027-01-01T06:51:07.483Z script retry gemini-3.5-flash: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to",
+  "2027-01-01T06:51:14.346Z news: জিটিএ সিক্সের অবিশ্বাস্য রেকর্ড / ৪০ দিনে ৬ বিলিয়ন ডলার আয় (gemini-3-flash-preview)",
+  "2027-01-01T06:51:14.526Z tts eleven_v4_turbo 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2027-01-01T06:51:14.620Z tts eleven_v4 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2027-01-01T06:51:14.798Z tts eleven_v3 401 {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete paym",
+  "2027-01-01T06:51:14.799Z error: ElevenLabs failed"
  ]
 }
