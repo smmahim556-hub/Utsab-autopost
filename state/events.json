@@ -1,9 +1,5 @@
 [
   {
-    "at": "2027-01-01T09:35:43.203Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2027-01-01T09:36:41.692Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2027-01-01T10:12:13.479Z",
     "text": "mirror: 872606492607357_122155662549140193 (video) -> Digital 1168774739487126"
+  },
+  {
+    "at": "2027-01-01T10:12:55.908Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
