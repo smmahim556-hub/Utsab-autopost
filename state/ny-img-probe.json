@@ -1,0 +1,164 @@
+{
+ "at": "2027-01-01T08:13:21.586Z",
+ "tried": [
+  [
+   0,
+   "gemini-3.1-flash-lite-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   0,
+   "gemini-3.1-flash-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   0,
+   "gemini-3.1-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   0,
+   "gemini-3-pro-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   0,
+   "gemini-3-pro-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   0,
+   "gemini-2.5-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   1,
+   "gemini-3.1-flash-lite-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   1,
+   "gemini-3.1-flash-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   1,
+   "gemini-3.1-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   1,
+   "gemini-3-pro-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   1,
+   "gemini-3-pro-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   1,
+   "gemini-2.5-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   2,
+   "gemini-3.1-flash-lite-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   2,
+   "gemini-3.1-flash-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   2,
+   "gemini-3.1-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   2,
+   "gemini-3-pro-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   2,
+   "gemini-3-pro-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   2,
+   "gemini-2.5-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   3,
+   "gemini-3.1-flash-lite-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   3,
+   "gemini-3.1-flash-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   3,
+   "gemini-3.1-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   3,
+   "gemini-3-pro-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   3,
+   "gemini-3-pro-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   3,
+   "gemini-2.5-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   4,
+   "gemini-3.1-flash-lite-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   4,
+   "gemini-3.1-flash-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   4,
+   "gemini-3.1-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   4,
+   "gemini-3-pro-image-preview",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   4,
+   "gemini-3-pro-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ],
+  [
+   4,
+   "gemini-2.5-flash-image",
+   "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  ]
+ ],
+ "ok": [],
+ "imageModels": [
+  "gemini-2.5-flash-image",
+  "gemini-3-pro-image-preview",
+  "gemini-3-pro-image",
+  "gemini-3.1-flash-image-preview",
+  "gemini-3.1-flash-image",
+  "gemini-3.1-flash-lite-image"
+ ]
+}
