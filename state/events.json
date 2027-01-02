@@ -1,25 +1,5 @@
 [
   {
-    "at": "2027-01-02T09:35:11.578Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2027-01-02T09:36:28.847Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2027-01-02T09:37:38.498Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2027-01-02T09:38:35.305Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2027-01-02T09:39:15.237Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2027-01-02T09:40:15.671Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2027-01-02T10:12:47.218Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1837330920894279\"}"
+  },
+  {
+    "at": "2027-01-02T10:16:24.273Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2525738324900582\"}"
+  },
+  {
+    "at": "2027-01-02T10:16:27.759Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122138137935459930 ()"
+  },
+  {
+    "at": "2027-01-02T10:16:32.746Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2733193083783437\"}"
+  },
+  {
+    "at": "2027-01-02T10:16:36.849Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122127082833533116 ()"
+  },
+  {
+    "at": "2027-01-02T10:16:42.501Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"2413721866053716\"}"
   }
 ]
