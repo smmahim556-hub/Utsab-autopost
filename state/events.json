@@ -1,25 +1,5 @@
 [
   {
-    "at": "2027-01-02T10:18:16.432Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122138138451459930 ()"
-  },
-  {
-    "at": "2027-01-02T10:18:23.808Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1219182303802549\"}"
-  },
-  {
-    "at": "2027-01-02T10:18:44.875Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155761045140193 (https://utsabtv.com/iran-attack-us-embassies-riyadh-baghdad)"
-  },
-  {
-    "at": "2027-01-02T10:18:50.945Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1844384656775372\"}"
-  },
-  {
-    "at": "2027-01-02T10:18:57.141Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122138138775459930 (https://utsabtv.com/iran-attack-us-embassies-riyadh-baghdad)"
-  },
-  {
     "at": "2027-01-02T10:19:03.224Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2500975740647265\"}"
   },
@@ -158,5 +138,25 @@
   {
     "at": "2027-01-02T11:11:52.932Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2027-01-02T11:17:03.398Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1927512968442206\"}"
+  },
+  {
+    "at": "2027-01-02T11:17:06.964Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122138148195459930 ()"
+  },
+  {
+    "at": "2027-01-02T11:17:12.848Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1922984292061919\"}"
+  },
+  {
+    "at": "2027-01-02T11:17:17.092Z",
+    "text": "posted to Page 1406430145892267: 1406430145892267_122127092925533116 ()"
+  },
+  {
+    "at": "2027-01-02T11:17:23.149Z",
+    "text": "story on Page 1406430145892267: {\"success\":true,\"post_id\":\"1748220737015123\"}"
   }
 ]
