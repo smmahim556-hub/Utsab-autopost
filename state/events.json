@@ -1,17 +1,5 @@
 [
   {
-    "at": "2027-01-02T10:38:30.871Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122138142465459930 (https://utsabtv.com/us-israel-joint-attack-iraq-karbala-iran-universities-casualties)"
-  },
-  {
-    "at": "2027-01-02T10:38:38.798Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1773579237658146\"}"
-  },
-  {
-    "at": "2027-01-02T10:40:33.896Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
     "at": "2027-01-02T10:40:56.257Z",
     "text": "posted to Page 872606492607357: 872606492607357_122155763541140193 (https://utsabtv.com/jamaat-ameer-demands-specific-date-referendum-verdict-july-charter)"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2027-01-02T12:02:11.432Z",
     "text": "voice reel FAILED: Error: https://utsabtv.com/ -> HTTP 522\n    at getText (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:57:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async homepageLinks (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:73:16)\n    at async latestNews (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2355:20)\n    at async voiceRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2864:19)"
+  },
+  {
+    "at": "2027-01-02T12:07:17.759Z",
+    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1650223466393200\"}"
+  },
+  {
+    "at": "2027-01-02T12:07:20.757Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122138155173459930 ()"
+  },
+  {
+    "at": "2027-01-02T12:07:26.223Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1793781045053678\"}"
   }
 ]
