@@ -1,13 +1,5 @@
 [
   {
-    "at": "2027-01-02T07:21:44.542Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2027-01-02T07:22:32.759Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
     "at": "2027-01-02T07:23:16.333Z",
     "text": "missing FAILED: MUN Alert 404"
   },
@@ -156,7 +148,15 @@
     "text": "missing FAILED: MUN Alert 404"
   },
   {
-    "at": "2027-01-02T08:01:47.200Z",
-    "text": "voice reel skipped: ElevenLabs credits left 2, need 389"
+    "at": "2027-01-02T08:01:08.355Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2027-01-02T08:02:57.028Z",
+    "text": "missing FAILED: MUN Alert 404"
+  },
+  {
+    "at": "2027-01-02T08:04:03.278Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
