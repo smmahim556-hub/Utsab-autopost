@@ -1,6 +1,5 @@
 {
   "used": [
-    "https://utsabtv.com/109-platoon-bgb-deployed-dhaka-districts-public-safety",
     "https://utsabtv.com/saudi-houthi-conflict-intensifies-attacks-riyadh-jeddah-ports",
     "https://utsabtv.com/ex-mp-badi-son-two-brothers-four-sent-coxs-bazar-jail",
     "https://utsabtv.com/dialysis-service-64-districts-within-one-year-health-state-minister",
@@ -99,23 +98,18 @@
     "https://utsabtv.com/hasina-returned-own-address-after-chain-of-slavery-home-minister",
     "https://utsabtv.com/investment-risks-2027-war-cyber-attacks-ai-competition",
     "https://utsabtv.com/no-old-syllabus-questions-supplementary-failed-students-education-minister",
-    "https://utsabtv.com/cumilla-24-hour-special-drive-21-banned-members-161-arrested"
+    "https://utsabtv.com/cumilla-24-hour-special-drive-21-banned-members-161-arrested",
+    "https://utsabtv.com/modi-thanks-pm-tarique-rahman-new-year-greetings-india-bangladesh"
   ],
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "done": {
     "960": [
       "872606492607357",
       "1276101408920358"
-    ],
-    "1200": [
-      "872606492607357",
-      "1276101408920358"
-    ],
-    "1320": [
-      "872606492607357",
-      "1276101408920358"
     ]
   },
-  "slotUrl": {},
+  "slotUrl": {
+    "960": "https://utsabtv.com/modi-thanks-pm-tarique-rahman-new-year-greetings-india-bangladesh"
+  },
   "failedAt": 1796659266719
 }
