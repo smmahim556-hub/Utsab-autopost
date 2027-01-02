@@ -1,21 +1,5 @@
 [
   {
-    "at": "2027-01-02T11:58:22.949Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2027-01-02T12:02:11.432Z",
-    "text": "voice reel FAILED: Error: https://utsabtv.com/ -> HTTP 522\n    at getText (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:57:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async homepageLinks (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:73:16)\n    at async latestNews (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2355:20)\n    at async voiceRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2864:19)"
-  },
-  {
-    "at": "2027-01-02T12:07:17.759Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1650223466393200\"}"
-  },
-  {
-    "at": "2027-01-02T12:07:20.757Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122138155173459930 ()"
-  },
-  {
     "at": "2027-01-02T12:07:26.223Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1793781045053678\"}"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2027-01-02T14:25:13.771Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"4670651589917849\"}"
+  },
+  {
+    "at": "2027-01-02T14:32:35.219Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155786671140193 (https://utsabtv.com/abira-bridge-foundation-stone-tarique-rahman-lohalia-river-bauphal)"
+  },
+  {
+    "at": "2027-01-02T14:32:41.435Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1187197050834447\"}"
+  },
+  {
+    "at": "2027-01-02T14:32:48.641Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122138177691459930 (https://utsabtv.com/abira-bridge-foundation-stone-tarique-rahman-lohalia-river-bauphal)"
+  },
+  {
+    "at": "2027-01-02T14:32:54.970Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"2057695601593364\"}"
   }
 ]
