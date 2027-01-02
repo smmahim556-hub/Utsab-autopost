@@ -1,9 +1,5 @@
 [
   {
-    "at": "2027-01-02T10:38:23.035Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"3326511424186063\"}"
-  },
-  {
     "at": "2027-01-02T10:38:30.871Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122138142465459930 (https://utsabtv.com/us-israel-joint-attack-iraq-karbala-iran-universities-casualties)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2027-01-02T11:58:22.949Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2027-01-02T12:02:11.432Z",
+    "text": "voice reel FAILED: Error: https://utsabtv.com/ -> HTTP 522\n    at getText (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:57:22)\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)\n    at async homepageLinks (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:73:16)\n    at async latestNews (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2355:20)\n    at async voiceRun (/home/runner/work/Utsab-autopost/Utsab-autopost/autopost.js:2864:19)"
   }
 ]
