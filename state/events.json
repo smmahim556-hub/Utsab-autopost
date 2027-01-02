@@ -1,17 +1,5 @@
 [
   {
-    "at": "2027-01-02T10:12:41.128Z",
-    "text": "posted to Page 1276101408920358: 1276101408920358_122138136999459930 (https://utsabtv.com/gopalganj-clash-nine-killed-25-injured-igp)"
-  },
-  {
-    "at": "2027-01-02T10:12:47.218Z",
-    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1837330920894279\"}"
-  },
-  {
-    "at": "2027-01-02T10:16:24.273Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"2525738324900582\"}"
-  },
-  {
     "at": "2027-01-02T10:16:27.759Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122138137935459930 ()"
   },
@@ -158,5 +146,17 @@
   {
     "at": "2027-01-02T10:50:42.168Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29789765117383576\"}"
+  },
+  {
+    "at": "2027-01-02T10:54:58.021Z",
+    "text": "story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1736350658129957\"}"
+  },
+  {
+    "at": "2027-01-02T10:55:03.072Z",
+    "text": "story only on Page 1276101408920358: {\"success\":true,\"post_id\":\"1411052600973001\"}"
+  },
+  {
+    "at": "2027-01-02T10:56:10.686Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
