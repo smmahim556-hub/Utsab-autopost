@@ -1,9 +1,5 @@
 [
   {
-    "at": "2027-01-02T08:14:36.539Z",
-    "text": "main lean: story only on Page 872606492607357: {\"success\":true,\"post_id\":\"1718079406715550\"}"
-  },
-  {
     "at": "2027-01-02T08:14:41.945Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122138123253459930 ()"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2027-01-02T08:50:15.151Z",
     "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
+  },
+  {
+    "at": "2027-01-02T08:51:07.762Z",
+    "text": "missing FAILED: MUN Alert 404"
   }
 ]
