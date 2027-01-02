@@ -1,9 +1,5 @@
 [
   {
-    "at": "2027-01-02T10:27:11.247Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1209063178442591\"}"
-  },
-  {
     "at": "2027-01-02T10:27:18.401Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122138140389459930 (https://utsabtv.com/family-card-bnp-vote-all-families-pm-tarek-rahman-patuakhali)"
   },
@@ -158,5 +154,9 @@
   {
     "at": "2027-01-02T11:33:45.148Z",
     "text": "breaking reel on Page 1276101408920358: {\"success\":true,\"message\":\"Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.\",\"post_id\":\"122138150643459930\"}"
+  },
+  {
+    "at": "2027-01-02T11:43:09.243Z",
+    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
   }
 ]
