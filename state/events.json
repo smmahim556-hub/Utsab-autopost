@@ -1,21 +1,5 @@
 [
   {
-    "at": "2027-01-02T10:07:14.488Z",
-    "text": "missing FAILED: MUN Alert 404"
-  },
-  {
-    "at": "2027-01-02T10:08:21.975Z",
-    "text": "market FAILED: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href*=\".xls\"]')\n"
-  },
-  {
-    "at": "2027-01-02T10:12:27.526Z",
-    "text": "posted to Page 872606492607357: 872606492607357_122155760247140193 (https://utsabtv.com/gopalganj-clash-nine-killed-25-injured-igp)"
-  },
-  {
-    "at": "2027-01-02T10:12:34.204Z",
-    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1185635693879840\"}"
-  },
-  {
     "at": "2027-01-02T10:12:41.128Z",
     "text": "posted to Page 1276101408920358: 1276101408920358_122138136999459930 (https://utsabtv.com/gopalganj-clash-nine-killed-25-injured-igp)"
   },
@@ -158,5 +142,21 @@
   {
     "at": "2027-01-02T10:47:09.403Z",
     "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"1613408783884499\"}"
+  },
+  {
+    "at": "2027-01-02T10:50:25.073Z",
+    "text": "posted to Page 872606492607357: 872606492607357_122155764867140193 (https://utsabtv.com/netrokona-kendua-clash-one-killed-houses-shops-attacked-arson)"
+  },
+  {
+    "at": "2027-01-02T10:50:31.064Z",
+    "text": "story on Page 872606492607357: {\"success\":true,\"post_id\":\"1012681874944332\"}"
+  },
+  {
+    "at": "2027-01-02T10:50:36.032Z",
+    "text": "posted to Page 1276101408920358: 1276101408920358_122138144757459930 (https://utsabtv.com/netrokona-kendua-clash-one-killed-houses-shops-attacked-arson)"
+  },
+  {
+    "at": "2027-01-02T10:50:42.168Z",
+    "text": "story on Page 1276101408920358: {\"success\":true,\"post_id\":\"29789765117383576\"}"
   }
 ]
